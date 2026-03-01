@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,9:02,MIN 30,9,4:20,44,Field Goal,MIN
+2,1,1:24,MIN 14,1,0:09,5,Fumble,MIN
+3,2,14:18,MIN 35,3,2:08,-3,Punt,MIN
+4,2,6:01,MIN 30,9,4:49,33,Field Goal,MIN
+5,3,15:00,MIN 30,6,1:32,45,Missed FG,MIN
+6,3,8:33,MIN 30,3,1:34,-5,Punt,MIN
+7,3,4:37,MIN 30,6,3:20,70,Touchdown,MIN
+8,4,14:47,MIN 32,9,3:39,55,Field Goal,MIN
+9,4,3:20,MIN 30,8,2:07,70,Touchdown,MIN
+10,4,0:33,MIN 45,1,0:33,-1,End of Game,MIN
+1,1,15:00,ARI 30,11,5:58,57,Field Goal,ARI
+2,1,4:42,ARI 25,6,3:18,19,Punt,ARI
+3,1,1:15,MIN 19,4,1:57,-8,Missed FG,ARI
+4,2,12:10,ARI 16,11,6:09,71,Field Goal,ARI
+5,2,1:12,ARI 30,12,1:12,64,Field Goal,ARI
+6,3,13:28,ARI 33,10,4:55,45,Field Goal,ARI
+7,3,6:59,ARI 27,5,2:22,73,Touchdown,ARI
+8,3,1:17,ARI 30,4,1:30,15,Interception,ARI
+9,4,11:08,ARI 30,16,7:48,66,Field Goal,ARI
+10,4,1:13,ARI 30,4,0:40,0,Interception,ARI

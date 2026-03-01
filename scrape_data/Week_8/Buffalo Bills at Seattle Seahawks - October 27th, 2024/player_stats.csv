@@ -1,0 +1,43 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Austin Johnson,BUF,1,5,0,5,1,0.0,1,0,1,0,0,0,0,0,0,DT,0,0%,15,29%,1,4%
+Javon Solomon,BUF,0,0,0,0,0,1.0,1,1,0,1,1,0,0,0,0,DE,0,0%,4,8%,13,57%
+Taron Johnson,BUF,0,0,0,0,0,0.0,8,4,4,0,0,0,0,0,0,CB,0,0%,48,94%,0,0%
+Rasul Douglas,BUF,0,0,0,0,1,0.0,6,5,1,1,0,0,0,0,0,CB,0,0%,48,94%,0,0%
+Taylor Rapp,BUF,0,0,0,0,0,0.0,5,1,4,0,0,0,0,0,0,SS,0,0%,51,100%,2,9%
+Baylon Spector,BUF,0,0,0,0,0,0.0,5,3,2,0,0,0,0,0,0,LB,0,0%,51,100%,2,9%
+Christian Benford,BUF,0,0,0,0,0,0.0,4,2,2,0,0,0,0,0,0,CB,0,0%,48,94%,6,26%
+Damar Hamlin,BUF,0,0,0,0,0,0.0,4,3,1,0,0,0,0,0,0,SS,0,0%,51,100%,0,0%
+Cameron Lewis,BUF,0,0,0,0,1,0.0,4,2,2,0,0,0,0,0,0,FS,0,0%,22,43%,18,79%
+Ed Oliver,BUF,0,0,0,0,0,0.0,4,1,3,0,1,0,0,0,0,DT,0,0%,38,75%,0,0%
+Gregory Rousseau,BUF,0,0,0,0,2,0.0,4,3,1,2,1,0,0,0,0,DE,0,0%,38,75%,2,9%
+Eli Ankou,BUF,0,0,0,0,0,0.0,3,0,3,0,0,0,0,0,0,DT,0,0%,13,25%,0,0%
+Dorian Williams,BUF,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,LB,0,0%,32,63%,2,9%
+Joe Andreessen,BUF,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,LB,0,0%,0,0%,16,70%
+Cole Bishop,BUF,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,0,0%,16,70%
+A.J. Epenesa,BUF,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DE,0,0%,34,67%,2,9%
+Dawuane Smoot,BUF,0,0,0,0,0,0.0,1,1,0,1,2,0,0,0,0,DE,0,0%,27,53%,2,9%
+Casey Toohill,BUF,0,0,0,0,1,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,14,27%,6,26%
+Mack Hollins,BUF,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,WR,35,46%,0,0%,3,13%
+Ty Johnson,BUF,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,RB,15,20%,0,0%,3,13%
+Josh Jobe,SEA,1,33,0,33,1,0.0,7,5,2,0,0,0,0,0,0,CB,0,0%,51,67%,3,13%
+Ernest Jones,SEA,0,0,0,0,0,0.0,15,7,8,0,0,0,0,0,0,LB,0,0%,76,100%,0,0%
+Tyrel Dodson,SEA,0,0,0,0,0,0.0,7,5,2,0,0,0,0,0,0,LB,0,0%,76,100%,5,22%
+Coby Bryant,SEA,0,0,0,0,1,0.0,6,5,1,0,0,0,0,0,0,CB,0,0%,76,100%,5,22%
+Devon Witherspoon,SEA,0,0,0,0,0,0.0,5,4,1,0,0,0,0,0,0,CB,0,0%,69,91%,4,17%
+Julian Love,SEA,0,0,0,0,0,0.0,4,3,1,0,0,0,0,0,0,SS,0,0%,69,91%,5,22%
+Byron Murphy,SEA,0,0,0,0,0,0.0,4,3,1,0,0,0,0,0,0,DT,0,0%,50,66%,6,26%
+Riq Woolen,SEA,0,0,0,0,1,0.0,4,3,1,0,0,0,0,0,0,CB,0,0%,69,91%,5,22%
+Derick Hall,SEA,0,0,0,0,0,0.0,3,3,0,0,0,0,0,0,0,LB,0,0%,56,74%,6,26%
+Roy Robertson-Harris,SEA,0,0,0,0,1,0.0,2,2,0,0,0,0,0,0,0,DT,0,0%,29,38%,6,26%
+K'Von Wallace,SEA,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,FS,0,0%,14,18%,10,44%
+Leonard Williams,SEA,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,DT,0,0%,50,66%,5,22%
+Pharaoh Brown,SEA,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,TE,15,29%,0,0%,13,57%
+Johnathan Hankins,SEA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DT,0,0%,28,37%,0,0%
+Faion Hicks,SEA,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,7,9%,4,17%
+Jerrick Reed,SEA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,SS,0,0%,0,0%,10,44%
+Jarran Reed,SEA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,NT,0,0%,40,53%,5,22%
+Brady Russell,SEA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,TE,4,8%,0,0%,18,79%
+Laviska Shenault Jr.,SEA,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,WR,7,14%,0,0%,11,48%
+Dee Williams,SEA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,WR,0,0%,0,0%,13,57%
+Kenneth Walker III,SEA,0,0,0,0,0,0.0,0,0,0,0,0,2,0,0,0,RB,28,55%,0,0%,0,0%

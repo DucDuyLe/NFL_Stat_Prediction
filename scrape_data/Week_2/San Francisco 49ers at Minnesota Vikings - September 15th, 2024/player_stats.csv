@@ -1,0 +1,40 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Fred Warner,SFO,1,25,0,25,2,1.0,9,7,2,1,1,0,0,0,2,LB,0,0%,54,100%,5,22%
+Nick Bosa,SFO,0,0,0,0,0,2.0,5,4,1,2,2,0,0,0,0,DE,0,0%,46,85%,0,0%
+Kevin Givens,SFO,0,0,0,0,0,1.0,2,1,1,1,2,0,0,0,0,DT,0,0%,19,35%,2,9%
+Deommodore Lenoir,SFO,0,0,0,0,0,0.0,6,2,4,0,0,0,0,0,0,CB,0,0%,54,100%,5,22%
+Ji'Ayir Brown,SFO,0,0,0,0,0,0.0,5,4,1,0,0,0,0,0,0,SS,0,0%,54,100%,5,22%
+De'Vondre Campbell,SFO,0,0,0,0,0,0.0,5,2,3,1,0,0,0,0,0,LB,0,0%,51,94%,5,22%
+Maliek Collins,SFO,0,0,0,0,0,0.0,4,2,2,0,0,0,0,0,0,DT,0,0%,36,67%,3,13%
+Malik Mustapha,SFO,0,0,0,0,0,0.0,3,2,1,0,0,0,0,0,0,FS,0,0%,31,57%,14,61%
+Isaac Yiadom,SFO,0,0,0,0,0,0.0,3,3,0,0,0,2,0,0,0,CB,0,0%,34,63%,8,35%
+Demetrius Flannigan-Fowles,SFO,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,LB,0,0%,20,37%,15,65%
+Javon Hargrave,SFO,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,DT,0,0%,33,61%,0,0%
+George Odum,SFO,0,0,0,0,2,0.0,2,2,0,0,0,0,0,0,0,FS,0,0%,23,43%,11,48%
+Jordan Elliott,SFO,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DT,0,0%,20,37%,5,22%
+Eric Saubert,SFO,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,TE,26,37%,0,0%,16,70%
+Jake Tonges,SFO,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,TE,1,1%,0,0%,13,57%
+Charvarius Ward,SFO,0,0,0,0,1,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,53,98%,0,0%
+Yetur Gross-Matos,SFO,0,0,0,0,0,0.0,0,0,0,0,1,0,0,0,0,LB,0,0%,26,48%,5,22%
+Jordan Mason,SFO,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,RB,57,81%,0,0%,0,0%
+Josh Metellus,MIN,1,12,0,12,1,0.0,7,5,2,1,0,0,0,0,0,SS,0,0%,50,71%,9,39%
+Patrick Jones II,MIN,0,0,0,0,0,2.0,5,2,3,2,2,0,0,0,1,LB,0,0%,34,49%,9,39%
+Blake Cashman,MIN,0,0,0,0,3,1.0,13,5,8,1,1,0,0,0,0,LB,0,0%,69,99%,5,22%
+Andrew Van Ginkel,MIN,0,0,0,0,1,1.0,4,4,0,2,1,0,0,0,0,LB,0,0%,57,81%,0,0%
+Jonathan Greenard,MIN,0,0,0,0,0,1.0,2,2,0,0,1,0,0,0,0,LB,0,0%,47,67%,0,0%
+Ivan Pace,MIN,0,0,0,0,0,0.0,9,6,3,1,0,0,0,0,0,LB,0,0%,48,69%,14,61%
+Camryn Bynum,MIN,0,0,0,0,0,0.0,8,3,5,0,0,0,0,0,0,FS,0,0%,57,81%,4,17%
+Stephon Gilmore,MIN,0,0,0,0,0,0.0,6,5,1,0,0,0,0,0,0,CB,0,0%,68,97%,0,0%
+Harrison Smith,MIN,0,0,0,0,1,0.0,5,3,2,0,0,0,0,0,0,SS,0,0%,65,93%,0,0%
+Byron Murphy,MIN,0,0,0,0,0,0.0,4,3,1,0,0,0,0,0,0,CB,0,0%,55,79%,0,0%
+Jonathan Bullard,MIN,0,0,0,0,0,0.0,2,1,1,1,0,0,0,0,0,DE,0,0%,37,53%,0,0%
+Harrison Phillips,MIN,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,NT,0,0%,44,63%,0,0%
+Taki Taimani,MIN,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,NT,0,0%,13,19%,3,13%
+Dallas Turner,MIN,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,LB,0,0%,18,26%,13,57%
+Akayleb Evans,MIN,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,0,0%,10,43%
+Jerry Tillery,MIN,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,38,54%,3,13%
+Jay Ward,MIN,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,SS,0,0%,0,0%,17,74%
+Sam Darnold,MIN,0,0,0,0,0,0.0,0,0,0,0,0,1,-13,0,0,QB,54,100%,0,0%,0,0%
+Jihad Ward,MIN,0,0,0,0,0,0.0,0,0,0,0,1,1,2,0,0,LB,0,0%,17,24%,3,13%
+Jonah Williams,MIN,0,0,0,0,0,0.0,0,0,0,0,1,0,0,0,0,DE,0,0%,23,33%,1,4%

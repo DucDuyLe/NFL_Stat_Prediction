@@ -1,0 +1,24 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,DAL 30,10,5:54,30,Field Goal,DAL
+2,1,4:57,DAL 48,5,2:08,52,Touchdown,DAL
+3,1,1:12,DAL 20,3,1:27,2,Punt,DAL
+4,2,11:30,DAL 30,5,2:15,39,Field Goal,DAL
+5,2,4:14,DAL 20,9,2:29,80,Touchdown,DAL
+6,2,0:48,DAL 30,6,0:48,30,Field Goal,DAL
+7,3,9:07,DAL 35,5,2:34,30,Field Goal,DAL
+8,3,0:31,DAL 30,5,3:53,13,Punt,DAL
+9,4,9:10,DAL 39,3,1:38,13,Punt,DAL
+10,4,6:22,DAL 20,3,1:39,8,Punt,DAL
+11,4,2:36,DAL 30,3,0:56,8,Punt,DAL
+12,4,1:31,TAM 31,3,1:31,-4,End of Game,DAL
+1,1,9:06,TAM 30,7,4:09,22,Downs,TAM
+2,1,2:49,TAM 30,3,1:37,9,Punt,TAM
+3,2,14:45,TAM 43,6,3:15,57,Touchdown,TAM
+4,2,9:15,TAM 30,8,5:01,25,Punt,TAM
+5,2,1:45,TAM 29,7,0:57,71,Touchdown,TAM
+6,3,15:00,TAM 38,9,5:53,6,Punt,TAM
+7,3,6:33,TAM 30,11,6:02,43,Field Goal,TAM
+8,4,11:38,TAM 3,5,2:28,11,Punt,TAM
+9,4,7:32,TAM 9,5,1:10,45,Interception,TAM
+10,4,4:43,TAM 13,9,2:07,87,Touchdown,TAM
+11,4,1:40,TAM 26,1,0:09,5,Fumble,TAM

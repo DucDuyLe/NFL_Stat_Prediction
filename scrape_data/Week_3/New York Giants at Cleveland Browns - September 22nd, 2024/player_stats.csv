@@ -1,0 +1,44 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Dexter Lawrence,NYG,0,0,0,0,0,2.0,3,2,1,1,4,0,0,0,0,NT,0,0%,53,79%,0,0%
+Jason Pinnock,NYG,0,0,0,0,0,1.0,6,2,4,1,1,0,0,0,0,SS,0,0%,67,100%,2,8%
+Brian Burns,NYG,0,0,0,0,2,1.0,3,2,1,1,2,0,0,0,1,LB,0,0%,54,81%,0,0%
+Elijah Chatman,NYG,0,0,0,0,0,1.0,3,2,1,1,1,1,0,0,0,DT,0,0%,21,31%,0,0%
+Azeez Ojulari,NYG,0,0,0,0,0,1.0,2,0,2,0,2,1,0,0,0,DE,0,0%,28,42%,2,8%
+Bobby Okereke,NYG,0,0,0,0,0,0.5,8,1,7,0,1,0,0,0,0,LB,0,0%,67,100%,2,8%
+Micah McFadden,NYG,0,0,0,0,0,0.5,6,5,1,0,3,0,0,0,0,LB,0,0%,48,72%,2,8%
+Rakeem Nunez-Roches,NYG,0,0,0,0,0,0.5,5,0,5,0,1,0,0,0,0,NT,0,0%,44,66%,4,15%
+Kayvon Thibodeaux,NYG,0,0,0,0,0,0.5,3,2,1,0,2,0,0,0,0,LB,0,0%,52,78%,0,0%
+Cordale Flott,NYG,0,0,0,0,0,0.0,10,7,3,1,0,0,0,0,0,CB,0,0%,64,96%,7,27%
+Deonte Banks,NYG,0,0,0,0,1,0.0,5,5,0,0,0,0,0,0,0,CB,0,0%,67,100%,0,0%
+Isaiah Simmons,NYG,0,0,0,0,0,0.0,4,3,1,0,0,0,0,0,0,LB,0,0%,30,45%,10,38%
+Dane Belton,NYG,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,SS,0,0%,17,25%,22,85%
+Bryce Ford-Wheaton,NYG,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,WR,0,0%,0,0%,20,77%
+Tyler Nubin,NYG,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,SS,0,0%,67,100%,10,38%
+Daniel Bellinger,NYG,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,TE,26,36%,0,0%,18,69%
+D.J. Davidson,NYG,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DT,0,0%,18,27%,8,31%
+Art Green,NYG,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,11,16%,21,81%
+Jakob Johnson,NYG,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,FB,2,3%,0,0%,18,69%
+Casey Kreiter,NYG,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,LS,0,0%,0,0%,11,42%
+Andru Phillips,NYG,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,7,10%,2,8%
+Daniel Jones,NYG,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,QB,72,100%,0,0%,0,0%
+Za'Darius Smith,CLE,0,0,0,0,0,1.0,4,3,1,0,1,0,0,0,0,DE,0,0%,34,47%,0,0%
+Ogbonnia Okoronkwo,CLE,0,0,0,0,0,1.0,3,2,1,1,1,0,0,0,0,DE,0,0%,29,40%,4,15%
+Grant Delpit,CLE,0,0,0,0,0,0.0,10,5,5,1,0,1,0,0,0,SS,0,0%,70,97%,8,31%
+Jeremiah Owusu-Koramoah,CLE,0,0,0,0,0,0.0,9,4,5,1,0,0,0,0,0,LB,0,0%,71,99%,3,12%
+Jordan Hicks,CLE,0,0,0,0,0,0.0,8,5,3,1,1,0,0,0,0,LB,0,0%,62,86%,2,8%
+Martin Emerson,CLE,0,0,0,0,0,0.0,7,5,2,0,0,0,0,0,0,CB,0,0%,68,94%,0,0%
+Shelby Harris,CLE,0,0,0,0,1,0.0,6,2,4,0,0,0,0,0,1,DT,0,0%,44,61%,5,19%
+Ronnie Hickman,CLE,0,0,0,0,0,0.0,5,5,0,0,0,1,0,0,0,SS,0,0%,49,68%,6,23%
+Denzel Ward,CLE,0,0,0,0,2,0.0,5,4,1,0,1,0,0,0,0,CB,0,0%,65,90%,0,0%
+Rodney McLeod,CLE,0,0,0,0,0,0.0,3,1,2,0,0,0,0,0,0,FS,0,0%,39,54%,14,54%
+Greg Newsome II,CLE,0,0,0,0,1,0.0,3,3,0,0,0,0,0,0,0,CB,0,0%,47,65%,0,0%
+Tony Brown,CLE,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,1,CB,0,0%,0,0%,22,85%
+Sam Kamara,CLE,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,LB,0,0%,16,22%,14,54%
+Alex Wright,CLE,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,DE,0,0%,31,43%,6,23%
+D'Anthony Bell,CLE,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,SS,0,0%,0,0%,23,88%
+Devin Bush Jr.,CLE,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,LB,0,0%,22,31%,20,77%
+Myles Garrett,CLE,0,0,0,0,0,0.0,1,1,0,0,3,0,0,0,0,DE,0,0%,42,58%,2,8%
+Quinton Jefferson,CLE,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,33,46%,1,4%
+Winston Reid,CLE,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,LB,0,0%,3,4%,22,85%
+Dalvin Tomlinson,CLE,0,0,0,0,0,0.0,0,0,0,0,2,0,0,0,0,DT,0,0%,42,58%,4,15%

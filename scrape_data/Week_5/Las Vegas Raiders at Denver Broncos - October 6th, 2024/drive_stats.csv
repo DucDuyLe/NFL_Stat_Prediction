@@ -1,0 +1,25 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:57,DEN 25,7,3:24,22,Punt,DEN
+2,1,1:27,DEN 41,7,4:04,26,Field Goal,DEN
+3,2,7:05,DEN 7,3,1:29,8,Punt,DEN
+4,2,3:58,DEN 3,6,2:25,31,Punt,DEN
+5,2,0:27,DEN 36,5,0:27,38,Field Goal,DEN
+6,3,15:00,DEN 30,3,1:30,-3,Punt,DEN
+7,3,9:54,,6,3:00,50,Touchdown,DEN
+8,3,4:16,DEN 37,5,2:45,18,Punt,DEN
+9,4,15:00,DEN 42,8,4:48,58,Touchdown,DEN
+10,4,10:07,LVR 39,4,1:53,39,Touchdown,DEN
+11,4,4:01,LVR 44,3,0:57,0,Punt,DEN
+12,4,1:55,LVR 14,3,1:55,-4,End of Game,DEN
+1,1,15:00,LVR 30,4,2:03,70,Touchdown,LVR
+2,1,9:33,LVR 10,13,8:06,68,Field Goal,LVR
+3,2,12:23,LVR 31,6,3:40,64,Interception,LVR
+4,2,8:43,LVR 30,3,1:38,2,Punt,LVR
+5,2,5:36,,3,1:38,8,Punt,LVR
+6,2,1:33,LVR 13,3,1:06,4,Punt,LVR
+7,3,13:30,LVR 24,6,3:36,4,Punt,LVR
+8,3,6:54,LVR 30,5,2:38,10,Interception,LVR
+9,3,1:31,LVR 20,3,1:31,-6,Punt,LVR
+10,4,10:12,LVR 20,1,0:05,0,Interception,LVR
+11,4,8:14,LVR 25,12,4:13,75,Touchdown,LVR
+12,4,3:04,LVR 10,7,1:09,5,Downs,LVR

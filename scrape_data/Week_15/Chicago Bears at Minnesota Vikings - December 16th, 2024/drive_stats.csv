@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:57,CHI 39,4,0:53,5,Field Goal,MIN
+2,1,7:34,CHI 39,5,2:30,39,Touchdown,MIN
+3,1,2:13,MIN 9,15,7:38,68,Interception,MIN
+4,2,2:35,MIN 29,13,2:31,58,Field Goal,MIN
+5,3,15:00,MIN 30,3,1:13,-10,Punt,MIN
+6,3,11:39,MIN 5,3,0:59,7,Punt,MIN
+7,3,7:02,MIN 30,12,5:24,70,Touchdown,MIN
+8,4,13:00,MIN 30,7,2:46,70,Touchdown,MIN
+9,4,8:06,MIN 40,5,1:53,6,Blocked Punt,MIN
+10,4,5:19,CHI 42,7,4:07,14,Field Goal,MIN
+1,1,15:00,CHI 30,4,2:03,9,Downs,CHI
+2,1,12:04,CHI 30,8,4:30,25,Fumble,CHI
+3,1,5:04,CHI 30,5,2:51,13,Punt,CHI
+4,2,9:35,CHI 16,11,7:00,55,Downs,CHI
+5,2,0:04,CHI 30,1,0:04,-1,End of Half,CHI
+6,3,13:47,CHI 20,5,2:08,24,Punt,CHI
+7,3,10:40,CHI 42,9,3:38,47,Field Goal,CHI
+8,3,1:38,CHI 30,10,3:38,49,Field Goal,CHI
+9,4,10:14,CHI 30,3,2:08,-2,Punt,CHI
+10,4,6:13,MIN 27,6,0:54,27,Touchdown,CHI
+11,4,1:12,CHI 30,3,1:12,8,End of Game,CHI

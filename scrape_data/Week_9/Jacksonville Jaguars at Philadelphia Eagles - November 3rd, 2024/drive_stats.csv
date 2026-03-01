@@ -1,0 +1,25 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,PHI 30,6,3:50,14,Punt,PHI
+2,1,11:10,JAX 20,2,0:48,20,Touchdown,PHI
+3,1,6:36,PHI 11,3,2:30,0,Punt,PHI
+4,1,3:13,PHI 7,15,8:53,68,Field Goal,PHI
+5,2,7:26,JAX 39,5,2:37,17,Downs,PHI
+6,2,3:14,PHI 24,3,1:32,-3,Punt,PHI
+7,2,1:38,JAX 42,7,1:16,42,Touchdown,PHI
+8,3,13:21,PHI 22,7,3:56,78,Touchdown,PHI
+9,3,5:26,PHI 30,1,0:14,4,Fumble,PHI
+10,3,5:12,PHI 30,9,3:57,45,Downs,PHI
+11,4,12:51,PHI 9,8,5:08,91,Touchdown,PHI
+12,4,4:04,PHI 32,6,1:53,29,Missed FG,PHI
+13,4,1:38,PHI 20,3,1:38,-2,End of Game,PHI
+1,1,10:22,JAX 30,6,3:46,13,Punt,JAX
+2,1,4:06,JAX 41,3,0:53,5,Punt,JAX
+3,2,9:20,JAX 30,4,1:54,9,Downs,JAX
+4,2,4:49,JAX 22,3,1:35,5,Punt,JAX
+5,2,1:42,JAX 33,1,0:04,0,Interception,JAX
+6,2,0:22,JAX 30,1,0:22,-1,End of Half,JAX
+7,3,15:00,JAX 17,3,1:39,5,Punt,JAX
+8,3,9:25,JAX 39,10,3:59,61,Touchdown,JAX
+9,3,1:15,JAX 25,6,3:24,26,Punt,JAX
+10,4,7:43,JAX 30,9,3:39,70,Touchdown,JAX
+11,4,2:11,JAX 47,5,0:33,40,Interception,JAX

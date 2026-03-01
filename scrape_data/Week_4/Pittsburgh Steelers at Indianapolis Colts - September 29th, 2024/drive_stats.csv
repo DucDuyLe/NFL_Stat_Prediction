@@ -1,0 +1,23 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,IND 30,8,2:59,70,Touchdown,IND
+2,1,7:19,IND 14,9,4:45,86,Touchdown,IND
+3,1,0:28,PIT 39,9,2:57,25,Field Goal,IND
+4,2,10:58,IND 28,4,2:44,29,Punt,IND
+5,2,3:04,IND 3,6,1:50,38,Punt,IND
+6,3,10:25,IND 12,3,1:39,9,Punt,IND
+7,3,7:48,PIT 42,4,1:59,6,Missed FG,IND
+8,3,2:53,IND 30,10,3:10,70,Touchdown,IND
+9,4,11:23,IND 30,10,5:20,54,Field Goal,IND
+10,4,3:40,IND 30,3,1:01,-5,Punt,IND
+11,4,0:29,PIT 41,1,0:29,-1,End of Game,IND
+1,1,12:01,PIT 30,8,4:42,29,Punt,PIT
+2,1,2:34,PIT 30,4,2:06,9,Downs,PIT
+3,2,12:31,PIT 30,3,1:33,7,Punt,PIT
+4,2,8:14,PIT 4,9,5:10,91,Fumble,PIT
+5,2,1:14,PIT 25,8,1:14,44,Field Goal,PIT
+6,3,15:00,PIT 30,6,4:35,22,Punt,PIT
+7,3,8:46,IND 33,3,0:58,-22,Fumble,PIT
+8,3,5:49,PIT 44,6,2:56,56,Touchdown,PIT
+9,4,14:43,PIT 30,8,3:20,70,Touchdown,PIT
+10,4,6:03,PIT 30,7,2:23,70,Touchdown,PIT
+11,4,2:39,PIT 17,7,2:10,24,Downs,PIT

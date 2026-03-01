@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,SFO 30,3,1:01,2,Punt,SFO
+2,1,13:12,SFO 30,6,2:47,60,Field Goal,SFO
+3,1,9:31,SFO 24,13,7:11,76,Touchdown,SFO
+4,2,12:43,SFO 30,11,5:44,68,Field Goal,SFO
+5,2,1:50,ARI 40,8,1:50,33,Field Goal,SFO
+6,3,13:29,SFO 13,4,1:37,11,Interception,SFO
+7,3,9:59,SFO 30,11,7:07,43,Downs,SFO
+8,4,11:25,SFO 30,8,5:14,61,Fumble,SFO
+9,4,1:37,SFO 27,2,0:27,15,Interception,SFO
+1,1,13:59,ARI 28,2,0:47,72,Touchdown,ARI
+2,1,10:25,ARI 30,3,0:54,0,Punt,ARI
+3,1,2:20,ARI 30,10,4:37,58,Field Goal,ARI
+4,2,6:59,ARI 30,5,2:00,43,Blocked FG,ARI
+5,2,4:59,ARI 38,6,3:09,38,Interception,ARI
+6,3,15:00,ARI 26,3,1:31,1,Punt,ARI
+7,3,11:52,SFO 25,4,1:53,1,Field Goal,ARI
+8,3,2:52,ARI 27,12,6:27,73,Touchdown,ARI
+9,4,6:11,ARI 9,14,4:34,75,Field Goal,ARI
+10,4,1:10,,2,1:10,-3,End of Game,ARI

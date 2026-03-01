@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,LAR 30,12,6:34,70,Touchdown,LAR
+2,1,3:22,LAR 32,10,4:45,65,Field Goal,LAR
+3,2,10:23,LAR 24,12,7:47,76,Touchdown,LAR
+4,2,0:49,LAR 13,4,0:49,13,End of Half,LAR
+5,3,13:55,LAR 24,11,5:29,76,Touchdown,LAR
+6,3,3:54,LAR 30,7,3:36,70,Touchdown,LAR
+7,4,14:27,LAR 30,3,1:35,8,Punt,LAR
+8,4,8:49,LAR 29,11,6:55,71,Touchdown,LAR
+9,4,1:00,BUF 45,3,1:00,3,Punt,LAR
+1,1,8:26,BUF 30,9,5:04,70,Touchdown,BUF
+2,2,13:37,BUF 30,4,1:08,18,Blocked Punt,BUF
+3,2,12:29,BUF 30,4,2:06,70,Touchdown,BUF
+4,2,2:36,BUF 18,5,1:47,23,Punt,BUF
+5,3,15:00,BUF 26,3,1:05,3,Punt,BUF
+6,3,8:26,BUF 20,6,4:32,80,Touchdown,BUF
+7,3,0:18,BUF 30,5,0:51,70,Touchdown,BUF
+8,4,12:52,BUF 9,10,4:03,91,Touchdown,BUF
+9,4,1:54,BUF 30,8,0:54,70,Touchdown,BUF

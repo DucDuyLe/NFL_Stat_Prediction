@@ -1,0 +1,15 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:15,CHI 31,8,3:26,34,Field Goal,CHI
+2,1,4:54,CHI 5,10,6:26,51,Punt,CHI
+3,2,5:49,CHI 24,13,5:42,76,Touchdown,CHI
+4,3,15:00,CHI 30,10,4:43,61,Field Goal,CHI
+5,3,6:34,CHI 22,11,6:03,78,Touchdown,CHI
+6,4,11:19,CHI 2,12,7:02,44,Punt,CHI
+7,4,2:59,CHI 30,7,2:59,42,Missed FG,CHI
+1,1,15:00,GNB 30,8,3:45,70,Touchdown,GNB
+2,1,7:49,GNB 30,5,2:55,18,Punt,GNB
+3,2,13:28,GNB 24,12,7:39,61,Interception,GNB
+4,2,0:07,GNB 26,1,0:07,-1,End of Half,GNB
+5,3,10:17,GNB 30,6,3:43,70,Touchdown,GNB
+6,3,0:31,GNB 24,7,4:12,75,Downs,GNB
+7,4,4:17,GNB 22,4,1:18,78,Touchdown,GNB

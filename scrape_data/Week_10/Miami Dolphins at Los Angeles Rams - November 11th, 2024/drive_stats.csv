@@ -1,0 +1,23 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:01,LAR 30,3,2:05,7,Punt,LAR
+2,1,9:38,LAR 49,3,1:30,-9,Punt,LAR
+3,1,4:12,LAR 33,5,3:11,16,Interception,LAR
+4,2,14:07,LAR 16,5,3:08,10,Punt,LAR
+5,2,10:08,MIA 43,1,0:13,3,Fumble,LAR
+6,2,7:37,MIA 36,6,1:51,20,Field Goal,LAR
+7,2,2:13,LAR 9,11,2:13,54,Field Goal,LAR
+8,3,15:00,LAR 30,9,5:49,31,Missed FG,LAR
+9,3,5:32,LAR 26,11,5:37,39,Field Goal,LAR
+10,4,9:07,LAR 30,8,2:36,66,Field Goal,LAR
+11,4,2:38,LAR 30,12,1:59,58,Field Goal,LAR
+1,1,15:00,MIA 30,5,2:59,70,Touchdown,MIA
+2,1,9:56,MIA 18,3,0:18,0,Punt,MIA
+3,1,8:08,MIA 16,6,3:56,16,Punt,MIA
+4,1,1:01,MIA 46,5,1:54,22,Field Goal,MIA
+5,2,10:59,MIA 36,2,0:51,-4,Interception,MIA
+6,2,9:55,MIA 39,4,2:18,-3,Fumble,MIA
+7,2,5:46,MIA 30,5,3:33,10,Punt,MIA
+8,3,9:11,MIA 47,6,3:39,53,Touchdown,MIA
+9,4,14:55,MIA 30,11,5:48,51,Field Goal,MIA
+10,4,6:31,MIA 30,8,3:53,39,Field Goal,MIA
+11,4,0:39,LAR 43,1,0:39,-1,End of Game,MIA

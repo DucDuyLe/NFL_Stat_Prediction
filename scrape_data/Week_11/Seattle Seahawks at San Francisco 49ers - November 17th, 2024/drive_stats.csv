@@ -1,0 +1,18 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,SFO 26,3,2:14,9,Punt,SFO
+2,1,8:13,SFO 29,12,8:03,71,Touchdown,SFO
+3,2,11:00,SFO 20,2,0:51,5,Interception,SFO
+4,2,8:41,SFO 27,11,7:00,26,Punt,SFO
+5,2,0:24,SFO 24,3,0:24,27,End of Half,SFO
+6,3,13:57,SEA 27,7,4:31,12,Field Goal,SFO
+7,3,3:25,SFO 30,14,8:52,70,Touchdown,SFO
+8,4,3:56,SFO 37,5,1:18,21,Punt,SFO
+9,4,0:12,SFO 30,1,0:12,2,End of Game,SFO
+1,1,12:46,SEA 22,9,4:33,44,Field Goal,SEA
+2,1,0:10,SEA 30,7,4:10,17,Punt,SEA
+3,2,10:09,SFO 29,4,1:28,-9,Field Goal,SEA
+4,2,1:41,SEA 9,6,1:17,35,Punt,SEA
+5,3,15:00,SEA 15,3,1:03,2,Interception,SEA
+6,3,9:26,SEA 30,11,6:01,70,Touchdown,SEA
+7,4,9:33,SEA 30,10,5:37,33,Downs,SEA
+8,4,2:38,SEA 20,11,2:26,80,Touchdown,SEA

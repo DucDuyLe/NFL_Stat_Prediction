@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,LAR 30,4,1:46,22,Punt,LAR
+2,1,9:12,LAR 28,6,1:57,10,Punt,LAR
+3,1,3:07,LAR 39,4,2:03,4,Punt,LAR
+4,2,11:04,LAR 15,3,1:36,9,Punt,LAR
+5,2,6:35,LAR 40,9,3:12,60,Touchdown,LAR
+6,2,1:41,LAR 23,8,1:14,42,Field Goal,LAR
+7,3,8:31,LAR 30,3,2:12,9,Punt,LAR
+8,4,14:00,LAR 33,13,7:27,60,Field Goal,LAR
+9,4,3:02,LAR 11,3,1:01,6,Punt,LAR
+10,4,0:37,LAR 1,3,0:37,0,End of Game,LAR
+1,1,13:14,ARI 3,6,4:02,19,Punt,ARI
+2,1,7:15,ARI 5,7,4:08,15,Punt,ARI
+3,1,1:04,ARI 19,10,5:00,67,Downs,ARI
+4,2,9:28,ARI 15,4,2:53,6,Punt,ARI
+5,2,3:23,ARI 30,4,1:42,19,Punt,ARI
+6,2,0:27,ARI 30,1,0:27,-8,End of Half,ARI
+7,3,15:00,ARI 32,13,6:29,68,Touchdown,ARI
+8,3,6:19,ARI 10,14,7:19,80,Field Goal,ARI
+9,4,6:33,ARI 30,7,3:31,30,Interception,ARI
+10,4,2:01,ARI 36,9,1:24,59,Interception,ARI

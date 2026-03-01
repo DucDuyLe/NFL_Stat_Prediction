@@ -1,0 +1,38 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Dayo Odeyingbo,IND,0,0,0,0,0,1.0,4,3,1,3,3,1,0,0,1,DE,0,0%,48,68%,6,18%
+DeForest Buckner,IND,0,0,0,0,0,1.0,3,2,1,1,2,0,0,0,0,DT,0,0%,43,61%,0,0%
+Zaire Franklin,IND,0,0,0,0,0,0.0,11,7,4,1,0,0,0,0,0,LB,0,0%,71,100%,6,18%
+E.J. Speed,IND,0,0,0,0,1,0.0,10,5,5,1,0,0,0,0,0,LB,0,0%,71,100%,6,18%
+Julian Blackmon,IND,0,0,0,0,0,0.0,8,6,2,1,0,0,0,0,0,FS,0,0%,71,100%,1,3%
+Nick Cross,IND,0,0,0,0,0,0.0,7,4,3,0,0,0,0,0,0,SS,0,0%,71,100%,8,24%
+Kenny Moore,IND,0,0,0,0,0,0.0,7,6,1,2,0,0,0,0,0,CB,0,0%,71,100%,5,15%
+Jaylon Jones,IND,0,0,0,0,1,0.0,6,5,1,0,0,0,0,0,0,CB,0,0%,71,100%,1,3%
+Grover Stewart,IND,0,0,0,0,0,0.0,6,3,3,2,1,0,0,0,0,DT,0,0%,45,63%,10,30%
+Adam Gotsis,IND,0,0,0,0,0,0.0,2,2,0,0,1,0,0,0,0,DT,0,0%,15,21%,17,52%
+Segun Olubi,IND,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,LB,0,0%,0,0%,28,85%
+Grant Stuard,IND,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,LB,0,0%,31,44%,28,85%
+Ashton Dulin,IND,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,WR,10,16%,0,0%,28,85%
+Kwity Paye,IND,0,0,0,0,0,0.0,1,0,1,0,1,0,0,0,0,DE,0,0%,45,63%,1,3%
+Samuel Womack,IND,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,40,56%,1,3%
+Laiatu Latu,IND,0,0,0,0,0,0.0,0,0,0,0,1,0,0,0,0,DE,0,0%,41,58%,0,0%
+Anthony Richardson,IND,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,QB,63,98%,0,0%,0,0%
+Jalen Pitre,HOU,1,10,0,10,1,0.0,4,3,1,1,0,0,0,0,0,FS,0,0%,64,100%,4,12%
+Danielle Hunter,HOU,0,0,0,0,0,2.0,2,2,0,2,3,0,0,0,0,DE,0,0%,53,83%,5,15%
+Will Anderson,HOU,0,0,0,0,0,1.0,7,5,2,1,1,1,0,0,0,DE,0,0%,50,78%,2,6%
+Tim Settle,HOU,0,0,0,0,0,1.0,3,3,0,1,2,0,0,0,0,DT,0,0%,33,52%,4,12%
+Jake Hansen,HOU,0,0,0,0,0,1.0,1,1,0,0,1,0,0,0,0,LB,0,0%,32,50%,10,30%
+Eric Murray,HOU,0,0,0,0,3,0.0,7,5,2,0,0,0,0,0,0,FS,0,0%,64,100%,6,18%
+Neville Hewitt,HOU,0,0,0,0,1,0.0,6,4,2,0,0,0,0,0,1,LB,0,0%,64,100%,5,15%
+Calen Bullock,HOU,0,0,0,0,0,0.0,3,3,0,0,0,0,0,0,0,SS,0,0%,61,95%,8,24%
+Kamari Lassiter,HOU,0,0,0,0,3,0.0,3,2,1,0,0,0,0,0,0,CB,0,0%,64,100%,4,12%
+Derek Stingley Jr.,HOU,0,0,0,0,1,0.0,3,1,2,0,0,0,0,0,0,CB,0,0%,64,100%,4,12%
+Devin White,HOU,0,0,0,0,0,0.0,3,2,1,0,0,0,0,0,0,LB,0,0%,32,50%,0,0%
+Kurt Hinish,HOU,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,DT,0,0%,16,25%,5,15%
+Cade Stover,HOU,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,TE,34,48%,0,0%,22,67%
+Derek Barnett,HOU,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,15,23%,1,3%
+Folorunso Fatukasi,HOU,0,0,0,0,0,0.0,1,1,0,1,1,0,0,0,0,DT,0,0%,39,61%,1,3%
+Dylan Horton,HOU,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DE,0,0%,2,3%,18,55%
+Dare Ogunbowale,HOU,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,RB,13,18%,0,0%,23,70%
+D'Angelo Ross,HOU,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,0,0%,15,45%
+Denico Autry,HOU,0,0,0,0,1,0.0,0,0,0,0,1,0,0,0,0,DE,0,0%,29,45%,5,15%

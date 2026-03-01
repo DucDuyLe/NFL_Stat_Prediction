@@ -1,0 +1,25 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:36,NYG 6,3,2:08,9,Punt,NYG
+2,1,3:45,NYG 30,5,2:40,70,Touchdown,NYG
+3,2,13:39,NYG 44,5,2:07,56,Touchdown,NYG
+4,2,9:26,NYG 30,7,3:31,70,Touchdown,NYG
+5,2,0:20,NYG 30,1,0:20,-1,End of Half,NYG
+7,3,11:03,NYG 30,3,2:15,0,Punt,NYG
+8,3,4:32,NYG 22,7,4:18,20,Downs,NYG
+9,4,14:37,NYG 10,3,0:52,4,Punt,NYG
+10,4,10:53,NYG 30,4,2:14,70,Touchdown,NYG
+11,4,6:38,NYG 30,9,3:41,70,Touchdown,NYG
+12,4,2:46,IND 17,4,0:26,5,Field Goal,NYG
+13,4,1:53,IND 22,3,1:53,-4,End of Game,NYG
+1,1,15:00,IND 30,7,3:24,41,Interception,IND
+2,1,9:28,IND 37,10,5:43,50,Field Goal,IND
+3,1,1:05,IND 30,7,2:26,35,Missed FG,IND
+4,2,11:32,IND 30,7,2:06,59,Field Goal,IND
+5,2,5:55,IND 30,14,5:35,70,Touchdown,IND
+6,3,14:48,IND 30,7,3:45,70,Touchdown,IND
+7,3,8:48,IND 26,7,4:16,51,Downs,IND
+8,3,0:14,NYG 41,3,0:37,-1,Punt,IND
+9,4,13:45,IND 39,6,2:52,61,Touchdown,IND
+10,4,8:39,IND 30,5,2:01,70,Touchdown,IND
+11,4,2:57,IND 30,1,0:11,0,Interception,IND
+12,4,2:20,IND 30,2,0:27,-7,Fumble,IND

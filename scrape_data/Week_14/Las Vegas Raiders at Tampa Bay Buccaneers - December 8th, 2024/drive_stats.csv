@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,TAM 15,12,6:53,85,Touchdown,TAM
+2,1,6:37,TAM 48,5,2:45,52,Touchdown,TAM
+3,1,1:18,TAM 21,6,2:42,19,Interception,TAM
+4,2,13:33,TAM 35,4,1:30,10,Fumble,TAM
+5,2,9:21,TAM 20,3,1:39,-1,Punt,TAM
+6,2,4:28,TAM 31,7,4:03,49,Interception,TAM
+7,3,4:40,TAM 7,5,2:49,20,Punt,TAM
+8,3,1:04,TAM 20,6,2:01,20,Punt,TAM
+9,4,11:46,TAM 23,6,2:59,77,Touchdown,TAM
+10,4,3:05,TAM 20,5,1:09,80,Touchdown,TAM
+1,1,8:07,LVR 20,3,1:30,-10,Punt,LVR
+2,1,3:52,LVR 30,5,2:34,9,Punt,LVR
+3,2,13:36,TAM 36,1,0:03,0,Fumble,LVR
+4,2,12:03,TAM 45,6,2:42,45,Touchdown,LVR
+5,2,7:42,LVR 48,7,3:14,46,Field Goal,LVR
+6,2,0:25,LVR 16,1,0:25,-1,End of Half,LVR
+7,3,15:00,LVR 29,16,10:20,61,Interception,LVR
+8,3,1:51,LVR 48,3,0:47,8,Punt,LVR
+9,4,14:03,LVR 20,3,2:17,9,Punt,LVR
+10,4,8:47,LVR 35,11,5:42,57,Field Goal,LVR
+11,4,1:56,LVR 30,10,1:56,40,End of Game,LVR

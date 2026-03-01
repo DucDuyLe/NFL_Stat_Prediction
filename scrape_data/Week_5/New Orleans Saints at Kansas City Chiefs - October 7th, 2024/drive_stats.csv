@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:59,KAN 22,10,5:25,78,Touchdown,KAN
+2,1,4:49,KAN 23,3,1:21,-2,Punt,KAN
+3,1,2:26,KAN 40,10,4:47,52,Field Goal,KAN
+4,2,8:36,KAN 20,15,7:04,64,Field Goal,KAN
+5,2,0:58,KAN 36,9,0:52,55,Field Goal,KAN
+6,3,15:00,KAN 29,10,4:46,38,Missed FG,KAN
+7,3,6:48,KAN 16,9,5:05,82,Interception,KAN
+8,4,14:16,KAN 32,5,2:20,68,Touchdown,KAN
+9,4,9:32,KAN 42,11,6:29,38,Field Goal,KAN
+10,4,1:47,NOR 48,3,1:47,-3,End of Game,KAN
+1,1,15:00,NOR 30,6,3:01,31,Interception,NOR
+2,1,6:34,NOR 30,3,1:45,5,Punt,NOR
+3,1,3:28,NOR 23,3,1:02,-3,Punt,NOR
+4,2,12:39,NOR 26,7,4:03,74,Touchdown,NOR
+5,2,1:32,NOR 21,3,0:34,0,Punt,NOR
+7,3,10:14,NOR 41,6,3:26,1,Punt,NOR
+8,3,1:43,NOR 35,8,2:27,65,Touchdown,NOR
+9,4,11:56,NOR 30,6,2:24,29,Downs,NOR
+10,4,3:03,NOR 20,9,1:16,28,Downs,NOR

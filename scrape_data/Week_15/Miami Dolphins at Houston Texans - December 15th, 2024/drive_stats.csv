@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:20,HOU 19,8,4:11,55,Field Goal,HOU
+2,1,5:57,HOU 38,3,1:42,-6,Punt,HOU
+3,2,11:35,HOU 30,3,1:28,-5,Punt,HOU
+4,2,9:25,MIA 28,4,2:40,28,Touchdown,HOU
+5,2,1:57,HOU 30,4,1:15,16,Fumble,HOU
+6,2,0:13,MIA 5,3,0:13,0,Field Goal,HOU
+7,3,15:00,HOU 30,9,3:58,70,Touchdown,HOU
+8,3,4:30,HOU 30,3,2:20,1,Punt,HOU
+9,4,10:26,HOU 18,9,6:06,26,Punt,HOU
+10,4,2:50,HOU 31,3,1:06,-5,Punt,HOU
+11,4,1:37,HOU 49,3,1:37,-2,End of Game,HOU
+1,1,15:00,MIA 26,6,3:40,11,Punt,MIA
+2,1,7:09,MIA 18,3,1:12,8,Punt,MIA
+3,1,4:15,MIA 18,12,7:40,45,Field Goal,MIA
+4,2,10:07,MIA 26,3,0:42,8,Fumble,MIA
+5,2,6:45,MIA 30,10,4:48,52,Field Goal,MIA
+6,2,0:42,HOU 38,2,0:29,-1,Interception,MIA
+7,3,11:02,MIA 27,11,6:32,73,Touchdown,MIA
+8,3,2:10,MIA 27,13,6:44,53,Interception,MIA
+9,4,4:20,MIA 22,3,1:30,-9,Punt,MIA
+10,4,1:44,MIA 23,1,0:07,0,Interception,MIA

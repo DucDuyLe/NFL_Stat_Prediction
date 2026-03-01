@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,TAM 30,6,3:25,70,Touchdown,TAM
+2,1,8:15,TAM 20,12,7:02,75,Field Goal,TAM
+3,2,14:51,TAM 39,10,4:20,45,Field Goal,TAM
+4,2,10:09,TAM 19,4,1:50,81,Touchdown,TAM
+5,2,6:49,TAM 36,11,5:38,64,Touchdown,TAM
+6,2,0:50,TAM 17,3,0:30,7,Punt,TAM
+7,3,11:38,TAM 6,10,5:50,94,Touchdown,TAM
+8,3,3:33,TAM 15,9,5:03,85,Touchdown,TAM
+9,4,7:33,TAM 48,11,7:33,35,End of Game,TAM
+1,1,11:35,CAR 30,6,3:20,70,Touchdown,CAR
+2,1,1:13,CAR 30,3,1:22,-9,Punt,CAR
+3,2,10:31,CAR 30,3,0:22,0,Punt,CAR
+4,2,8:19,CAR 25,3,1:30,3,Punt,CAR
+5,2,1:11,CAR 30,4,0:21,70,Touchdown,CAR
+6,2,0:20,CAR 24,4,0:20,41,Missed FG,CAR
+7,3,15:00,CAR 30,5,3:22,12,Punt,CAR
+8,3,5:48,CAR 30,3,0:25,0,Blocked Punt,CAR
+9,3,5:23,CAR 30,5,1:50,9,Punt,CAR
+10,4,13:30,CAR 30,11,5:57,22,Downs,CAR

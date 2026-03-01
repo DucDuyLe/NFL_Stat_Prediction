@@ -1,0 +1,23 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,13:24,DAL 40,9,4:29,60,Touchdown,DAL
+2,1,2:45,DAL 30,6,2:49,58,Interception,DAL
+3,2,9:51,DAL 44,7,3:28,39,Field Goal,DAL
+4,2,3:30,DAL 30,3,1:40,-10,Punt,DAL
+5,2,0:30,DAL 30,3,0:27,5,Punt,DAL
+6,3,15:00,DAL 30,8,4:28,70,Touchdown,DAL
+7,3,6:50,DAL 17,13,6:55,54,Field Goal,DAL
+8,4,10:24,DAL 30,3,0:51,-1,Punt,DAL
+9,4,6:31,DAL 20,4,1:00,14,Punt,DAL
+10,4,1:01,DAL 30,5,0:42,18,Downs,DAL
+1,1,15:00,CIN 30,3,1:36,4,Punt,CIN
+2,1,8:55,CIN 30,11,6:10,70,Touchdown,CIN
+3,2,14:56,CIN 4,8,5:05,52,Downs,CIN
+4,2,6:23,CIN 36,6,2:53,64,Touchdown,CIN
+5,2,1:50,CIN 45,7,1:20,36,Field Goal,CIN
+6,2,0:03,CIN 7,1,0:03,-1,End of Half,CIN
+7,3,10:32,CIN 30,7,3:42,32,Interception,CIN
+8,4,14:55,CIN 32,9,4:31,58,Field Goal,CIN
+9,4,9:33,CIN 26,5,3:02,13,Punt,CIN
+10,4,5:31,CIN 14,6,3:38,15,Punt,CIN
+11,4,1:53,CIN 43,3,0:52,57,Touchdown,CIN
+12,4,0:19,DAL 48,1,0:19,-1,End of Game,CIN

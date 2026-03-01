@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,JAX 30,13,6:23,70,Touchdown,JAX
+2,1,5:01,JAX 34,4,2:02,7,Interception,JAX
+3,2,13:48,JAX 13,18,11:07,77,Field Goal,JAX
+4,2,1:36,JAX 22,11,1:36,73,Field Goal,JAX
+5,3,10:28,JAX 30,7,2:23,45,Field Goal,JAX
+6,3,4:33,JAX 20,3,1:32,9,Punt,JAX
+7,4,14:50,JAX 27,8,3:52,73,Touchdown,JAX
+8,4,7:47,JAX 38,5,3:28,16,Punt,JAX
+9,4,3:24,JAX 33,7,1:33,42,Field Goal,JAX
+10,4,1:05,JAX 30,5,0:28,23,Interception,JAX
+1,1,8:37,NYJ 30,7,3:36,70,Touchdown,NYJ
+2,1,2:59,NYJ 12,7,4:11,44,Punt,NYJ
+3,2,2:41,NYJ 20,3,1:05,2,Punt,NYJ
+4,3,15:00,NYJ 30,7,4:32,45,Field Goal,NYJ
+5,3,8:05,NYJ 30,7,3:32,70,Touchdown,NYJ
+6,3,3:01,NYJ 14,5,3:11,18,Punt,NYJ
+7,4,10:58,NYJ 30,8,3:11,40,Missed FG,NYJ
+8,4,4:19,NYJ 13,4,0:55,87,Touchdown,NYJ
+9,4,1:51,NYJ 30,7,0:46,70,Touchdown,NYJ
+10,4,0:37,NYJ 13,1,0:37,0,End of Game,NYJ

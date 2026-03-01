@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:17,TEN 25,3,2:07,7,Punt,TEN
+2,1,8:22,IND 27,3,1:31,27,Touchdown,TEN
+3,1,5:11,TEN 18,15,9:02,56,Field Goal,TEN
+4,2,7:35,TEN 20,5,3:56,16,Punt,TEN
+5,2,0:19,TEN 30,1,0:19,4,End of Half,TEN
+6,3,15:00,TEN 30,14,8:41,70,Touchdown,TEN
+7,4,14:57,TEN 30,3,2:07,9,Punt,TEN
+8,4,7:27,TEN 30,3,0:24,0,Punt,TEN
+9,4,5:34,TEN 30,2,0:42,1,Interception,TEN
+10,4,3:49,TEN 6,6,1:31,19,Punt,TEN
+11,4,0:12,TEN 3,1,0:12,10,End of Game,TEN
+1,1,15:00,IND 30,10,3:43,70,Touchdown,IND
+2,1,9:10,IND 36,2,0:48,0,Interception,IND
+3,1,6:51,IND 30,3,1:40,1,Punt,IND
+4,2,11:09,IND 15,6,3:34,25,Punt,IND
+5,2,3:39,IND 29,10,3:20,63,Field Goal,IND
+6,3,6:19,IND 30,15,6:22,66,Field Goal,IND
+7,4,12:50,IND 25,11,5:23,75,Touchdown,IND
+8,4,7:03,IND 26,3,1:29,4,Punt,IND
+9,4,4:52,IND 37,3,1:03,3,Punt,IND
+10,4,2:18,IND 20,5,2:06,20,Punt,IND

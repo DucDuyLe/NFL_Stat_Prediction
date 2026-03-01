@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,LAC 30,9,5:15,70,Touchdown,LAC
+2,1,6:31,LAC 13,6,3:34,13,Punt,LAC
+3,1,1:59,LAC 36,11,5:33,40,Field Goal,LAC
+4,2,7:48,LAC 30,5,3:54,18,Punt,LAC
+5,2,0:24,LAC 30,5,0:24,36,Field Goal,LAC
+6,3,9:29,LAC 30,10,5:21,36,Field Goal,LAC
+7,4,12:32,LAC 30,3,1:47,4,Punt,LAC
+8,4,7:24,LAC 45,3,0:53,7,Punt,LAC
+9,4,3:08,LAC 37,11,2:22,63,Touchdown,LAC
+1,1,9:45,BAL 30,5,3:14,0,Punt,BAL
+2,1,2:57,BAL 16,3,0:58,5,Punt,BAL
+3,2,11:26,BAL 30,7,3:38,70,Touchdown,BAL
+4,2,3:54,BAL 7,8,3:30,93,Touchdown,BAL
+5,3,15:00,BAL 30,10,5:31,43,Field Goal,BAL
+6,3,4:08,BAL 30,14,6:36,70,Touchdown,BAL
+7,4,10:45,BAL 28,6,3:21,72,Touchdown,BAL
+8,4,6:31,BAL 9,6,3:23,10,Punt,BAL
+9,4,0:46,LAC 44,2,0:46,-2,End of Game,BAL

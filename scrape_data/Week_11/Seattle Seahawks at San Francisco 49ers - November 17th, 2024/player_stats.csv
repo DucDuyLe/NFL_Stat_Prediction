@@ -1,0 +1,37 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Johnathan Hankins,SEA,1,0,0,0,1,0.0,1,0,1,0,0,0,0,0,0,DT,0,0%,17,27%,0,0%
+Derick Hall,SEA,0,0,0,0,0,1.0,3,2,1,1,1,0,0,0,0,LB,0,0%,34,54%,0,0%
+Dre'Mont Jones,SEA,0,0,0,0,0,1.0,1,1,0,1,1,0,0,0,0,DE,0,0%,33,52%,3,14%
+Ernest Jones,SEA,0,0,0,0,0,0.0,13,6,7,0,0,0,0,0,0,LB,0,0%,63,100%,3,14%
+Tyrice Knight,SEA,0,0,0,0,0,0.0,10,4,6,0,1,0,0,0,0,LB,0,0%,51,81%,3,14%
+Julian Love,SEA,0,0,0,0,0,0.0,9,7,2,1,0,0,0,0,0,SS,0,0%,63,100%,5,24%
+Devon Witherspoon,SEA,0,0,0,0,3,0.0,8,3,5,0,0,0,0,0,0,CB,0,0%,63,100%,3,14%
+Coby Bryant,SEA,0,0,0,0,0,0.0,5,3,2,1,0,0,0,0,0,CB,0,0%,63,100%,3,14%
+Riq Woolen,SEA,0,0,0,0,0,0.0,5,3,2,0,0,0,0,0,0,CB,0,0%,61,97%,3,14%
+Leonard Williams,SEA,0,0,0,0,0,0.0,4,2,2,0,0,0,0,0,0,DT,0,0%,49,78%,3,14%
+Boye Mafe,SEA,0,0,0,0,2,0.0,2,0,2,0,0,0,0,0,0,LB,0,0%,44,70%,0,0%
+Byron Murphy,SEA,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,DT,0,0%,32,51%,3,14%
+Patrick O'Connell,SEA,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,LB,0,0%,0,0%,10,48%
+Ty Okada,SEA,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,SS,0,0%,25,40%,5,24%
+Pharaoh Brown,SEA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,TE,22,37%,0,0%,10,48%
+Josh Jobe,SEA,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,33,52%,3,14%
+Jarran Reed,SEA,0,0,0,0,0,0.0,1,0,1,0,1,0,0,0,0,NT,0,0%,36,57%,3,14%
+Josh Ross,SEA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,0,0%,14,67%
+Geno Smith,SEA,0,0,0,0,0,0.0,0,0,0,0,0,1,-17,0,0,QB,60,100%,0,0%,0,0%
+Isaac Yiadom,SFO,1,11,0,11,1,0.0,4,3,1,0,0,0,0,0,0,CB,0,0%,49,82%,10,48%
+Nick Bosa,SFO,0,0,0,0,0,1.5,4,2,2,2,2,0,0,0,0,DE,0,0%,26,43%,0,0%
+Leonard Floyd,SFO,0,0,0,0,0,1.5,3,2,1,1,3,0,0,0,0,DE,0,0%,38,63%,0,0%
+Yetur Gross-Matos,SFO,0,0,0,0,0,1.0,2,1,1,1,1,0,0,0,0,LB,0,0%,37,62%,1,5%
+Renardo Green,SFO,0,0,0,0,1,0.0,8,7,1,0,0,0,0,0,0,CB,0,0%,56,93%,0,0%
+Deommodore Lenoir,SFO,0,0,0,0,0,0.0,8,8,0,0,0,0,0,0,0,CB,0,0%,59,98%,4,19%
+De'Vondre Campbell,SFO,0,0,0,0,0,0.0,7,2,5,0,0,0,0,0,0,LB,0,0%,60,100%,4,19%
+Malik Mustapha,SFO,0,0,0,0,0,0.0,6,3,3,0,0,0,0,0,0,FS,0,0%,60,100%,0,0%
+Ji'Ayir Brown,SFO,0,0,0,0,0,0.0,5,2,3,0,0,0,0,0,0,SS,0,0%,60,100%,4,19%
+Sam Okuayinonu,SFO,0,0,0,0,0,0.0,3,2,1,0,1,0,0,0,0,DE,0,0%,34,57%,2,10%
+Fred Warner,SFO,0,0,0,0,0,0.0,3,1,2,0,0,0,0,0,0,LB,0,0%,60,100%,4,19%
+Maliek Collins,SFO,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,DT,0,0%,46,77%,4,19%
+Kalia Davis,SFO,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DT,0,0%,10,17%,0,0%
+Jordan Elliott,SFO,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DT,0,0%,31,52%,4,19%
+Brayden Willis,SFO,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,TE,0,0%,0,0%,14,67%
+Dee Winters,SFO,0,0,0,0,1,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,10,17%,14,67%

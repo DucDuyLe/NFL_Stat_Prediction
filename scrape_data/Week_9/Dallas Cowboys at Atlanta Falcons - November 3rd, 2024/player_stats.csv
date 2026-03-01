@@ -1,0 +1,43 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Carl Lawson,DAL,0,0,0,0,0,2.0,2,2,0,2,2,0,0,0,1,DE,0,0%,36,63%,4,15%
+Eric Kendricks,DAL,0,0,0,0,0,0.0,9,5,4,0,0,0,0,0,1,LB,0,0%,57,100%,0,0%
+Donovan Wilson,DAL,0,0,0,0,0,0.0,8,4,4,1,0,1,0,0,0,SS,0,0%,50,88%,0,0%
+Caelen Carson,DAL,0,0,0,0,0,0.0,7,6,1,0,0,0,0,0,0,CB,0,0%,54,95%,0,0%
+DeMarvion Overshown,DAL,0,0,0,0,0,0.0,7,4,3,3,0,0,0,0,0,LB,0,0%,56,98%,0,0%
+Jourdan Lewis,DAL,0,0,0,0,0,0.0,6,4,2,1,0,0,0,0,0,CB,0,0%,55,97%,0,0%
+Chauncey Golston,DAL,0,0,0,0,0,0.0,5,2,3,0,0,0,0,0,0,DE,0,0%,53,93%,7,27%
+Trevon Diggs,DAL,0,0,0,0,2,0.0,3,1,2,0,0,0,0,0,0,CB,0,0%,57,100%,0,0%
+Malik Hooker,DAL,0,0,0,0,0,0.0,3,1,2,0,0,0,0,0,0,FS,0,0%,55,97%,0,0%
+Buddy Johnson,DAL,0,0,0,0,0,0.0,3,1,2,0,0,0,0,0,0,LB,0,0%,0,0%,23,88%
+Osa Odighizuwa,DAL,0,0,0,0,0,0.0,3,2,1,0,1,0,0,0,0,DT,0,0%,42,74%,4,15%
+Hunter Luepke,DAL,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,FB,17,22%,0,0%,9,35%
+Nick Vigil,DAL,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,LB,0,0%,0,0%,20,77%
+Damone Clark,DAL,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,LB,0,0%,0,0%,23,88%
+Linval Joseph,DAL,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,NT,0,0%,18,32%,0,0%
+Carlos Watkins,DAL,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,16,28%,4,15%
+Tyrus Wheat,DAL,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,25,44%,0,0%
+Marist Liufau,DAL,0,0,0,0,1,0.0,0,0,0,0,0,0,0,0,0,LB,0,0%,5,9%,12,46%
+Israel Mukuamu,DAL,0,0,0,0,0,0.0,0,0,0,0,1,0,0,0,0,FS,0,0%,13,23%,19,73%
+Cooper Rush,DAL,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,QB,30,39%,0,0%,0,0%
+Kaden Elliss,ATL,0,0,0,0,0,1.0,13,8,5,2,3,0,0,0,0,LB,0,0%,76,99%,4,15%
+Arnold Ebiketie,ATL,0,0,0,0,0,1.0,5,3,2,1,3,0,0,0,0,LB,0,0%,54,70%,0,0%
+Grady Jarrett,ATL,0,0,0,0,0,1.0,2,2,0,1,1,0,0,0,0,DT,0,0%,33,43%,0,0%
+Nathan Landman,ATL,0,0,0,0,0,0.0,10,4,6,0,0,0,0,0,0,LB,0,0%,73,95%,9,35%
+AJ Terrell,ATL,0,0,0,0,0,0.0,9,5,4,0,0,0,0,0,0,CB,0,0%,73,95%,0,0%
+DeAundre Alford,ATL,0,0,0,0,2,0.0,8,7,1,0,0,0,0,0,0,CB,0,0%,70,91%,0,0%
+Jessie Bates III,ATL,0,0,0,0,1,0.0,6,3,3,0,0,0,0,0,0,FS,0,0%,77,100%,1,4%
+Justin Simmons,ATL,0,0,0,0,0,0.0,4,3,1,0,0,0,0,0,0,FS,0,0%,77,100%,0,0%
+Natrone Brooks,ATL,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,CB,0,0%,0,0%,18,69%
+DeAngelo Malone,ATL,0,0,0,0,0,0.0,2,2,0,1,0,0,0,0,0,LB,0,0%,23,30%,21,81%
+David Onyemata,ATL,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,DT,0,0%,34,44%,3,12%
+Ta'Quon Graham,ATL,0,0,0,0,0,0.0,1,0,1,0,1,0,0,0,0,DE,0,0%,17,22%,3,12%
+Demone Harris,ATL,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,38,49%,3,12%
+Mike Hughes,ATL,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,77,100%,0,0%
+Matt Judon,ATL,0,0,0,0,1,0.0,1,1,0,0,0,0,0,0,0,LB,0,0%,40,52%,0,0%
+Bradley Pinion,ATL,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,P,0,0%,0,0%,14,54%
+James Smith-Williams,ATL,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DE,0,0%,24,31%,0,0%
+Avery Williams,ATL,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,RB,3,5%,0,0%,22,85%
+Charlie Woerner,ATL,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,TE,26,46%,0,0%,23,88%
+Ray-Ray McCloud,ATL,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,WR,52,91%,0,0%,5,19%
+Bijan Robinson,ATL,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,RB,42,74%,0,0%,0,0%

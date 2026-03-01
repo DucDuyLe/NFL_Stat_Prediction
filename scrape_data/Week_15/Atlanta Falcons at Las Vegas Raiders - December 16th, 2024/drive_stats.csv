@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,LVR 28,10,5:45,16,Fumble,LVR
+2,1,5:19,LVR 20,3,1:35,1,Punt,LVR
+3,1,0:14,LVR 30,9,3:30,37,Field Goal,LVR
+4,2,6:17,LVR 3,2,0:42,-3,Safety,LVR
+5,2,1:54,LVR 8,6,1:54,24,End of Half,LVR
+6,3,14:46,LVR 46,3,2:33,-12,"Blocked Punt, Downs",LVR
+7,3,9:25,LVR 30,5,1:41,15,Punt,LVR
+8,3,4:15,LVR 3,3,2:15,8,Punt,LVR
+9,4,13:26,LVR 30,4,1:05,11,Punt,LVR
+10,4,9:40,LVR 9,2,0:45,-1,Interception,LVR
+11,4,5:27,LVR 32,9,2:33,68,Touchdown,LVR
+12,4,1:50,LVR 20,10,1:50,45,Interception,LVR
+1,1,9:15,LVR 48,5,3:56,10,Punt,ATL
+2,1,3:44,ATL 49,6,3:30,51,Touchdown,ATL
+3,2,11:44,ATL 20,9,5:27,37,Punt,ATL
+4,2,5:35,ATL 35,6,3:41,15,Punt,ATL
+5,3,15:00,ATL 45,1,0:14,0,Interception,ATL
+8,3,2:00,LVR 48,7,3:34,18,Field Goal,ATL
+9,4,12:21,ATL 26,4,2:41,28,Punt,ATL
+10,4,8:55,LVR 39,6,3:28,15,Missed FG,ATL
+11,4,2:54,ATL 30,5,1:04,25,Punt,ATL

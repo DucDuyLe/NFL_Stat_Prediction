@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:09,SEA 15,6,3:37,25,Punt,SEA
+2,1,5:09,SEA 16,4,3:03,12,Punt,SEA
+3,2,14:05,SEA 13,3,1:27,-4,Punt,SEA
+4,2,9:43,SEA 30,7,4:01,28,Punt,SEA
+5,2,4:39,SEA 39,7,3:25,61,Touchdown,SEA
+6,2,0:39,SEA 25,5,0:39,12,End of Half,SEA
+7,3,15:00,SEA 30,5,3:31,29,Punt,SEA
+8,3,4:58,SEA 9,11,5:07,73,Interception,SEA
+9,4,10:08,SEA 19,13,8:12,49,Field Goal,SEA
+10,4,0:11,SEA 37,1,0:11,-1,End of Game,SEA
+1,1,15:00,ARI 33,4,2:51,1,Punt,ARI
+2,1,8:32,ARI 9,6,3:23,26,Punt,ARI
+3,1,2:06,ARI 20,6,3:01,23,Punt,ARI
+4,2,12:38,,6,2:55,33,Field Goal,ARI
+5,2,5:42,ARI 6,3,1:03,1,Punt,ARI
+6,2,1:14,ARI 20,3,0:35,6,Punt,ARI
+7,3,11:29,ARI 18,8,4:17,42,Interception,ARI
+8,3,7:12,ARI 38,4,2:14,-1,Punt,ARI
+9,4,14:51,ARI 20,11,4:43,76,Field Goal,ARI
+10,4,1:56,ARI 20,8,1:45,51,Missed FG,ARI

@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,5:38,PHI 39,3,1:09,0,Punt,PHI
+2,1,2:48,PHI 37,3,1:52,9,Punt,PHI
+3,2,12:49,PHI 19,10,6:11,81,Touchdown,PHI
+4,2,6:30,DAL 39,11,4:35,26,Field Goal,PHI
+5,2,0:36,PHI 35,4,0:36,65,Touchdown,PHI
+6,3,15:00,PHI 33,12,6:57,59,Field Goal,PHI
+7,3,6:34,PHI 35,8,3:50,65,Touchdown,PHI
+8,4,14:25,PHI 25,7,4:22,75,Touchdown,PHI
+9,4,4:40,DAL 49,3,2:16,7,Punt,PHI
+10,4,1:01,PHI 15,2,1:01,-2,End of Game,PHI
+1,1,15:00,DAL 30,7,3:17,35,Interception,DAL
+2,1,11:43,DAL 30,12,6:05,70,Touchdown,DAL
+3,1,4:29,DAL 9,3,1:41,8,Punt,DAL
+4,1,0:56,DAL 20,6,3:07,21,Punt,DAL
+5,2,6:38,DAL 30,1,0:08,6,Fumble,DAL
+6,2,1:55,DAL 26,6,1:19,16,Interception,DAL
+7,3,8:03,DAL 30,3,1:29,0,Punt,DAL
+8,3,2:44,DAL 30,9,3:19,60,Fumble,DAL
+9,4,10:03,DAL 13,11,5:23,44,Missed FG,DAL
+10,4,2:24,DAL 20,3,1:23,3,Punt,DAL

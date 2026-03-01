@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:01,BUF 32,6,2:48,11,Punt,BUF
+2,2,14:16,BUF 30,4,2:20,70,Touchdown,BUF
+3,2,10:58,BUF 32,6,2:57,24,Interception,BUF
+4,2,1:48,BUF 20,7,1:35,24,Punt,BUF
+5,3,15:00,BUF 32,9,5:19,68,Touchdown,BUF
+6,3,9:04,NWE 42,6,3:02,10,Field Goal,BUF
+7,3,1:52,BUF 20,10,5:52,40,Punt,BUF
+8,4,8:26,BUF 9,6,3:57,29,Punt,BUF
+9,4,1:13,NWE 48,5,1:13,23,End of Game,BUF
+1,1,15:00,NWE 42,6,2:59,58,Touchdown,NWE
+2,1,9:13,NWE 9,16,9:57,91,Touchdown,NWE
+3,2,11:56,NWE 27,3,0:58,9,Punt,NWE
+4,2,8:01,NWE 1,10,6:13,33,Punt,NWE
+5,2,0:13,NWE 20,3,0:13,56,End of Half,NWE
+6,3,9:41,NWE 30,2,0:37,9,Fumble,NWE
+7,3,6:02,NWE 30,8,4:10,54,Interception,NWE
+8,4,11:00,NWE 10,2,0:50,-10,Fumble,NWE
+9,4,10:10,NWE 30,5,1:44,16,Punt,NWE
+10,4,4:29,NWE 25,13,3:16,75,Touchdown,NWE

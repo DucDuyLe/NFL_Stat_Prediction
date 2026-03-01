@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,DAL 15,7,2:57,13,Punt,DAL
+2,1,9:36,DAL 30,7,3:03,24,Field Goal,DAL
+3,1,2:41,DAL 30,7,3:07,60,Fumble,DAL
+4,2,9:18,DAL 7,3,1:04,0,Punt,DAL
+5,2,5:46,DAL 13,6,2:39,21,Punt,DAL
+6,2,0:25,DAL 30,3,0:23,37,Field Goal,DAL
+7,3,11:58,DAL 29,8,4:06,23,Punt,DAL
+8,3,1:36,DAL 23,7,1:49,39,Downs,DAL
+9,4,10:41,DAL 36,6,1:48,64,Touchdown,DAL
+10,4,8:53,DAL 44,7,1:46,56,Touchdown,DAL
+11,4,5:26,DAL 9,11,2:33,91,Touchdown,DAL
+1,1,12:03,BAL 29,5,2:27,71,Touchdown,BAL
+2,1,6:33,BAL 30,7,3:52,70,Touchdown,BAL
+3,2,14:34,BAL 9,8,5:16,29,Punt,BAL
+4,2,8:14,BAL 47,3,2:28,4,Punt,BAL
+5,2,3:07,BAL 12,8,2:42,88,Touchdown,BAL
+7,3,15:00,BAL 30,5,3:02,70,Touchdown,BAL
+8,3,7:52,BAL 11,8,6:16,17,Punt,BAL
+9,4,14:47,BAL 39,7,4:06,33,Missed FG,BAL
+10,4,7:07,DAL 47,3,1:41,7,Punt,BAL
+11,4,2:53,BAL 21,7,2:53,22,End of Game,BAL

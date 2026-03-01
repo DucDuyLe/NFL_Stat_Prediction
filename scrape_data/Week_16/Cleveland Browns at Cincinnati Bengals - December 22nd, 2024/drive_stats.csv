@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:12,CIN 1,8,4:58,99,Touchdown,CIN
+2,1,5:36,CIN 27,8,4:19,45,Missed FG,CIN
+3,2,14:49,CIN 26,3,1:35,8,Punt,CIN
+4,2,11:34,,9,4:02,50,Touchdown,CIN
+5,2,3:51,CIN 32,8,3:51,27,Field Goal,CIN
+6,3,15:00,CIN 25,6,3:50,12,Punt,CIN
+7,3,5:50,CIN 26,3,1:36,-6,Punt,CIN
+8,4,13:32,CIN 20,3,2:12,9,Punt,CIN
+9,4,8:20,CIN 33,7,3:53,46,Fumble,CIN
+10,4,1:54,CLE 36,2,0:10,36,Touchdown,CIN
+11,4,0:22,CLE 43,1,0:22,-1,End of Game,CIN
+1,1,15:00,CLE 23,5,2:48,76,Fumble,CLE
+2,1,7:14,CLE 27,3,1:38,2,Punt,CLE
+3,1,1:17,CLE 37,3,1:28,-1,Punt,CLE
+4,2,13:14,CLE 23,3,1:40,-6,Punt,CLE
+5,2,7:32,CLE 19,5,3:41,15,Punt,CLE
+6,3,11:10,CLE 30,11,5:20,70,Touchdown,CLE
+7,3,4:14,CLE 36,12,5:42,56,Interception,CLE
+8,4,11:20,CLE 15,6,3:00,26,Interception,CLE
+9,4,4:27,CLE 21,10,2:33,15,Downs,CLE
+10,4,1:44,CLE 30,5,1:22,13,Downs,CLE

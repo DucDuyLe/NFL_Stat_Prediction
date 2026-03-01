@@ -1,0 +1,25 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:44,SFO 13,7,4:30,55,Field Goal,SFO
+2,1,4:27,SFO 8,5,1:54,26,Punt,SFO
+3,2,10:58,SFO 34,7,4:26,23,Downs,SFO
+4,2,2:56,SFO 35,6,1:26,39,Field Goal,SFO
+5,2,0:54,SFO 17,5,0:44,36,Punt,SFO
+6,3,15:00,SFO 40,5,2:03,60,Touchdown,SFO
+7,3,11:30,DAL 32,7,4:16,32,Touchdown,SFO
+8,3,6:09,SFO 25,9,5:33,75,Touchdown,SFO
+9,4,13:34,SFO 17,3,1:37,9,Punt,SFO
+10,4,7:58,SFO 31,6,3:33,47,Field Goal,SFO
+11,4,3:32,SFO 30,3,0:27,6,Punt,SFO
+12,4,2:43,DAL 25,4,2:43,21,End of Game,SFO
+1,1,15:00,DAL 25,5,3:16,16,Punt,DAL
+2,1,7:14,DAL 32,5,2:47,23,Interception,DAL
+3,1,2:33,DAL 35,11,6:35,65,Touchdown,DAL
+4,2,6:32,DAL 43,8,3:36,46,Field Goal,DAL
+5,2,1:30,DAL 33,3,0:36,7,Punt,DAL
+6,2,0:10,DAL 2,1,0:10,-1,End of Half,DAL
+7,3,12:57,DAL 11,3,1:27,6,Interception,DAL
+8,3,7:14,DAL 26,3,1:05,6,Punt,DAL
+9,3,0:36,DAL 40,3,2:02,3,Punt,DAL
+10,4,11:57,DAL 30,10,3:59,70,Touchdown,DAL
+11,4,4:25,DAL 30,4,0:53,70,Touchdown,DAL
+12,4,3:05,DAL 25,4,0:22,0,Downs,DAL

@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,JAX 20,5,3:17,15,Punt,JAX
+2,1,2:29,JAX 30,3,1:02,5,Punt,JAX
+3,2,9:52,JAX 30,11,5:08,66,Field Goal,JAX
+4,2,0:27,JAX 30,1,0:27,0,End of Half,JAX
+5,3,14:16,JAX 20,3,1:40,-7,Punt,JAX
+6,3,10:20,JAX 30,11,4:32,45,Missed FG,JAX
+7,3,2:29,JAX 28,3,1:18,72,Touchdown,JAX
+8,4,14:14,JAX 10,13,6:42,83,Field Goal,JAX
+9,4,1:48,JAX 2,1,0:04,-2,Safety,JAX
+10,4,1:27,JAX 10,7,1:27,57,End of Game,JAX
+1,1,11:43,CLE 11,16,9:14,89,Touchdown,CLE
+2,1,1:27,CLE 24,12,6:35,41,Field Goal,CLE
+3,2,4:44,CLE 28,8,4:17,52,Field Goal,CLE
+4,3,15:00,CLE 30,3,0:44,6,Punt,CLE
+5,3,12:36,JAX 49,6,2:16,23,Field Goal,CLE
+6,3,5:48,CLE 33,5,3:19,8,Punt,CLE
+7,3,1:11,CLE 30,3,1:57,3,Punt,CLE
+8,4,7:32,CLE 30,12,5:44,29,Punt,CLE
+9,4,1:44,JAX 42,3,0:17,4,Punt,CLE

@@ -1,0 +1,26 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:07,LAR 11,7,3:31,36,Punt,LAR
+2,1,4:32,LAR 24,4,1:59,11,Punt,LAR
+3,2,14:04,LAR 30,6,3:12,21,Downs,LAR
+4,2,9:13,LAR 20,3,2:09,9,Punt,LAR
+5,2,4:47,LVR 47,4,1:47,47,Touchdown,LAR
+6,3,15:00,LAR 30,3,1:03,6,Punt,LAR
+7,3,12:26,LAR 40,5,3:05,16,Punt,LAR
+8,3,8:31,LVR 31,2,1:01,31,Touchdown,LAR
+9,3,2:25,LAR 30,4,1:19,17,Interception,LAR
+10,4,14:52,LAR 30,9,4:41,54,Missed FG,LAR
+11,4,2:46,LAR 30,4,1:07,23,Punt,LAR
+12,4,1:18,LVR 32,2,1:18,-2,End of Game,LAR
+1,1,15:00,LVR 30,6,2:53,19,Punt,LVR
+2,1,8:36,LVR 8,7,4:04,22,Punt,LVR
+3,1,2:33,LVR 24,9,3:29,56,Field Goal,LVR
+4,2,10:52,LVR 49,3,1:39,3,Punt,LVR
+5,2,7:04,LVR 28,4,2:17,13,Interception,LVR
+6,2,3:00,LVR 30,5,1:46,3,Fumble,LVR
+7,2,1:14,LVR 30,8,1:14,41,Field Goal,LVR
+8,3,13:57,LVR 10,3,1:31,2,Punt,LVR
+9,3,9:21,LVR 20,3,0:50,4,Interception,LVR
+10,3,7:30,LVR 30,10,5:05,50,Field Goal,LVR
+11,3,1:06,LAR 14,4,1:14,5,Field Goal,LVR
+12,4,10:11,LVR 25,15,7:25,66,Field Goal,LVR
+13,4,1:39,LVR 11,3,0:21,0,Interception,LVR

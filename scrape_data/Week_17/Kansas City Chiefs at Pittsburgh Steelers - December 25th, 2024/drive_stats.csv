@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,PIT 30,3,1:45,-3,Punt,PIT
+2,1,9:19,PIT 23,5,2:46,4,Punt,PIT
+3,1,4:00,PIT 23,4,1:51,59,Interception,PIT
+4,1,0:36,PIT 28,11,5:08,72,Touchdown,PIT
+5,2,6:06,PIT 20,9,5:02,30,Punt,PIT
+6,2,0:31,PIT 20,3,0:31,14,End of Half,PIT
+7,3,12:21,PIT 30,12,6:36,52,Field Goal,PIT
+8,4,14:56,PIT 30,3,0:54,5,Fumble,PIT
+9,4,12:38,PIT 30,9,2:40,43,Downs,PIT
+10,4,6:32,PIT 14,3,0:38,8,Punt,PIT
+11,4,3:31,PIT 7,12,3:31,80,End of Game,PIT
+1,1,13:15,PIT 42,8,3:56,42,Touchdown,KAN
+2,1,6:33,KAN 21,7,2:33,79,Touchdown,KAN
+3,1,2:09,KAN 20,3,1:33,8,Punt,KAN
+4,2,10:28,KAN 31,7,4:22,29,Punt,KAN
+5,2,1:04,KAN 21,3,0:33,7,Punt,KAN
+6,3,15:00,KAN 33,8,2:39,54,Field Goal,KAN
+7,3,5:45,KAN 23,11,5:49,77,Touchdown,KAN
+8,4,14:02,PIT 34,4,1:24,34,Touchdown,KAN
+9,4,9:58,KAN 27,5,3:26,15,Punt,KAN
+10,4,5:54,KAN 29,3,2:23,9,Punt,KAN

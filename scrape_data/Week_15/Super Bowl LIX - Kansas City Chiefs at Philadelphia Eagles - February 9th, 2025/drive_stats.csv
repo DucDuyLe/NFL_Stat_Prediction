@@ -1,0 +1,27 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,PHI 30,5,3:39,10,Punt,PHI
+2,1,9:40,PHI 31,7,3:25,69,Touchdown,PHI
+3,1,4:36,PHI 20,11,5:21,50,Interception,PHI
+4,2,12:37,PHI 43,7,3:59,27,Field Goal,PHI
+5,2,4:49,PHI 34,7,3:00,17,Punt,PHI
+6,2,1:45,KAN 14,2,0:10,14,Touchdown,PHI
+7,2,0:25,PHI 37,1,0:25,2,End of Half,PHI
+8,3,12:00,PHI 20,12,6:42,69,Field Goal,PHI
+9,3,2:47,KAN 46,1,0:07,46,Touchdown,PHI
+10,3,0:34,PHI 30,10,5:43,40,Field Goal,PHI
+11,4,9:42,KAN 33,4,1:41,1,Field Goal,PHI
+12,4,2:54,PHI 46,4,0:58,4,Downs,PHI
+13,4,1:48,KAN 44,3,1:48,-4,End of Game,PHI
+1,1,11:21,KAN 12,4,1:41,12,Punt,KAN
+2,1,6:15,KAN 33,3,1:39,7,Punt,KAN
+3,2,14:15,KAN 2,3,1:38,7,Punt,KAN
+4,2,8:38,KAN 30,3,1:35,-6,Interception,KAN
+5,2,7:03,KAN 30,3,2:14,-6,Punt,KAN
+6,2,1:49,KAN 6,1,0:04,0,Interception,KAN
+7,2,1:35,KAN 30,3,1:10,-1,Punt,KAN
+8,3,15:00,KAN 30,5,3:00,15,Punt,KAN
+9,3,5:18,KAN 30,5,2:31,17,Downs,KAN
+10,3,2:40,KAN 10,5,2:06,90,Touchdown,KAN
+11,4,9:51,KAN 30,1,0:09,-11,Fumble,KAN
+12,4,8:01,KAN 25,12,5:07,75,Touchdown,KAN
+13,4,1:56,,1,0:08,50,Touchdown,KAN

@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,10:43,LAR 30,9,4:05,70,Touchdown,LAR
+2,1,0:53,LAR 30,10,5:48,70,Touchdown,LAR
+3,2,9:06,LAR 12,6,4:20,10,Punt,LAR
+4,2,2:50,LAR 11,8,2:15,39,Punt,LAR
+5,3,15:00,LAR 30,6,2:52,24,Interception,LAR
+6,3,6:22,LAR 30,8,3:46,70,Touchdown,LAR
+7,4,12:47,LAR 30,10,6:30,70,Touchdown,LAR
+8,4,4:11,LAR 19,6,2:25,35,Punt,LAR
+9,4,1:36,MIN 33,3,1:36,-4,End of Game,LAR
+1,1,15:00,MIN 30,8,4:17,70,Touchdown,MIN
+2,1,6:38,MIN 30,10,5:45,70,Touchdown,MIN
+3,2,10:05,MIN 30,3,0:59,1,Punt,MIN
+4,2,4:46,MIN 42,3,1:56,-6,Punt,MIN
+5,2,0:35,MIN 3,2,0:35,1,End of Half,MIN
+6,3,12:08,MIN 27,11,5:46,68,Field Goal,MIN
+7,3,2:36,MIN 30,9,4:49,53,Field Goal,MIN
+8,4,6:17,MIN 30,4,2:06,14,Punt,MIN
+9,4,1:46,MIN 5,2,0:10,-5,Safety,MIN

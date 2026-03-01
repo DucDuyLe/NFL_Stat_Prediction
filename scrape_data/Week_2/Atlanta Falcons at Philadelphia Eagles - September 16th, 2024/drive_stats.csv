@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,PHI 33,4,3:00,19,Punt,PHI
+2,1,9:55,PHI 36,10,5:17,55,Downs,PHI
+3,1,1:54,PHI 25,3,1:37,6,Punt,PHI
+4,2,11:22,PHI 30,11,6:07,70,Touchdown,PHI
+5,2,0:06,PHI 30,1,0:06,-1,End of Half,PHI
+6,3,10:12,PHI 30,11,5:44,59,Field Goal,PHI
+7,3,1:21,PHI 30,17,9:34,70,Touchdown,PHI
+8,4,5:38,ATL 39,11,3:59,29,Field Goal,PHI
+9,4,0:34,PHI 30,2,0:15,13,Interception,PHI
+1,1,12:00,ATL 8,5,2:05,20,Punt,ATL
+2,1,4:38,ATL 9,5,2:44,22,Punt,ATL
+3,1,0:17,ATL 27,8,3:55,52,Field Goal,ATL
+4,2,5:15,ATL 14,15,5:09,82,Field Goal,ATL
+5,3,15:00,ATL 30,9,4:48,54,Field Goal,ATL
+6,3,4:28,ATL 30,7,3:07,70,Touchdown,ATL
+7,4,6:47,ATL 30,4,1:09,9,Downs,ATL
+8,4,1:39,ATL 30,6,1:05,70,Touchdown,ATL
+9,4,0:19,ATL 32,2,0:19,-2,End of Game,ATL

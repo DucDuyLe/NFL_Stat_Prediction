@@ -1,0 +1,24 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,DAL 30,9,3:39,54,Field Goal,DAL
+2,1,9:06,DAL 30,9,4:32,63,Interception,DAL
+3,2,13:28,DAL 30,3,0:58,0,Punt,DAL
+4,2,11:39,DAL 30,3,1:22,-10,Punt,DAL
+5,2,3:57,DAL 30,4,1:18,8,Downs,DAL
+6,2,0:36,DET 30,4,0:28,1,Field Goal,DAL
+7,3,12:35,DAL 29,10,3:47,39,Field Goal,DAL
+8,3,5:26,DAL 30,4,1:02,32,Fumble,DAL
+9,4,14:12,DAL 28,4,0:50,4,Interception,DAL
+10,4,13:18,DAL 41,11,5:16,54,Interception,DAL
+11,4,4:23,DAL 40,7,2:05,29,Fumble,DAL
+1,1,11:21,DET 30,5,2:15,70,Touchdown,DET
+2,1,4:34,DET 20,12,6:06,58,Field Goal,DET
+3,2,12:30,DET 37,3,0:51,63,Touchdown,DET
+4,2,10:17,DET 31,11,6:20,39,Field Goal,DET
+5,2,2:39,DAL 38,6,2:03,38,Touchdown,DET
+6,2,0:08,DET 30,1,0:08,-1,End of Half,DET
+7,3,15:00,DET 30,5,2:25,70,Touchdown,DET
+8,3,8:48,DET 41,6,3:22,44,Field Goal,DET
+9,3,4:24,DET 28,9,5:12,57,Field Goal,DET
+10,4,13:22,DAL 4,1,0:04,4,Touchdown,DET
+11,4,8:02,DET 20,7,3:39,40,Downs,DET
+12,4,2:18,DET 33,4,2:18,10,End of Game,DET

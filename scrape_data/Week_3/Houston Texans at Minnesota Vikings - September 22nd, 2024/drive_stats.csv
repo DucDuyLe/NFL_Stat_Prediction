@@ -1,0 +1,23 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,14:24,HOU 21,6,2:21,21,Touchdown,MIN
+2,1,4:31,MIN 44,6,3:23,56,Touchdown,MIN
+3,2,14:50,MIN 16,3,1:30,-9,Punt,MIN
+4,2,8:37,MIN 20,5,2:51,27,Punt,MIN
+5,2,1:51,MIN 13,7,1:17,26,Punt,MIN
+6,3,15:00,MIN 23,8,4:38,77,Touchdown,MIN
+7,3,9:02,MIN 33,3,1:35,-10,Punt,MIN
+8,3,3:56,MIN 40,10,4:03,43,Field Goal,MIN
+9,4,14:01,MIN 47,7,3:47,53,Touchdown,MIN
+10,4,7:49,MIN 45,6,3:06,15,Field Goal,MIN
+11,4,0:47,MIN 3,1,0:47,0,End of Game,MIN
+1,1,15:00,HOU 30,1,0:36,-10,Interception,HOU
+2,1,12:03,HOU 30,13,7:32,34,Missed FG,HOU
+3,1,1:08,HOU 30,3,1:18,2,Punt,HOU
+4,2,13:20,HOU 39,7,4:43,21,Punt,HOU
+5,2,5:46,HOU 16,6,3:55,31,Punt,HOU
+6,2,0:34,HOU 13,3,0:34,4,End of Half,HOU
+7,3,10:22,HOU 30,3,1:20,2,Punt,HOU
+8,3,7:27,HOU 28,7,3:31,72,Touchdown,HOU
+9,4,14:53,HOU 30,3,0:52,3,Interception,HOU
+10,4,10:14,HOU 30,5,2:25,25,Downs,HOU
+11,4,4:43,HOU 25,13,3:56,72,Downs,HOU

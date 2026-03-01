@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,NYJ 30,8,3:54,54,Field Goal,NYJ
+2,1,6:12,NYJ 30,9,4:11,70,Touchdown,NYJ
+3,1,0:25,NYJ 20,6,3:19,15,Punt,NYJ
+4,2,6:54,NYJ 38,5,4:05,11,Punt,NYJ
+5,2,0:21,NYJ 30,3,0:21,70,Touchdown,NYJ
+6,3,11:06,NYJ 37,10,4:53,60,Field Goal,NYJ
+7,3,4:25,NYJ 26,7,3:30,60,Missed FG,NYJ
+8,4,14:06,NYJ 34,9,4:22,41,Missed FG,NYJ
+9,4,3:43,NYJ 30,6,1:51,10,Interception,NYJ
+1,1,11:06,BUF 30,9,4:54,70,Touchdown,BUF
+2,1,2:01,BUF 30,3,1:36,8,Punt,BUF
+3,2,12:06,BUF 10,10,5:12,90,Touchdown,BUF
+4,2,2:49,BUF 20,10,2:28,80,Touchdown,BUF
+5,3,15:00,BUF 23,7,3:54,48,Missed FG,BUF
+6,3,6:13,BUF 30,3,1:48,4,Punt,BUF
+7,3,0:55,BUF 22,3,1:49,-5,Punt,BUF
+8,4,9:44,BUF 33,11,6:01,64,Field Goal,BUF
+9,4,1:52,BUF 18,6,1:52,9,End of Game,BUF

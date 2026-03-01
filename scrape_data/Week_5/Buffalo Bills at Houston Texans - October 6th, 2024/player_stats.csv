@@ -1,0 +1,41 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Terrel Bernard,BUF,1,1,0,1,1,0.0,5,2,3,0,0,0,0,0,0,LB,0,0%,68,100%,6,19%
+Dawuane Smoot,BUF,0,0,0,0,0,1.0,1,1,0,0,0,0,0,0,1,DE,0,0%,40,59%,5,16%
+Dorian Williams,BUF,0,0,0,0,0,0.0,12,10,2,0,0,1,0,0,0,LB,0,0%,53,78%,11,35%
+Damar Hamlin,BUF,0,0,0,0,0,0.0,9,7,2,0,0,0,0,0,0,SS,0,0%,68,100%,0,0%
+Cameron Lewis,BUF,0,0,0,0,0,0.0,9,7,2,1,0,0,0,0,0,FS,0,0%,68,100%,11,35%
+DaQuan Jones,BUF,0,0,0,0,0,0.0,6,5,1,1,0,0,0,0,0,DT,0,0%,35,51%,0,0%
+Christian Benford,BUF,0,0,0,0,0,0.0,5,4,1,1,0,0,0,0,0,CB,0,0%,68,100%,3,10%
+Cole Bishop,BUF,0,0,0,0,0,0.0,4,2,2,0,0,0,0,0,0,CB,0,0%,68,100%,11,35%
+Rasul Douglas,BUF,0,0,0,0,0,0.0,4,4,0,2,0,0,0,0,0,CB,0,0%,68,100%,1,3%
+DeWayne Carter,BUF,0,0,0,0,0,0.0,3,3,0,2,1,0,0,0,0,DT,0,0%,36,53%,6,19%
+Ja'Marcus Ingram,BUF,0,0,0,0,0,0.0,3,2,1,0,0,0,0,0,0,CB,0,0%,16,24%,24,77%
+Zion Logue,BUF,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,DE,0,0%,20,29%,0,0%
+Javon Solomon,BUF,0,0,0,0,0,0.0,2,2,0,0,1,0,0,0,0,DE,0,0%,15,22%,21,68%
+Joe Andreessen,BUF,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,0,0%,21,68%
+Mike Edwards,BUF,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,FS,0,0%,1,1%,0,0%
+A.J. Epenesa,BUF,0,0,0,0,0,0.0,1,0,1,0,1,0,0,0,0,DE,0,0%,47,69%,6,19%
+Ty Johnson,BUF,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,RB,21,34%,0,0%,12,39%
+Gregory Rousseau,BUF,0,0,0,0,0,0.0,1,1,0,0,3,0,0,0,0,DE,0,0%,52,76%,6,19%
+Baylon Spector,BUF,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,0,0%,26,84%
+Casey Toohill,BUF,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,16,24%,4,13%
+Khalil Davis,HOU,0,0,0,0,0,1.0,2,2,0,2,1,0,0,0,0,DT,0,0%,22,36%,5,16%
+Azeez Al-Shaair,HOU,0,0,0,0,3,0.0,8,5,3,1,2,0,0,0,0,LB,0,0%,61,100%,0,0%
+Derek Stingley Jr.,HOU,0,0,0,0,1,0.0,7,4,3,0,0,0,0,0,0,CB,0,0%,61,100%,1,3%
+Henry To'oTo'o,HOU,0,0,0,0,0,0.0,6,2,4,0,0,0,0,0,0,LB,0,0%,61,100%,5,16%
+Folorunso Fatukasi,HOU,0,0,0,0,0,0.0,4,3,1,1,0,0,0,0,0,DT,0,0%,33,54%,1,3%
+Danielle Hunter,HOU,0,0,0,0,0,0.0,3,1,2,0,1,0,0,0,0,DE,0,0%,49,80%,1,3%
+Kamari Lassiter,HOU,0,0,0,0,1,0.0,3,3,0,1,0,0,0,0,0,CB,0,0%,61,100%,1,3%
+Eric Murray,HOU,0,0,0,0,1,0.0,3,3,0,0,0,0,0,0,0,FS,0,0%,49,80%,15,48%
+Calen Bullock,HOU,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,SS,0,0%,61,100%,4,13%
+Mario Edwards,HOU,0,0,0,0,0,0.0,2,2,0,0,1,0,0,0,0,DT,0,0%,35,57%,5,16%
+Jalen Pitre,HOU,0,0,0,0,0,0.0,2,1,1,0,1,0,0,0,0,FS,0,0%,58,95%,0,0%
+Jimmie Ward,HOU,0,0,0,0,0,0.0,2,2,0,1,0,0,0,0,0,FS,0,0%,12,20%,0,0%
+Will Anderson,HOU,0,0,0,0,0,0.0,1,1,0,1,2,0,0,0,0,DE,0,0%,45,74%,4,13%
+Kris Boyd,HOU,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,0,0%,25,81%
+Jamal Hill,HOU,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,0,0%,16,52%
+Dylan Horton,HOU,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,15,25%,0,0%
+Xavier Hutchinson,HOU,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,WR,48,71%,0,0%,6,19%
+M.J. Stewart,HOU,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,SS,0,0%,0,0%,26,84%
+Tim Settle,HOU,0,0,0,0,0,0.0,0,0,0,0,1,0,0,0,0,DT,0,0%,35,57%,4,13%

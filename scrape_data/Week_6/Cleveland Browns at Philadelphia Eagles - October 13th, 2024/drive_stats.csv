@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,PHI 26,3,1:03,5,Punt,PHI
+2,1,12:42,PHI 31,7,2:45,16,Punt,PHI
+3,1,4:50,PHI 11,14,6:48,58,Field Goal,PHI
+4,2,12:03,PHI 16,10,4:46,84,Touchdown,PHI
+5,2,1:58,PHI 28,6,1:44,33,Blocked FG,PHI
+6,2,0:14,PHI 30,1,0:14,-1,End of Half,PHI
+7,3,10:26,PHI 42,3,1:27,4,Punt,PHI
+8,3,6:47,PHI 47,7,3:57,27,Field Goal,PHI
+9,4,9:49,PHI 30,4,1:55,70,Touchdown,PHI
+10,4,3:54,PHI 24,10,3:54,61,End of Game,PHI
+1,1,13:57,CLE 33,3,1:15,5,Punt,CLE
+2,1,9:57,CLE 16,9,5:07,20,Punt,CLE
+3,2,13:02,CLE 30,3,0:59,1,Punt,CLE
+4,2,7:17,CLE 30,10,5:19,45,Field Goal,CLE
+5,3,15:00,CLE 30,8,4:34,36,Missed FG,CLE
+6,3,8:59,CLE 7,3,2:12,1,Punt,CLE
+7,3,2:50,CLE 30,12,8:01,39,Field Goal,CLE
+8,4,7:54,CLE 30,9,4:00,57,Field Goal,CLE

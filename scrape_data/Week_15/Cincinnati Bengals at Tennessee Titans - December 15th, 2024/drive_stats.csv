@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,14:15,CIN 29,6,3:23,29,Touchdown,TEN
+2,1,6:36,TEN 30,5,2:38,70,Touchdown,TEN
+3,2,13:55,TEN 41,8,3:50,21,Fumble,TEN
+4,2,5:13,TEN 30,5,3:14,14,Interception,TEN
+5,2,1:12,TEN 30,1,0:05,0,Interception,TEN
+7,3,15:00,TEN 30,3,2:45,-15,Punt,TEN
+8,3,8:49,TEN 3,3,1:25,18,Interception,TEN
+9,3,7:24,TEN 30,7,4:21,31,Fumble,TEN
+10,3,3:03,TEN 20,11,4:58,53,Interception,TEN
+11,4,10:29,TEN 13,9,3:39,87,Touchdown,TEN
+12,4,1:09,TEN 30,7,1:09,70,Touchdown,TEN
+1,1,15:00,CIN 20,2,0:45,-1,Interception,CIN
+2,1,10:52,CIN 30,9,4:16,70,Touchdown,CIN
+3,1,3:58,CIN 30,7,5:03,59,Fumble,CIN
+4,2,10:05,CIN 38,9,4:52,62,Touchdown,CIN
+5,2,1:59,TEN 38,3,0:47,38,Touchdown,CIN
+6,2,1:07,TEN 38,11,1:05,35,Field Goal,CIN
+7,3,12:15,CIN 33,5,3:26,29,Interception,CIN
+8,4,13:05,CIN 29,5,2:36,22,Punt,CIN
+9,4,6:50,CIN 33,14,5:41,67,Touchdown,CIN

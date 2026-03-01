@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,ATL 30,12,5:54,64,Field Goal,ATL
+2,1,4:37,ATL 30,2,0:35,9,Interception,ATL
+3,2,12:54,ATL 28,7,3:56,22,Punt,ATL
+4,2,3:50,ATL 10,9,3:18,90,Touchdown,ATL
+5,3,12:56,ATL 49,5,2:27,13,Fumble,ATL
+6,3,7:45,ATL 30,5,3:56,0,Punt,ATL
+7,3,0:25,ATL 30,3,1:08,-5,Punt,ATL
+8,4,7:09,ATL 6,3,1:56,7,Punt,ATL
+9,4,3:20,ATL 40,2,0:46,13,Interception,ATL
+10,4,0:28,ATL 30,3,0:28,-2,End of Game,ATL
+1,1,9:06,PIT 30,10,4:29,31,Field Goal,PIT
+2,1,4:02,PIT 49,10,6:08,18,Field Goal,PIT
+3,2,8:58,PIT 22,8,5:08,23,Punt,PIT
+4,2,0:32,PIT 30,4,0:32,45,Field Goal,PIT
+5,3,15:00,PIT 30,3,2:04,-9,Punt,PIT
+6,3,10:29,PIT 38,9,2:44,24,Field Goal,PIT
+7,3,3:49,PIT 32,5,3:24,46,Field Goal,PIT
+8,4,14:17,PIT 22,13,7:08,72,Downs,PIT
+9,4,5:13,PIT 38,3,1:53,-21,Punt,PIT
+10,4,2:34,ATL 18,7,2:06,11,Field Goal,PIT

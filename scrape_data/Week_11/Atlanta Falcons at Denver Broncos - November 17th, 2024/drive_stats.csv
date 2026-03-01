@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,DEN 30,9,4:29,70,Touchdown,DEN
+2,1,1:33,DEN 30,3,1:33,0,Punt,DEN
+3,2,12:23,DEN 23,9,6:07,77,Touchdown,DEN
+4,2,2:48,DEN 30,10,2:23,70,Touchdown,DEN
+5,3,13:38,ATL 45,10,4:33,45,Touchdown,DEN
+6,3,7:56,DEN 46,5,2:21,11,Punt,DEN
+7,3,2:45,DEN 32,8,4:37,41,Field Goal,DEN
+8,4,11:15,DEN 41,4,2:12,59,Touchdown,DEN
+9,4,4:53,DEN 4,3,1:50,9,Punt,DEN
+1,1,10:31,ATL 30,13,8:58,48,Field Goal,ATL
+2,2,15:00,ATL 16,6,2:37,8,Punt,ATL
+3,2,6:16,ATL 30,8,3:28,38,Field Goal,ATL
+4,2,0:25,ATL 30,3,0:25,38,End of Half,ATL
+5,3,15:00,ATL 30,3,1:22,3,Punt,ATL
+6,3,9:05,ATL 30,4,1:09,27,Interception,ATL
+7,3,5:35,ATL 6,5,2:50,16,Punt,ATL
+8,4,13:08,ATL 30,3,1:53,-8,Punt,ATL
+9,4,9:03,ATL 30,8,4:10,24,Punt,ATL
+10,4,3:03,,5,3:03,15,End of Game,ATL

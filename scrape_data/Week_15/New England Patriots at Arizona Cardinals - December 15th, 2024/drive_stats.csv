@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,10:39,ARI 43,6,3:26,26,Field Goal,ARI
+2,1,4:58,ARI 20,6,3:37,80,Touchdown,ARI
+3,2,14:17,ARI 19,8,4:46,27,Punt,ARI
+4,2,2:01,ARI 30,10,1:45,53,Field Goal,ARI
+5,3,15:00,ARI 30,10,5:53,49,Field Goal,ARI
+6,3,4:54,ARI 4,5,3:07,26,Punt,ARI
+7,3,0:31,ARI 45,9,4:52,55,Touchdown,ARI
+8,4,8:14,ARI 30,9,4:47,70,Touchdown,ARI
+9,4,1:55,NWE 39,4,1:55,11,End of Game,ARI
+1,1,15:00,NWE 30,7,4:21,36,Missed FG,NWE
+2,1,7:13,NWE 30,3,2:15,2,Punt,NWE
+3,1,1:21,NWE 30,3,2:04,2,Punt,NWE
+4,2,9:31,NWE 20,12,7:30,48,Field Goal,NWE
+5,2,0:16,NWE 21,1,0:16,2,End of Half,NWE
+6,3,9:07,NWE 30,9,4:13,66,Downs,NWE
+7,3,1:47,NWE 33,4,1:16,11,Interception,NWE
+8,4,10:39,NWE 25,6,2:25,75,Touchdown,NWE
+9,4,3:27,NWE 30,6,1:32,70,Touchdown,NWE

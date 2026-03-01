@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,13:30,MIA 10,5,2:56,12,Punt,MIA
+2,1,7:30,MIA 30,8,4:00,44,Field Goal,MIA
+3,2,14:14,MIA 31,11,4:34,49,Field Goal,MIA
+4,2,7:53,MIA 32,8,4:33,68,Touchdown,MIA
+5,2,0:47,MIA 30,4,0:47,17,End of Half,MIA
+6,3,15:00,MIA 30,8,4:03,34,Field Goal,MIA
+7,3,5:53,MIA 31,9,4:45,54,Field Goal,MIA
+8,4,12:02,MIA 30,5,2:31,20,Punt,MIA
+9,4,6:37,MIA 29,7,4:27,41,Field Goal,MIA
+10,4,1:56,MIA 38,3,0:20,62,Touchdown,MIA
+11,4,0:10,MIA 18,1,0:10,-1,End of Game,MIA
+1,1,15:00,SFO 30,3,1:30,9,Punt,SFO
+2,1,10:34,SFO 28,5,3:04,4,Punt,SFO
+3,1,3:30,SFO 30,10,4:16,70,Touchdown,SFO
+4,2,9:40,SFO 30,3,1:47,-9,Punt,SFO
+5,2,3:20,SFO 30,9,2:33,67,Field Goal,SFO
+6,3,10:57,SFO 30,9,5:04,47,Missed FG,SFO
+7,3,1:08,SFO 40,9,4:06,60,Touchdown,SFO
+8,4,9:31,SFO 10,4,2:54,27,Punt,SFO
+9,4,2:10,SFO 30,2,0:14,17,Interception,SFO
+10,4,1:36,SFO 30,9,1:26,52,Downs,SFO

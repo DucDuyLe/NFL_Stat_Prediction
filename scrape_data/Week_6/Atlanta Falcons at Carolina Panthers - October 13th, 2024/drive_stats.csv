@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,CAR 35,3,1:46,-3,Punt,CAR
+2,1,12:29,CAR 33,12,6:33,67,Touchdown,CAR
+3,1,0:38,CAR 34,3,1:33,5,Punt,CAR
+4,2,12:09,ATL 41,8,3:21,36,Field Goal,CAR
+5,2,6:03,CAR 30,4,3:04,7,Punt,CAR
+6,2,1:42,CAR 24,8,1:35,76,Touchdown,CAR
+7,3,10:04,CAR 30,11,5:13,48,Field Goal,CAR
+8,3,0:07,CAR 12,8,4:20,56,Interception,CAR
+9,4,5:38,CAR 31,4,1:29,6,Downs,CAR
+10,4,2:11,CAR 30,3,0:26,13,Interception,CAR
+1,1,13:14,ATL 21,3,0:45,6,Punt,ATL
+2,1,5:56,ATL 30,12,5:18,70,Touchdown,ATL
+3,2,14:05,ATL 17,6,1:56,26,Fumble,ATL
+4,2,8:48,ATL 24,5,2:45,76,Touchdown,ATL
+5,2,2:59,CAR 27,5,1:17,27,Touchdown,ATL
+6,2,0:07,ATL 30,1,0:07,-1,End of Half,ATL
+7,3,15:00,ATL 30,11,4:56,67,Field Goal,ATL
+8,3,4:51,ATL 30,10,4:44,57,Field Goal,ATL
+9,4,10:47,ATL 16,9,5:09,84,Touchdown,ATL
+10,4,4:09,CAR 36,6,1:58,19,Field Goal,ATL
+11,4,1:45,CAR 6,3,1:45,-4,End of Game,ATL

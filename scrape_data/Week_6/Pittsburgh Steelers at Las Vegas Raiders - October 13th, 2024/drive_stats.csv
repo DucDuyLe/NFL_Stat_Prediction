@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,10:19,LVR 30,10,5:55,70,Touchdown,LVR
+2,1,2:48,LVR 25,3,1:36,6,Punt,LVR
+3,2,12:12,LVR 30,3,1:49,9,Punt,LVR
+4,2,4:37,LVR 16,4,2:05,14,Fumble,LVR
+5,2,0:34,LVR 30,5,0:34,18,Downs,LVR
+6,3,15:00,LVR 30,6,4:02,4,"Blocked Punt, Downs",LVR
+7,3,9:20,LVR 30,3,1:40,4,Punt,LVR
+8,3,4:21,LVR 30,9,5:00,69,Fumble,LVR
+9,4,9:16,LVR 13,3,0:55,-9,Interception,LVR
+10,4,8:16,LVR 30,10,3:22,70,Touchdown,LVR
+11,4,3:55,LVR 30,4,1:11,5,Downs,LVR
+1,1,15:00,PIT 29,9,4:41,37,Field Goal,PIT
+2,1,4:24,PIT 30,3,1:36,-2,Punt,PIT
+3,1,1:12,PIT 26,10,4:00,43,Field Goal,PIT
+4,2,10:23,PIT 20,8,5:46,16,Punt,PIT
+5,2,2:32,LVR 30,6,1:58,30,Touchdown,PIT
+8,3,14:21,PIT 11,8,5:05,33,Punt,PIT
+9,3,8:21,LVR 7,1,0:05,7,Touchdown,PIT
+10,3,4:54,LVR 36,6,0:59,18,Field Goal,PIT
+11,3,2:44,LVR 35,4,2:44,9,End of Game,PIT

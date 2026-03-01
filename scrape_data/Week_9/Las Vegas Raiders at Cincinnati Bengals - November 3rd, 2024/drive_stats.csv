@@ -1,0 +1,25 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,9:36,CIN 30,13,7:57,70,Touchdown,CIN
+2,2,13:29,CIN 10,14,6:29,64,Field Goal,CIN
+3,2,2:58,CIN 30,5,2:26,70,Touchdown,CIN
+4,2,0:05,CIN 2,1,0:05,-1,End of Half,CIN
+5,3,15:00,CIN 30,7,3:33,70,Touchdown,CIN
+6,3,9:42,LVR 21,5,2:08,21,Touchdown,CIN
+7,3,6:36,CIN 23,3,1:34,5,Punt,CIN
+8,3,4:15,CIN 29,6,3:12,6,Punt,CIN
+9,4,14:06,CIN 20,2,0:49,15,Interception,CIN
+10,4,13:17,CIN 26,3,1:45,7,Punt,CIN
+11,4,6:36,CIN 36,6,0:59,64,Touchdown,CIN
+12,4,5:29,LVR 13,7,3:36,4,Field Goal,CIN
+13,4,0:41,CIN 22,1,0:41,-1,End of Game,CIN
+1,1,15:00,LVR 30,11,5:24,70,Touchdown,LVR
+2,1,1:39,LVR 30,6,3:10,18,Punt,LVR
+3,2,7:00,LVR 30,7,4:02,42,Field Goal,LVR
+4,2,0:32,LVR 30,4,0:27,18,Punt,LVR
+5,3,11:27,LVR 30,4,1:45,15,Fumble,LVR
+6,3,7:34,LVR 30,3,0:58,2,Punt,LVR
+7,3,5:02,LVR 26,3,0:47,-4,Punt,LVR
+8,3,1:03,LVR 20,3,1:57,-5,Punt,LVR
+9,4,11:32,LVR 33,12,4:56,31,Downs,LVR
+10,4,5:37,LVR 30,1,0:08,-17,Fumble,LVR
+11,4,1:53,LVR 30,6,1:12,70,Touchdown,LVR

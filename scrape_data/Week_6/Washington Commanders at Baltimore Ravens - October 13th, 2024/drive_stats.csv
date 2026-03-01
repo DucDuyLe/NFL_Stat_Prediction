@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,BAL 34,4,2:13,46,Interception,BAL
+2,1,9:11,BAL 30,10,5:26,43,Field Goal,BAL
+3,1,2:20,BAL 20,3,2:18,-10,Punt,BAL
+4,2,12:53,BAL 7,9,4:58,93,Touchdown,BAL
+5,2,4:16,BAL 22,10,3:23,78,Touchdown,BAL
+6,3,12:45,BAL 30,8,4:26,57,Field Goal,BAL
+7,3,6:50,BAL 6,8,4:42,94,Touchdown,BAL
+8,4,12:12,BAL 22,9,5:54,57,Field Goal,BAL
+9,4,2:48,BAL 30,7,2:48,38,End of Game,BAL
+1,1,12:47,BAL 49,7,3:36,25,Field Goal,WAS
+2,1,3:45,WAS 30,3,1:25,0,Punt,WAS
+3,1,0:02,,6,2:09,9,Punt,WAS
+4,2,7:55,WAS 30,8,3:39,70,Touchdown,WAS
+5,2,0:53,WAS 30,6,0:53,36,Missed FG,WAS
+6,3,15:00,WAS 30,6,2:15,33,Field Goal,WAS
+7,3,8:19,WAS 31,4,1:29,25,Punt,WAS
+8,3,2:08,WAS 30,12,4:56,70,Touchdown,WAS
+9,4,6:18,WAS 30,8,3:30,40,Field Goal,WAS

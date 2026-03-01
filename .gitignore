@@ -1,0 +1,27 @@
+# Microsoft Edge WebDriver (do not redistribute per EULA)
+msedgedriver.exe
+msedgedriver
+Driver_Notes/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Optional: large data (uncomment if you don't want to push CSVs)
+# *.csv
+# scrape_data/

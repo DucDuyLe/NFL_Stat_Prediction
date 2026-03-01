@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,13:17,LAR 34,3,1:27,7,Punt,LAR
+2,1,6:45,LAR 30,7,3:21,66,Downs,LAR
+3,1,1:57,LAR 45,13,7:10,55,Touchdown,LAR
+4,2,8:26,LAR 30,10,5:20,26,Punt,LAR
+5,3,15:00,LAR 29,5,3:02,46,Fumble,LAR
+6,3,11:15,LAR 27,8,3:14,25,Interception,LAR
+7,3,3:55,LAR 28,8,4:40,21,Punt,LAR
+8,4,6:02,LAR 9,11,2:32,91,Touchdown,LAR
+9,4,2:57,LAR 29,11,1:55,33,Downs,LAR
+1,1,15:00,GNB 30,3,1:43,-5,Punt,GNB
+2,1,11:50,GNB 4,9,5:05,96,Touchdown,GNB
+3,1,3:24,GNB 5,3,1:27,3,Punt,GNB
+4,2,9:47,GNB 30,3,1:21,1,Punt,GNB
+5,2,3:06,GNB 10,3,1:04,-2,Interception,GNB
+6,2,2:02,GNB 30,9,2:02,42,Field Goal,GNB
+7,3,11:58,GNB 30,2,0:43,70,Touchdown,GNB
+8,3,8:01,GNB 46,7,4:06,54,Touchdown,GNB
+9,4,14:15,GNB 7,14,8:13,43,Punt,GNB
+10,4,3:30,GNB 30,4,0:33,13,Punt,GNB
+11,4,1:02,GNB 38,2,1:02,-2,End of Game,GNB

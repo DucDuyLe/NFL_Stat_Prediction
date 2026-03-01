@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,KAN 37,11,4:55,34,Field Goal,KAN
+2,1,6:34,KAN 16,5,2:07,23,Punt,KAN
+3,1,0:08,KAN 12,5,2:45,21,Punt,KAN
+4,2,11:20,KAN 45,7,3:33,40,Field Goal,KAN
+5,2,6:20,KAN 9,3,1:35,8,Punt,KAN
+6,2,3:28,KAN 23,9,2:41,77,Touchdown,KAN
+7,3,7:12,KAN 15,3,1:30,9,Punt,KAN
+8,3,3:30,KAN 23,12,5:26,45,Field Goal,KAN
+9,4,4:35,KAN 40,14,4:35,47,Field Goal,KAN
+1,1,10:05,LAC 30,6,3:31,31,Punt,LAC
+2,1,4:27,LAC 2,7,4:19,53,Punt,LAC
+3,2,12:23,LAC 17,3,1:03,1,Punt,LAC
+4,2,7:47,LAC 41,3,1:27,4,Punt,LAC
+5,2,4:45,LAC 35,3,1:17,2,Punt,LAC
+6,2,0:47,LAC 21,5,0:47,31,End of Half,LAC
+7,3,15:00,LAC 21,13,7:48,79,Touchdown,LAC
+8,3,5:42,LAC 26,4,2:12,74,Touchdown,LAC
+9,4,13:04,LAC 24,14,8:29,57,Field Goal,LAC

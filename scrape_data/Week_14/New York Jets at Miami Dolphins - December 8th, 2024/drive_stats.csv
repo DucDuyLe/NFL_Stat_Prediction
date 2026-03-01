@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,MIA 30,8,4:36,70,Touchdown,MIA
+2,1,5:19,MIA 30,10,5:26,49,Field Goal,MIA
+3,2,11:56,MIA 29,12,7:00,65,Field Goal,MIA
+4,2,0:49,MIA 30,5,0:47,31,Field Goal,MIA
+5,3,11:20,MIA 30,4,2:29,22,Punt,MIA
+6,3,1:02,MIA 27,3,0:28,0,Punt,MIA
+7,4,13:23,MIA 40,9,4:19,60,Touchdown,MIA
+8,4,7:33,MIA 22,5,3:08,21,Punt,MIA
+9,4,0:52,MIA 46,6,0:45,20,Field Goal,MIA
+10,5,10:00,MIA 30,8,3:55,70,Touchdown,MIA
+1,1,10:24,NYJ 30,11,5:05,60,Field Goal,NYJ
+2,2,14:53,NYJ 30,6,2:57,70,Touchdown,NYJ
+3,2,4:56,NYJ 30,11,4:07,58,Field Goal,NYJ
+5,3,15:00,NYJ 30,7,3:40,70,Touchdown,NYJ
+6,3,8:51,NYJ 20,14,7:49,58,Field Goal,NYJ
+7,3,0:34,NYJ 17,3,2:11,-1,Punt,NYJ
+8,4,9:04,NYJ 30,3,1:31,6,Punt,NYJ
+9,4,4:25,NYJ 13,11,3:33,63,Field Goal,NYJ
+10,4,0:07,NYJ 30,1,0:07,12,End of Half,NYJ

@@ -1,0 +1,27 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,SEA 30,9,4:28,30,Punt,SEA
+2,1,9:49,SEA 40,3,1:18,1,Interception,SEA
+3,1,5:31,SEA 13,4,2:38,20,Punt,SEA
+4,1,1:18,SEA 38,3,0:53,2,Punt,SEA
+5,2,13:50,SEA 14,5,4:25,-9,Punt,SEA
+6,2,3:31,SEA 30,9,2:40,70,Touchdown,SEA
+7,2,0:27,SEA 40,3,0:22,60,Touchdown,SEA
+8,3,8:28,SEA 30,3,2:22,-9,Punt,SEA
+9,3,0:27,SEA 31,8,4:28,63,Interception,SEA
+10,4,10:59,SEA 30,3,1:10,-4,Punt,SEA
+13,4,1:54,SEA 27,8,1:03,73,Touchdown,SEA
+14,4,0:19,SEA 15,1,0:19,-1,End of Half,SEA
+15,5,10:00,SEA 30,7,2:41,54,Downs,SEA
+1,1,10:32,LAR 11,3,0:43,7,Punt,LAR
+2,1,8:31,,6,3:00,12,Punt,LAR
+3,1,2:53,LAR 21,3,1:35,5,Punt,LAR
+4,1,0:25,LAR 10,5,1:35,39,Punt,LAR
+5,2,9:25,LAR 37,11,5:54,43,Field Goal,LAR
+6,2,0:51,LAR 25,3,0:24,19,Interception,LAR
+8,3,15:00,LAR 25,11,6:32,75,Touchdown,LAR
+9,3,6:06,LAR 35,12,5:39,62,Field Goal,LAR
+10,4,9:49,LAR 29,3,1:05,2,"Blocked Punt, Downs",LAR
+11,4,6:07,LAR 7,3,1:39,7,Punt,LAR
+12,4,2:59,LAR 28,3,1:05,1,Punt,LAR
+13,4,0:51,LAR 30,3,0:32,19,Punt,LAR
+14,5,7:19,LAR 17,4,2:22,83,Touchdown,LAR

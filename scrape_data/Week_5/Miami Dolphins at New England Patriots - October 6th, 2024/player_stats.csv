@@ -1,0 +1,40 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Emmanuel Ogbah,MIA,0,0,0,0,0,1.0,4,4,0,1,1,0,0,0,0,DE,0,0%,45,75%,7,27%
+Zach Sieler,MIA,0,0,0,0,0,1.0,1,1,0,1,3,0,0,0,0,DE,0,0%,49,82%,12,46%
+Marcus Maye,MIA,0,0,0,0,1,0.0,9,5,4,0,0,0,0,0,0,FS,0,0%,60,100%,3,12%
+Jordyn Brooks,MIA,0,0,0,0,0,0.0,7,4,3,0,0,0,0,0,0,LB,0,0%,60,100%,3,12%
+Jevon Holland,MIA,0,0,0,0,1,0.0,5,4,1,0,0,0,0,0,0,SS,0,0%,44,73%,0,0%
+Kader Kohou,MIA,0,0,0,0,1,0.0,5,3,2,2,0,0,0,0,0,CB,0,0%,46,77%,0,0%
+Jalen Ramsey,MIA,0,0,0,0,2,0.0,5,4,1,0,0,0,0,0,0,CB,0,0%,60,100%,0,0%
+David Long,MIA,0,0,0,0,0,0.0,4,0,4,0,0,0,0,0,0,LB,0,0%,30,50%,3,12%
+Chop Robinson,MIA,0,0,0,0,0,0.0,3,1,2,0,1,0,0,0,0,LB,0,0%,40,67%,6,23%
+Anthony Walker,MIA,0,0,0,0,1,0.0,3,2,1,0,0,0,0,0,0,LB,0,0%,30,50%,7,27%
+Elijah Campbell,MIA,0,0,0,0,0,0.0,2,2,0,1,0,0,0,0,0,SS,0,0%,16,27%,18,69%
+Da'Shawn Hand,MIA,0,0,0,0,0,0.0,2,1,1,0,1,0,0,0,0,DE,0,0%,30,50%,7,27%
+Tyus Bowser,MIA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,33,55%,3,12%
+Tanner Conner,MIA,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,WR,0,0%,0,0%,14,54%
+Kendall Fuller,MIA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,55,92%,3,12%
+Nik Needham,MIA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,1,2%,11,42%
+Duke Riley,MIA,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,1,2%,21,81%
+Calais Campbell,MIA,0,0,0,0,0,0.0,0,0,0,0,2,0,0,0,0,DE,0,0%,34,57%,12,46%
+Alec Ingold,MIA,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,FB,42,54%,0,0%,7,27%
+Benito Jones,MIA,0,0,0,0,0,0.0,0,0,0,0,1,0,0,0,0,DT,0,0%,18,30%,0,0%
+Jason Sanders,MIA,0,0,0,0,0,0.0,0,0,0,0,0,1,-1,0,0,K,0,0%,0,0%,10,38%
+Christian Gonzalez,NWE,1,2,0,2,2,0.0,6,6,0,0,0,0,0,0,0,CB,0,0%,75,96%,0,0%
+Jaquelin Roy,NWE,0,0,0,0,0,1.0,4,3,1,1,1,0,0,0,0,NT,0,0%,22,28%,0,0%
+Josh Uche,NWE,0,0,0,0,0,1.0,2,1,1,1,1,0,0,0,0,LB,0,0%,24,31%,1,4%
+Daniel Ekuale,NWE,0,0,0,0,0,0.5,9,4,5,1,1,0,0,0,0,DT,0,0%,53,68%,5,19%
+Anfernee Jennings,NWE,0,0,0,0,0,0.5,8,3,5,0,1,0,0,0,0,LB,0,0%,54,69%,0,0%
+Dell Pettus,NWE,0,0,0,0,0,0.0,9,5,4,0,0,0,0,0,0,FS,0,0%,54,69%,18,69%
+Jaylinn Hawkins,NWE,0,0,0,0,0,0.0,8,6,2,1,0,0,0,0,0,FS,0,0%,78,100%,13,50%
+Marte Mapu,NWE,0,0,0,0,1,0.0,7,2,5,0,0,0,0,0,1,LB,0,0%,78,100%,15,58%
+Raekwon McMillan,NWE,0,0,0,0,0,0.0,7,3,4,0,0,0,0,0,0,LB,0,0%,51,65%,19,73%
+Christian Elliss,NWE,0,0,0,0,0,0.0,5,3,2,0,0,0,0,0,0,LB,0,0%,26,33%,23,88%
+Davon Godchaux,NWE,0,0,0,0,1,0.0,5,2,3,0,0,0,0,0,0,NT,0,0%,53,68%,5,19%
+Jahlani Tavai,NWE,0,0,0,0,0,0.0,5,2,3,1,0,0,0,0,0,LB,0,0%,66,85%,11,42%
+Marcus Jones,NWE,0,0,0,0,0,0.0,4,3,1,0,0,0,0,0,0,CB,0,0%,28,36%,4,15%
+Jonathan Jones,NWE,0,0,0,0,0,0.0,3,3,0,0,0,0,0,0,0,CB,0,0%,52,67%,0,0%
+Keion White,NWE,0,0,0,0,1,0.0,2,2,0,0,1,0,0,0,0,DE,0,0%,57,73%,8,31%
+Deatrich Wise Jr.,NWE,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DE,0,0%,36,46%,5,19%
+Isaiah Bolden,NWE,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,CB,0,0%,0,0%,7,27%

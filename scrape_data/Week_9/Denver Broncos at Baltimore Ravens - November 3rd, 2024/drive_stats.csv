@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,14:30,DEN 36,3,2:18,-6,Punt,BAL
+2,1,6:17,BAL 43,7,3:59,57,Touchdown,BAL
+3,2,14:55,BAL 33,5,2:51,52,Field Goal,BAL
+4,2,7:15,BAL 37,7,3:28,63,Touchdown,BAL
+5,2,0:54,BAL 30,2,0:38,70,Touchdown,BAL
+6,3,15:00,BAL 30,11,5:24,70,Touchdown,BAL
+7,3,7:32,BAL 21,10,6:11,79,Touchdown,BAL
+8,3,0:04,DEN 39,5,2:15,20,Field Goal,BAL
+9,4,8:09,BAL 15,3,2:52,5,Punt,BAL
+10,4,1:55,BAL 1,3,1:55,2,End of Game,BAL
+1,1,15:00,DEN 30,2,0:30,1,Interception,DEN
+2,1,12:12,DEN 2,11,5:55,54,Downs,DEN
+3,1,2:18,DEN 23,7,2:23,44,Downs,DEN
+4,2,12:04,DEN 30,11,4:49,70,Touchdown,DEN
+5,2,3:47,DEN 30,11,2:53,51,Field Goal,DEN
+6,2,0:16,DEN 32,1,0:16,-1,End of Half,DEN
+7,3,9:36,DEN 30,3,2:04,-1,Punt,DEN
+8,3,1:21,DEN 15,3,1:17,-1,Punt,DEN
+9,4,12:49,DEN 35,11,4:40,51,Downs,DEN
+10,4,5:17,DEN 40,9,3:22,59,Downs,DEN

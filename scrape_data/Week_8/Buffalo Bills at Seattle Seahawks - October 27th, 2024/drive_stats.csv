@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,SEA 30,3,1:02,1,Punt,SEA
+2,1,4:51,SEA 30,3,1:30,2,Punt,SEA
+3,1,0:18,SEA 9,13,7:04,71,Field Goal,SEA
+4,2,6:43,BUF 7,4,1:59,0,Downs,SEA
+5,2,0:18,SEA 30,1,0:18,-1,End of Half,SEA
+6,3,8:31,SEA 30,6,2:32,30,Interception,SEA
+7,3,1:57,SEA 20,3,1:54,-5,Punt,SEA
+8,4,11:19,SEA 30,9,3:17,70,Touchdown,SEA
+9,4,7:23,SEA 10,6,2:21,19,Punt,SEA
+1,1,13:58,BUF 10,14,9:07,90,Touchdown,BUF
+2,1,3:21,BUF 12,6,3:03,30,Punt,BUF
+3,2,8:14,BUF 30,3,1:31,7,Interception,BUF
+4,2,4:44,BUF 7,12,4:26,93,Touchdown,BUF
+5,3,15:00,BUF 23,11,6:29,69,Field Goal,BUF
+6,3,5:59,BUF 49,7,4:02,51,Touchdown,BUF
+7,3,0:03,BUF 27,7,3:44,73,Touchdown,BUF
+8,4,8:02,BUF 15,3,0:39,7,Punt,BUF
+9,4,5:02,BUF 25,3,2:19,9,Punt,BUF
+10,4,2:43,SEA 26,4,2:43,8,End of Game,BUF

@@ -1,0 +1,29 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,10:05,NOR 30,3,1:23,27,Fumble,NOR
+2,1,8:42,NOR 30,3,0:45,7,Punt,NOR
+3,1,4:01,NOR 20,11,5:18,56,Field Goal,NOR
+4,2,12:24,TAM 28,6,3:24,17,Field Goal,NOR
+5,2,8:41,TAM 10,1,0:04,10,Touchdown,NOR
+6,2,5:39,NOR 30,7,2:52,70,Touchdown,NOR
+7,2,1:41,NOR 40,5,0:55,15,Punt,NOR
+8,3,15:00,NOR 30,7,2:41,20,Punt,NOR
+9,3,10:48,NOR 47,3,2:10,-3,Punt,NOR
+10,3,4:25,NOR 30,3,1:22,-3,Punt,NOR
+11,3,0:52,NOR 18,3,0:57,11,Interception,NOR
+12,4,12:34,NOR 29,3,0:58,-5,Punt,NOR
+13,4,5:33,NOR 30,5,1:14,28,Interception,NOR
+14,4,1:55,NOR 30,8,1:55,48,End of Game,NOR
+1,1,15:00,TAM 26,8,4:55,74,Touchdown,TAM
+2,1,7:57,TAM 21,8,3:56,71,Field Goal,TAM
+3,2,13:43,TAM 24,3,0:39,-17,Punt,TAM
+4,2,13:04,TAM 25,2,0:40,-7,Interception,TAM
+5,2,9:00,TAM 28,2,0:19,0,Interception,TAM
+6,2,8:37,TAM 24,6,2:58,76,Touchdown,TAM
+7,2,2:47,TAM 30,5,1:06,27,Interception,TAM
+8,2,0:46,TAM 10,5,0:46,43,End of Half,TAM
+9,3,12:19,TAM 8,3,1:31,6,Punt,TAM
+10,3,8:38,TAM 8,7,4:13,92,Touchdown,TAM
+11,3,3:03,TAM 33,3,2:11,5,Punt,TAM
+12,4,14:55,TAM 42,5,2:21,58,Touchdown,TAM
+13,4,11:36,TAM 29,10,6:03,71,Touchdown,TAM
+14,4,4:19,TAM 36,6,2:24,64,Touchdown,TAM

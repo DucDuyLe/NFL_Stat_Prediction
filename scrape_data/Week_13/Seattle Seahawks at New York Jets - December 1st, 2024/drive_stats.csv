@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:35,NYJ 13,3,0:53,3,Punt,NYJ
+2,1,9:26,NYJ 20,11,6:01,80,Touchdown,NYJ
+3,1,3:18,SEA 27,4,1:31,27,Touchdown,NYJ
+5,2,10:34,SEA 38,6,2:55,29,Interception,NYJ
+6,2,7:39,NYJ 44,4,1:42,8,Downs,NYJ
+7,2,4:15,NYJ 30,6,3:10,20,Punt,NYJ
+8,2,0:06,NYJ 36,2,0:06,-1,End of Half,NYJ
+9,3,15:00,NYJ 31,7,3:21,27,Punt,NYJ
+10,3,5:28,NYJ 16,3,2:12,34,Fumble,NYJ
+11,4,13:11,NYJ 38,3,1:37,-1,Punt,NYJ
+12,4,5:31,NYJ 28,13,4:58,38,Downs,NYJ
+1,1,15:00,SEA 30,6,2:25,11,Punt,SEA
+2,1,11:42,SEA 39,3,2:16,9,Punt,SEA
+4,1,1:47,SEA 12,10,5:54,88,Touchdown,SEA
+6,2,5:57,SEA 48,5,1:42,16,Field Goal,SEA
+7,2,1:05,SEA 15,3,0:59,6,Punt,SEA
+8,3,11:39,SEA 20,12,6:11,64,Downs,SEA
+9,3,3:16,SEA 41,10,5:05,34,Field Goal,SEA
+10,4,11:34,SEA 29,9,6:03,71,Touchdown,SEA
+11,4,0:33,SEA 34,1,0:33,-1,End of Game,SEA

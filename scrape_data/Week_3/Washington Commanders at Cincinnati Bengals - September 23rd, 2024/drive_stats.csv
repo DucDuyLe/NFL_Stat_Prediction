@@ -1,0 +1,16 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,CIN 29,6,3:23,71,Touchdown,CIN
+2,1,5:25,CIN 23,11,5:34,47,Missed FG,CIN
+3,2,11:31,CIN 30,11,6:06,61,Field Goal,CIN
+4,2,2:04,CIN 30,9,1:42,57,Field Goal,CIN
+5,3,9:54,CIN 22,13,6:51,78,Touchdown,CIN
+6,4,11:30,CIN 30,5,1:48,70,Touchdown,CIN
+7,4,2:10,CIN 30,8,1:30,70,Touchdown,CIN
+1,1,11:37,WAS 30,10,6:12,70,Touchdown,WAS
+2,2,14:51,WAS 38,7,3:20,62,Touchdown,WAS
+3,2,5:25,WAS 25,6,3:21,75,Touchdown,WAS
+4,2,0:22,WAS 30,1,0:22,-1,End of Half,WAS
+5,3,15:00,CIN 33,9,5:06,33,Touchdown,WAS
+6,3,3:03,WAS 30,12,6:33,46,Field Goal,WAS
+7,4,9:42,WAS 30,12,7:32,70,Touchdown,WAS
+8,4,0:40,CIN 36,1,0:40,-1,End of Game,WAS

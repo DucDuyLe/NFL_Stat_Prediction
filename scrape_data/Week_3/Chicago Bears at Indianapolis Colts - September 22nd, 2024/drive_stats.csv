@@ -1,0 +1,25 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,9:33,IND 46,3,1:06,0,Punt,IND
+2,1,6:34,IND 17,6,3:29,16,Punt,IND
+3,2,15:00,IND 39,7,3:57,58,Interception,IND
+4,2,9:35,IND 30,3,1:16,70,Touchdown,IND
+5,2,1:40,IND 13,5,0:49,18,Punt,IND
+6,3,15:00,IND 30,1,0:08,0,Interception,IND
+7,3,12:51,IND 26,3,1:29,6,Punt,IND
+8,3,9:46,CHI 45,4,2:21,8,Downs,IND
+9,3,5:51,IND 20,9,5:30,80,Touchdown,IND
+10,4,8:21,IND 30,4,1:29,11,Punt,IND
+11,4,6:46,CHI 16,4,1:24,16,Touchdown,IND
+12,4,2:01,IND 30,5,2:01,13,End of Game,IND
+1,1,15:00,CHI 30,11,5:27,32,Missed FG,CHI
+2,1,8:27,CHI 10,4,1:53,37,Punt,CHI
+3,1,3:05,CHI 14,5,3:05,12,Punt,CHI
+4,2,11:03,CHI 20,4,1:28,53,Interception,CHI
+5,2,8:19,CHI 29,16,6:39,58,Downs,CHI
+6,2,0:51,CHI 18,8,0:51,81,End of Half,CHI
+7,3,14:52,CHI 48,5,2:01,18,Field Goal,CHI
+8,3,11:22,CHI 16,4,1:36,7,Interception,CHI
+9,3,7:25,CHI 37,3,1:34,6,Punt,CHI
+10,3,0:21,CHI 30,13,7:00,70,Touchdown,CHI
+11,4,6:52,CHI 18,1,0:06,-6,Fumble,CHI
+12,4,5:22,CHI 30,12,3:21,70,Touchdown,CHI

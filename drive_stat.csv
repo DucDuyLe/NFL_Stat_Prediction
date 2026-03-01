@@ -1,0 +1,543 @@
+Team,Drives,Total_Plays,Total_Yards,Punts,FGs,TDs,Fumbles,Downs,Turnovers,Week,Game,Avg_Plays_per_Drive
+ARI,9,62,280,2,2,2,1,1,2,1,"Arizona Cardinals at Buffalo Bills - September 8th, 2024",6.888888889
+BUF,10,60,328,2,2,4,1,0,1,1,"Arizona Cardinals at Buffalo Bills - September 8th, 2024",6
+BAL,10,77,422,2,2,2,1,1,2,1,"Baltimore Ravens at Kansas City Chiefs - September 5th, 2024",7.7
+KAN,10,52,352,3,2,3,0,0,0,1,"Baltimore Ravens at Kansas City Chiefs - September 5th, 2024",5.2
+CAR,13,56,194,5,1,1,1,2,3,1,"Carolina Panthers at New Orleans Saints - September 8th, 2024",4.307692308
+NOR,11,66,380,2,4,5,0,0,0,1,"Carolina Panthers at New Orleans Saints - September 8th, 2024",6
+CLE,14,71,210,7,1,2,0,2,2,1,"Dallas Cowboys at Cleveland Browns - September 8th, 2024",5.071428571
+DAL,14,64,239,6,4,2,0,0,0,1,"Dallas Cowboys at Cleveland Browns - September 8th, 2024",4.571428571
+DEN,15,72,218,8,3,1,1,0,1,1,"Denver Broncos at Seattle Seahawks - September 8th, 2024",4.8
+SEA,14,62,308,5,2,3,0,0,0,1,"Denver Broncos at Seattle Seahawks - September 8th, 2024",4.428571429
+GNB,11,62,409,2,3,3,0,0,0,1,"Green Bay Packers at Philadelphia Eagles - September 6th, 2024",5.636363636
+PHI,11,76,408,2,2,4,1,0,1,1,"Green Bay Packers at Philadelphia Eagles - September 6th, 2024",6.909090909
+HOU,10,79,407,1,3,3,0,0,0,1,"Houston Texans at Indianapolis Colts - September 8th, 2024",7.9
+IND,9,43,303,3,0,4,0,1,1,1,"Houston Texans at Indianapolis Colts - September 8th, 2024",4.777777778
+JAX,11,51,295,6,1,2,1,1,2,1,"Jacksonville Jaguars at Miami Dolphins - September 8th, 2024",4.636363636
+MIA,11,68,401,4,2,2,0,2,2,1,"Jacksonville Jaguars at Miami Dolphins - September 8th, 2024",6.181818182
+LAC,13,57,291,7,3,2,0,0,0,1,"Las Vegas Raiders at Los Angeles Chargers - September 8th, 2024",4.384615385
+LVR,13,61,306,5,1,1,2,1,3,1,"Las Vegas Raiders at Los Angeles Chargers - September 8th, 2024",4.692307692
+DET,11,63,373,4,2,3,0,0,0,1,"Los Angeles Rams at Detroit Lions - September 8th, 2024",5.727272727
+LAR,10,76,413,3,2,2,0,1,1,1,"Los Angeles Rams at Detroit Lions - September 8th, 2024",7.6
+MIN,10,51,331,4,0,3,1,0,1,1,"Minnesota Vikings at New York Giants - September 8th, 2024",5.1
+NYG,11,70,207,6,2,0,0,1,1,1,"Minnesota Vikings at New York Giants - September 8th, 2024",6.363636364
+CIN,8,49,249,4,1,1,1,1,2,1,"New England Patriots at Cincinnati Bengals - September 8th, 2024",6.125
+NWE,10,67,285,5,3,1,0,0,0,1,"New England Patriots at Cincinnati Bengals - September 8th, 2024",6.7
+NYJ,10,49,266,3,0,3,1,1,2,1,"New York Jets at San Francisco 49ers - September 9th, 2024",4.9
+SFO,10,76,386,1,6,2,0,0,0,1,"New York Jets at San Francisco 49ers - September 9th, 2024",7.6
+ATL,10,51,211,4,1,1,1,0,1,1,"Pittsburgh Steelers at Atlanta Falcons - September 8th, 2024",5.1
+PIT,10,72,240,3,6,0,0,1,1,1,"Pittsburgh Steelers at Atlanta Falcons - September 8th, 2024",7.2
+KAN,13,49,249,6,0,3,1,1,2,1,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,1,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+CHI,10,56,138,6,3,0,0,0,0,1,"Tennessee Titans at Chicago Bears - September 8th, 2024",5.6
+TEN,13,62,219,5,1,2,1,0,1,1,"Tennessee Titans at Chicago Bears - September 8th, 2024",4.769230769
+TAM,9,64,403,1,3,4,0,0,0,1,"Washington Commanders at Tampa Bay Buccaneers - September 8th, 2024",7.111111111
+WAS,9,58,295,3,0,3,0,0,0,1,"Washington Commanders at Tampa Bay Buccaneers - September 8th, 2024",6.444444444
+ATL,9,61,377,2,3,2,0,1,1,2,"Atlanta Falcons at Philadelphia Eagles - September 16th, 2024",6.777777778
+PHI,9,70,320,2,2,2,0,1,1,2,"Atlanta Falcons at Philadelphia Eagles - September 16th, 2024",7.777777778
+BUF,10,47,257,3,1,3,0,0,0,2,"Buffalo Bills at Miami Dolphins - September 12th, 2024",4.7
+MIA,10,76,321,1,1,1,0,4,4,2,"Buffalo Bills at Miami Dolphins - September 12th, 2024",7.6
+CHI,12,68,215,6,2,1,0,1,1,2,"Chicago Bears at Houston Texans - September 15th, 2024",5.666666667
+HOU,13,65,270,6,4,1,1,0,1,2,"Chicago Bears at Houston Texans - September 15th, 2024",5
+CIN,10,65,292,2,4,2,1,0,1,2,"Cincinnati Bengals at Kansas City Chiefs - September 15th, 2024",6.5
+KAN,9,61,295,2,2,2,1,0,1,2,"Cincinnati Bengals at Kansas City Chiefs - September 15th, 2024",6.777777778
+CLE,9,68,255,5,3,1,0,0,0,2,"Cleveland Browns at Jacksonville Jaguars - September 15th, 2024",7.555555556
+JAX,10,58,334,3,2,1,0,0,0,2,"Cleveland Browns at Jacksonville Jaguars - September 15th, 2024",5.8
+GNB,10,71,348,3,3,1,1,0,1,2,"Indianapolis Colts at Green Bay Packers - September 15th, 2024",7.1
+IND,10,55,331,3,1,1,0,1,1,2,"Indianapolis Colts at Green Bay Packers - September 15th, 2024",5.5
+BAL,12,67,364,4,3,2,0,0,0,2,"Las Vegas Raiders at Baltimore Ravens - September 15th, 2024",5.583333333
+LVR,12,64,315,3,4,2,0,1,1,2,"Las Vegas Raiders at Baltimore Ravens - September 15th, 2024",5.333333333
+CAR,11,47,129,7,1,0,0,2,2,2,"Los Angeles Chargers at Carolina Panthers - September 15th, 2024",4.272727273
+LAC,12,67,359,3,2,3,1,0,1,2,"Los Angeles Chargers at Carolina Panthers - September 15th, 2024",5.583333333
+ARI,9,64,481,1,2,5,1,0,1,2,"Los Angeles Rams at Arizona Cardinals - September 15th, 2024",7.111111111
+LAR,10,53,259,4,1,1,1,2,3,2,"Los Angeles Rams at Arizona Cardinals - September 15th, 2024",5.3
+DAL,10,70,333,1,4,1,0,2,2,2,"New Orleans Saints at Dallas Cowboys - September 15th, 2024",7
+NOR,10,57,423,1,1,6,0,0,0,2,"New Orleans Saints at Dallas Cowboys - September 15th, 2024",5.7
+NYG,7,51,308,2,0,3,1,1,2,2,"New York Giants at Washington Commanders - September 15th, 2024",7.285714286
+WAS,8,76,405,0,7,0,0,0,0,2,"New York Giants at Washington Commanders - September 15th, 2024",9.5
+NYJ,11,57,270,6,1,3,0,0,0,2,"New York Jets at Tennessee Titans - September 15th, 2024",5.181818182
+TEN,11,61,330,4,1,2,1,1,2,2,"New York Jets at Tennessee Titans - September 15th, 2024",5.545454545
+DEN,11,58,295,6,2,0,0,1,1,2,"Pittsburgh Steelers at Denver Broncos - September 15th, 2024",5.272727273
+PIT,11,60,285,8,2,1,0,0,0,2,"Pittsburgh Steelers at Denver Broncos - September 15th, 2024",5.454545455
+MIN,11,57,367,3,3,2,1,0,1,2,"San Francisco 49ers at Minnesota Vikings - September 15th, 2024",5.181818182
+SFO,10,68,401,2,1,2,1,2,3,2,"San Francisco 49ers at Minnesota Vikings - September 15th, 2024",6.8
+NWE,11,69,315,6,2,2,0,0,0,2,"Seattle Seahawks at New England Patriots - September 15th, 2024",6.272727273
+SEA,12,69,355,5,3,2,0,1,1,2,"Seattle Seahawks at New England Patriots - September 15th, 2024",5.75
+KAN,13,49,249,6,0,3,1,1,2,2,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,2,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+DET,11,86,478,2,3,1,0,2,2,2,"Tampa Bay Buccaneers at Detroit Lions - September 15th, 2024",7.818181818
+TAM,11,49,267,5,2,2,0,0,0,2,"Tampa Bay Buccaneers at Detroit Lions - September 15th, 2024",4.454545455
+BAL,10,61,411,4,0,4,0,0,0,3,"Baltimore Ravens at Dallas Cowboys - September 22nd, 2024",6.1
+DAL,11,72,428,4,2,3,1,1,2,3,"Baltimore Ravens at Dallas Cowboys - September 22nd, 2024",6.545454545
+CAR,12,73,432,4,3,4,0,0,0,3,"Carolina Panthers at Las Vegas Raiders - September 22nd, 2024",6.083333333
+LVR,12,60,347,5,0,3,0,2,2,3,"Carolina Panthers at Las Vegas Raiders - September 22nd, 2024",5
+CHI,12,86,438,3,1,2,1,1,2,3,"Chicago Bears at Indianapolis Colts - September 22nd, 2024",7.166666667
+IND,12,54,296,5,0,3,0,1,1,3,"Chicago Bears at Indianapolis Colts - September 22nd, 2024",4.5
+DEN,10,68,342,2,4,2,1,1,2,3,"Denver Broncos at Tampa Bay Buccaneers - September 22nd, 2024",6.8
+TAM,10,56,245,4,0,1,1,2,3,3,"Denver Broncos at Tampa Bay Buccaneers - September 22nd, 2024",5.6
+ARI,11,55,316,5,2,1,0,2,2,3,"Detroit Lions at Arizona Cardinals - September 22nd, 2024",5
+DET,11,68,353,5,0,3,0,1,1,3,"Detroit Lions at Arizona Cardinals - September 22nd, 2024",6.181818182
+GNB,10,62,328,5,3,2,0,0,0,3,"Green Bay Packers at Tennessee Titans - September 22nd, 2024",6.2
+TEN,11,53,247,4,0,2,1,1,2,3,"Green Bay Packers at Tennessee Titans - September 22nd, 2024",4.818181818
+HOU,11,64,256,4,0,1,0,2,2,3,"Houston Texans at Minnesota Vikings - September 22nd, 2024",5.818181818
+MIN,11,62,299,4,2,4,0,0,0,3,"Houston Texans at Minnesota Vikings - September 22nd, 2024",5.636363636
+BUF,10,62,403,1,2,6,0,0,0,3,"Jacksonville Jaguars at Buffalo Bills - September 23rd, 2024",6.2
+JAX,10,69,241,2,1,1,1,4,5,3,"Jacksonville Jaguars at Buffalo Bills - September 23rd, 2024",6.9
+ATL,10,57,342,3,1,2,0,2,2,3,"Kansas City Chiefs at Atlanta Falcons - September 22nd, 2024",5.7
+KAN,10,75,351,3,3,2,0,0,0,3,"Kansas City Chiefs at Atlanta Falcons - September 22nd, 2024",7.5
+LAC,10,46,155,7,1,1,0,0,0,3,"Los Angeles Chargers at Pittsburgh Steelers - September 22nd, 2024",4.6
+PIT,10,68,385,3,2,2,0,0,0,3,"Los Angeles Chargers at Pittsburgh Steelers - September 22nd, 2024",6.8
+MIA,12,58,183,6,1,0,0,3,3,3,"Miami Dolphins at Seattle Seahawks - September 22nd, 2024",4.833333333
+SEA,12,62,326,4,1,3,0,0,0,3,"Miami Dolphins at Seattle Seahawks - September 22nd, 2024",5.166666667
+NWE,9,49,163,5,1,0,1,0,1,3,"New England Patriots at New York Jets - September 19th, 2024",5.444444444
+NYJ,8,72,388,3,1,3,0,0,0,3,"New England Patriots at New York Jets - September 19th, 2024",9
+CLE,14,64,210,6,0,2,2,2,4,3,"New York Giants at Cleveland Browns - September 22nd, 2024",4.571428571
+NYG,13,70,315,7,0,3,1,0,1,3,"New York Giants at Cleveland Browns - September 22nd, 2024",5.384615385
+NOR,10,57,204,4,2,1,0,1,1,3,"Philadelphia Eagles at New Orleans Saints - September 22nd, 2024",5.7
+PHI,10,68,425,1,0,2,1,2,3,3,"Philadelphia Eagles at New Orleans Saints - September 22nd, 2024",6.8
+LAR,9,57,336,3,2,3,0,0,0,3,"San Francisco 49ers at Los Angeles Rams - September 22nd, 2024",6.333333333
+SFO,9,67,429,2,1,3,1,0,1,3,"San Francisco 49ers at Los Angeles Rams - September 22nd, 2024",7.444444444
+KAN,13,49,249,6,0,3,1,1,2,3,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,3,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+CIN,7,63,454,0,2,4,0,0,0,3,"Washington Commanders at Cincinnati Bengals - September 23rd, 2024",9
+WAS,8,58,354,0,1,5,0,0,0,3,"Washington Commanders at Cincinnati Bengals - September 23rd, 2024",7.25
+BAL,11,54,402,4,0,5,1,0,1,4,"Buffalo Bills at Baltimore Ravens - September 29th, 2024",4.909090909
+BUF,11,59,221,6,1,1,1,0,1,4,"Buffalo Bills at Baltimore Ravens - September 29th, 2024",5.363636364
+CAR,11,71,375,2,1,3,0,2,2,4,"Cincinnati Bengals at Carolina Panthers - September 29th, 2024",6.454545455
+CIN,10,64,371,3,2,4,0,0,0,4,"Cincinnati Bengals at Carolina Panthers - September 29th, 2024",6.4
+CLE,9,58,231,5,1,1,0,1,1,4,"Cleveland Browns at Las Vegas Raiders - September 29th, 2024",6.444444444
+LVR,11,57,263,4,2,2,1,0,1,4,"Cleveland Browns at Las Vegas Raiders - September 29th, 2024",5.181818182
+DAL,9,54,249,3,2,2,0,0,0,4,"Dallas Cowboys at New York Giants - September 26th, 2024",6
+NYG,9,70,283,1,5,0,0,1,1,4,"Dallas Cowboys at New York Giants - September 26th, 2024",7.777777778
+DEN,13,58,185,8,1,1,1,0,1,4,"Denver Broncos at New York Jets - September 29th, 2024",4.461538462
+NYJ,13,74,252,7,3,0,1,1,2,4,"Denver Broncos at New York Jets - September 29th, 2024",5.692307692
+HOU,10,69,375,6,1,3,0,0,0,4,"Jacksonville Jaguars at Houston Texans - September 29th, 2024",6.9
+JAX,12,60,303,5,2,2,0,1,1,4,"Jacksonville Jaguars at Houston Texans - September 29th, 2024",5
+KAN,11,60,295,4,1,2,1,0,1,4,"Kansas City Chiefs at Los Angeles Chargers - September 29th, 2024",5.454545455
+LAC,10,55,173,6,1,1,0,1,1,4,"Kansas City Chiefs at Los Angeles Chargers - September 29th, 2024",5.5
+CHI,10,55,243,5,1,3,0,0,0,4,"Los Angeles Rams at Chicago Bears - September 29th, 2024",5.5
+LAR,10,63,341,1,4,1,1,0,1,4,"Los Angeles Rams at Chicago Bears - September 29th, 2024",6.3
+GNB,15,76,456,3,0,4,1,2,3,4,"Minnesota Vikings at Green Bay Packers - September 29th, 2024",5.066666667
+MIN,15,65,378,5,1,4,1,1,2,4,"Minnesota Vikings at Green Bay Packers - September 29th, 2024",4.333333333
+NWE,12,64,219,4,2,1,2,2,4,4,"New England Patriots at San Francisco 49ers - September 29th, 2024",5.333333333
+SFO,10,63,398,3,3,2,0,0,0,4,"New England Patriots at San Francisco 49ers - September 29th, 2024",6.3
+ATL,9,55,292,3,4,0,0,0,0,4,"New Orleans Saints at Atlanta Falcons - September 29th, 2024",6.111111111
+NOR,9,71,361,3,1,3,0,1,1,4,"New Orleans Saints at Atlanta Falcons - September 29th, 2024",7.888888889
+PHI,10,56,216,5,0,2,1,1,2,4,"Philadelphia Eagles at Tampa Bay Buccaneers - September 29th, 2024",5.6
+TAM,11,76,456,4,2,4,0,0,0,4,"Philadelphia Eagles at Tampa Bay Buccaneers - September 29th, 2024",6.909090909
+IND,11,67,381,4,2,3,0,0,0,4,"Pittsburgh Steelers at Indianapolis Colts - September 29th, 2024",6.090909091
+PIT,11,69,400,3,1,3,2,2,4,4,"Pittsburgh Steelers at Indianapolis Colts - September 29th, 2024",6.272727273
+DET,11,50,387,3,0,6,0,0,0,4,"Seattle Seahawks at Detroit Lions - September 30th, 2024",4.545454545
+SEA,11,79,549,3,0,4,1,1,2,4,"Seattle Seahawks at Detroit Lions - September 30th, 2024",7.181818182
+KAN,13,49,249,6,0,3,1,1,2,4,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,4,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+MIA,13,56,184,5,2,1,1,2,3,4,"Tennessee Titans at Miami Dolphins - September 30th, 2024",4.307692308
+TEN,13,67,265,5,5,2,0,0,0,4,"Tennessee Titans at Miami Dolphins - September 30th, 2024",5.153846154
+ARI,9,58,278,4,0,2,1,1,2,4,"Washington Commanders at Arizona Cardinals - September 29th, 2024",6.444444444
+WAS,9,69,477,1,2,5,0,0,0,4,"Washington Commanders at Arizona Cardinals - September 29th, 2024",7.666666667
+ARI,10,61,358,2,3,2,0,0,0,5,"Arizona Cardinals at San Francisco 49ers - October 6th, 2024",6.1
+SFO,9,66,369,1,3,1,1,1,2,5,"Arizona Cardinals at San Francisco 49ers - October 6th, 2024",7.333333333
+BAL,13,79,516,3,2,5,1,0,1,5,"Baltimore Ravens at Cincinnati Bengals - October 6th, 2024",6.076923077
+CIN,12,66,438,5,0,5,0,0,0,5,"Baltimore Ravens at Cincinnati Bengals - October 6th, 2024",5.5
+BUF,12,61,271,8,2,2,0,0,0,5,"Buffalo Bills at Houston Texans - October 6th, 2024",5.083333333
+HOU,13,70,385,5,3,2,1,1,2,5,"Buffalo Bills at Houston Texans - October 6th, 2024",5.384615385
+CAR,12,60,295,4,1,1,2,2,4,5,"Carolina Panthers at Chicago Bears - October 6th, 2024",5
+CHI,12,70,399,4,1,5,0,1,1,5,"Carolina Panthers at Chicago Bears - October 6th, 2024",5.833333333
+CLE,13,61,194,7,2,1,1,1,2,5,"Cleveland Browns at Washington Commanders - October 6th, 2024",4.692307692
+WAS,12,67,439,4,2,4,1,0,1,5,"Cleveland Browns at Washington Commanders - October 6th, 2024",5.583333333
+DAL,9,78,420,1,2,2,1,0,2,5,"Dallas Cowboys at Pittsburgh Steelers - October 6th, 2024",8.666666667
+PIT,9,54,217,4,1,2,1,0,1,5,"Dallas Cowboys at Pittsburgh Steelers - October 6th, 2024",6
+GNB,11,59,313,5,1,3,0,0,0,5,"Green Bay Packers at Los Angeles Rams - October 6th, 2024",5.363636364
+LAR,9,76,370,3,0,2,1,2,3,5,"Green Bay Packers at Los Angeles Rams - October 6th, 2024",8.444444444
+IND,13,71,423,4,2,4,1,0,1,5,"Indianapolis Colts at Jacksonville Jaguars - October 6th, 2024",5.461538462
+JAX,12,60,482,2,3,4,1,1,2,5,"Indianapolis Colts at Jacksonville Jaguars - October 6th, 2024",5
+DEN,12,60,283,6,2,3,0,0,0,5,"Las Vegas Raiders at Denver Broncos - October 6th, 2024",5
+LVR,12,66,304,5,1,2,0,1,1,5,"Las Vegas Raiders at Denver Broncos - October 6th, 2024",5.5
+MIA,11,79,346,2,3,1,1,1,2,5,"Miami Dolphins at New England Patriots - October 6th, 2024",7.181818182
+NWE,11,57,253,6,1,1,0,1,1,5,"Miami Dolphins at New England Patriots - October 6th, 2024",5.181818182
+KAN,10,85,470,1,4,2,0,0,0,5,"New Orleans Saints at Kansas City Chiefs - October 7th, 2024",8.5
+NOR,9,51,230,4,0,2,0,2,2,5,"New Orleans Saints at Kansas City Chiefs - October 7th, 2024",5.666666667
+NYG,12,74,410,4,3,2,1,0,1,5,"New York Giants at Seattle Seahawks - October 6th, 2024",6.166666667
+SEA,11,61,313,4,2,1,1,2,3,5,"New York Giants at Seattle Seahawks - October 6th, 2024",5.545454545
+MIN,13,69,277,4,3,1,1,1,2,5,"New York Jets at Minnesota Vikings - October 6th, 2024",5.307692308
+NYJ,13,72,260,6,1,2,0,1,1,5,"New York Jets at Minnesota Vikings - October 6th, 2024",5.538461538
+KAN,13,49,249,6,0,3,1,1,2,5,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,5,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+ATL,11,86,517,1,3,4,0,0,0,5,"Tampa Bay Buccaneers at Atlanta Falcons - October 3rd, 2024",7.818181818
+TAM,10,54,328,2,3,3,1,0,1,5,"Tampa Bay Buccaneers at Atlanta Falcons - October 3rd, 2024",5.4
+ARI,10,57,280,4,2,1,3,0,3,6,"Arizona Cardinals at Green Bay Packers - October 13th, 2024",5.7
+GNB,10,73,462,1,2,4,0,0,0,6,"Arizona Cardinals at Green Bay Packers - October 13th, 2024",7.3
+ATL,11,71,427,1,3,4,1,0,1,6,"Atlanta Falcons at Carolina Panthers - October 13th, 2024",6.454545455
+CAR,10,64,311,3,2,2,0,1,1,6,"Atlanta Falcons at Carolina Panthers - October 13th, 2024",6.4
+BUF,9,62,368,3,1,3,0,0,0,6,"Buffalo Bills at New York Jets - October 14th, 2024",6.888888889
+NYJ,9,63,391,2,2,2,0,0,0,6,"Buffalo Bills at New York Jets - October 14th, 2024",7
+CIN,11,53,280,6,1,2,1,0,1,6,"Cincinnati Bengals at New York Giants - October 13th, 2024",4.818181818
+NYG,11,76,340,4,0,1,0,2,2,6,"Cincinnati Bengals at New York Giants - October 13th, 2024",6.909090909
+CLE,8,57,204,4,3,0,0,0,0,6,"Cleveland Browns at Philadelphia Eagles - October 13th, 2024",7.125
+PHI,10,65,357,3,2,2,0,0,0,6,"Cleveland Browns at Philadelphia Eagles - October 13th, 2024",6.5
+DAL,11,68,274,2,3,0,2,1,3,6,"Detroit Lions at Dallas Cowboys - October 13th, 2024",6.181818182
+DET,12,70,492,0,4,5,0,1,1,6,"Detroit Lions at Dallas Cowboys - October 13th, 2024",5.833333333
+HOU,14,65,377,4,2,5,0,0,0,6,"Houston Texans at New England Patriots - October 13th, 2024",4.642857143
+NWE,14,63,289,6,0,3,2,0,2,6,"Houston Texans at New England Patriots - October 13th, 2024",4.5
+IND,10,68,327,5,2,2,0,0,0,6,"Indianapolis Colts at Tennessee Titans - October 13th, 2024",6.8
+TEN,11,56,219,5,1,2,0,0,0,6,"Indianapolis Colts at Tennessee Titans - October 13th, 2024",5.090909091
+CHI,10,62,390,2,0,5,0,0,0,6,"Jacksonville Jaguars at Chicago Bears - October 13th, 2024",6.2
+JAX,10,61,254,4,1,2,1,0,1,6,"Jacksonville Jaguars at Chicago Bears - October 13th, 2024",6.1
+DEN,10,54,296,5,1,2,1,0,1,6,"Los Angeles Chargers at Denver Broncos - October 13th, 2024",5.4
+LAC,11,78,347,4,3,2,0,0,0,6,"Los Angeles Chargers at Denver Broncos - October 13th, 2024",7.090909091
+LVR,11,60,260,3,0,2,2,2,5,6,"Pittsburgh Steelers at Las Vegas Raiders - October 13th, 2024",5.454545455
+PIT,9,55,191,3,3,2,0,0,0,6,"Pittsburgh Steelers at Las Vegas Raiders - October 13th, 2024",6.111111111
+SEA,10,74,338,4,1,2,0,1,1,6,"San Francisco 49ers at Seattle Seahawks - October 10th, 2024",7.4
+SFO,12,64,492,4,3,4,0,0,0,6,"San Francisco 49ers at Seattle Seahawks - October 10th, 2024",5.333333333
+KAN,13,49,249,6,0,3,1,1,2,6,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,6,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+NOR,14,68,298,6,2,2,1,0,1,6,"Tampa Bay Buccaneers at New Orleans Saints - October 13th, 2024",4.857142857
+TAM,14,73,563,3,1,6,0,0,0,6,"Tampa Bay Buccaneers at New Orleans Saints - October 13th, 2024",5.214285714
+BAL,9,68,496,1,3,3,0,0,0,6,"Washington Commanders at Baltimore Ravens - October 13th, 2024",7.555555556
+WAS,9,60,308,3,3,2,0,0,0,6,"Washington Commanders at Baltimore Ravens - October 13th, 2024",6.666666667
+BAL,10,56,452,2,2,5,1,0,1,7,"Baltimore Ravens at Tampa Bay Buccaneers - October 21st, 2024",5.6
+TAM,12,80,461,2,1,4,0,0,0,7,"Baltimore Ravens at Tampa Bay Buccaneers - October 21st, 2024",6.666666667
+CAR,10,43,180,5,0,1,0,1,1,7,"Carolina Panthers at Washington Commanders - October 20th, 2024",4.3
+WAS,9,67,425,1,4,3,0,0,0,7,"Carolina Panthers at Washington Commanders - October 20th, 2024",7.444444444
+CIN,13,54,228,8,0,2,0,1,1,7,"Cincinnati Bengals at Cleveland Browns - October 20th, 2024",4.153846154
+CLE,14,78,313,7,0,2,0,1,1,7,"Cincinnati Bengals at Cleveland Browns - October 20th, 2024",5.571428571
+DEN,11,65,367,3,4,2,1,0,1,7,"Denver Broncos at New Orleans Saints - October 17th, 2024",5.909090909
+NOR,12,67,266,6,1,1,2,1,3,7,"Denver Broncos at New Orleans Saints - October 17th, 2024",5.583333333
+DET,11,57,372,4,1,4,1,1,2,7,"Detroit Lions at Minnesota Vikings - October 20th, 2024",5.181818182
+MIN,11,55,349,3,3,2,0,0,0,7,"Detroit Lions at Minnesota Vikings - October 20th, 2024",5
+GNB,11,57,317,5,1,3,0,0,0,7,"Houston Texans at Green Bay Packers - October 20th, 2024",5.181818182
+HOU,12,61,211,6,3,2,0,0,0,7,"Houston Texans at Green Bay Packers - October 20th, 2024",5.083333333
+KAN,11,68,339,3,0,4,0,1,1,7,"Kansas City Chiefs at San Francisco 49ers - October 20th, 2024",6.181818182
+SFO,11,58,338,4,2,2,0,0,0,7,"Kansas City Chiefs at San Francisco 49ers - October 20th, 2024",5.272727273
+LAR,12,53,269,6,0,2,0,1,1,7,"Las Vegas Raiders at Los Angeles Rams - October 20th, 2024",4.416666667
+LVR,13,80,284,4,5,0,1,0,1,7,"Las Vegas Raiders at Los Angeles Rams - October 20th, 2024",6.153846154
+ARI,9,56,365,4,1,2,0,1,1,7,"Los Angeles Chargers at Arizona Cardinals - October 21st, 2024",6.222222222
+LAC,8,69,385,2,5,0,1,0,1,7,"Los Angeles Chargers at Arizona Cardinals - October 21st, 2024",8.625
+IND,13,64,276,7,3,1,1,0,1,7,"Miami Dolphins at Indianapolis Colts - October 20th, 2024",4.923076923
+MIA,12,70,297,6,1,1,2,1,3,7,"Miami Dolphins at Indianapolis Colts - October 20th, 2024",5.833333333
+JAX,8,60,368,2,1,3,0,1,1,7,"New England Patriots at Jacksonville Jaguars - October 20th, 2024",7.5
+NWE,9,55,289,4,1,2,0,1,1,7,"New England Patriots at Jacksonville Jaguars - October 20th, 2024",6.111111111
+NYJ,12,56,317,4,0,2,0,1,1,7,"New York Jets at Pittsburgh Steelers - October 20th, 2024",4.666666667
+PIT,11,69,418,4,3,4,0,0,0,7,"New York Jets at Pittsburgh Steelers - October 20th, 2024",6.272727273
+NYG,13,56,109,11,1,0,0,0,0,7,"Philadelphia Eagles at New York Giants - October 20th, 2024",4.307692308
+PHI,13,65,349,8,0,4,0,0,0,7,"Philadelphia Eagles at New York Giants - October 20th, 2024",5
+ATL,11,72,351,3,0,2,1,0,1,7,"Seattle Seahawks at Atlanta Falcons - October 20th, 2024",6.545454545
+SEA,9,58,343,4,2,3,0,0,0,7,"Seattle Seahawks at Atlanta Falcons - October 20th, 2024",6.444444444
+KAN,13,49,249,6,0,3,1,1,2,7,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,7,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+BUF,11,56,389,5,2,4,0,0,0,7,"Tennessee Titans at Buffalo Bills - October 20th, 2024",5.090909091
+TEN,12,68,277,5,1,1,1,1,2,7,"Tennessee Titans at Buffalo Bills - October 20th, 2024",5.666666667
+ARI,9,64,365,3,2,3,0,0,0,8,"Arizona Cardinals at Miami Dolphins - October 27th, 2024",7.111111111
+MIA,8,66,356,2,2,3,0,0,1,8,"Arizona Cardinals at Miami Dolphins - October 27th, 2024",8.25
+ATL,10,62,359,3,1,4,0,0,1,8,"Atlanta Falcons at Tampa Bay Buccaneers - October 27th, 2024",6.2
+TAM,11,73,392,1,1,3,1,1,2,8,"Atlanta Falcons at Tampa Bay Buccaneers - October 27th, 2024",6.636363636
+BAL,11,64,407,4,1,3,0,2,2,8,"Baltimore Ravens at Cleveland Browns - October 27th, 2024",5.818181818
+CLE,11,69,381,3,3,3,1,0,1,8,"Baltimore Ravens at Cleveland Browns - October 27th, 2024",6.272727273
+BUF,10,70,437,3,1,4,0,0,0,8,"Buffalo Bills at Seattle Seahawks - October 27th, 2024",7
+SEA,9,48,187,4,1,1,0,1,1,8,"Buffalo Bills at Seattle Seahawks - October 27th, 2024",5.333333333
+CAR,11,60,269,5,0,2,0,2,2,8,"Carolina Panthers at Denver Broncos - October 27th, 2024",5.454545455
+DEN,12,73,399,3,0,4,2,1,3,8,"Carolina Panthers at Denver Broncos - October 27th, 2024",6.083333333
+CHI,11,60,293,7,0,2,1,1,2,8,"Chicago Bears at Washington Commanders - October 27th, 2024",5.454545455
+WAS,12,77,482,5,4,1,0,0,0,8,"Chicago Bears at Washington Commanders - October 27th, 2024",6.416666667
+DAL,12,60,311,4,1,3,0,1,1,8,"Dallas Cowboys at San Francisco 49ers - October 27th, 2024",5
+SFO,12,67,429,4,3,3,0,1,1,8,"Dallas Cowboys at San Francisco 49ers - October 27th, 2024",5.583333333
+GNB,13,70,433,5,3,3,0,0,0,8,"Green Bay Packers at Jacksonville Jaguars - October 27th, 2024",5.384615385
+JAX,12,58,370,5,2,3,1,0,1,8,"Green Bay Packers at Jacksonville Jaguars - October 27th, 2024",4.833333333
+HOU,12,71,356,6,3,2,1,0,1,8,"Indianapolis Colts at Houston Texans - October 27th, 2024",5.916666667
+IND,13,65,273,6,2,2,1,0,1,8,"Indianapolis Colts at Houston Texans - October 27th, 2024",5
+KAN,9,70,327,2,2,3,0,0,0,8,"Kansas City Chiefs at Las Vegas Raiders - October 27th, 2024",7.777777778
+LVR,9,58,208,2,2,2,1,1,2,8,"Kansas City Chiefs at Las Vegas Raiders - October 27th, 2024",6.444444444
+LAR,9,66,384,3,0,4,0,0,0,8,"Minnesota Vikings at Los Angeles Rams - October 24th, 2024",7.333333333
+MIN,9,52,266,3,2,2,0,0,0,8,"Minnesota Vikings at Los Angeles Rams - October 24th, 2024",5.777777778
+LAC,13,66,358,6,2,3,0,0,1,8,"New Orleans Saints at Los Angeles Chargers - October 27th, 2024",5.076923077
+NOR,13,71,336,9,2,0,0,0,0,8,"New Orleans Saints at Los Angeles Chargers - October 27th, 2024",5.461538462
+NYG,11,71,354,4,4,1,1,0,1,8,"New York Giants at Pittsburgh Steelers - October 28th, 2024",6.454545455
+PIT,11,67,401,3,4,1,1,0,1,8,"New York Giants at Pittsburgh Steelers - October 28th, 2024",6.090909091
+NWE,10,64,268,5,1,3,0,0,0,8,"New York Jets at New England Patriots - October 27th, 2024",6.4
+NYJ,10,59,368,4,1,3,0,0,0,8,"New York Jets at New England Patriots - October 27th, 2024",5.9
+CIN,9,60,280,0,1,2,1,1,2,8,"Philadelphia Eagles at Cincinnati Bengals - October 27th, 2024",6.666666667
+PHI,8,62,360,1,3,4,0,0,0,8,"Philadelphia Eagles at Cincinnati Bengals - October 27th, 2024",7.75
+KAN,13,49,249,6,0,3,1,1,2,8,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,8,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+DET,13,48,246,5,1,6,0,0,0,8,"Tennessee Titans at Detroit Lions - October 27th, 2024",3.692307692
+TEN,14,71,400,6,0,2,2,1,3,8,"Tennessee Titans at Detroit Lions - October 27th, 2024",5.071428571
+ARI,11,59,347,4,2,3,2,0,2,9,"Chicago Bears at Arizona Cardinals - November 3rd, 2024",5.363636364
+CHI,12,73,220,4,3,0,0,2,2,9,"Chicago Bears at Arizona Cardinals - November 3rd, 2024",6.083333333
+ATL,11,56,283,5,0,4,1,0,1,9,"Dallas Cowboys at Atlanta Falcons - November 3rd, 2024",5.090909091
+DAL,11,76,334,3,2,2,0,4,4,9,"Dallas Cowboys at Atlanta Falcons - November 3rd, 2024",6.909090909
+BAL,10,56,412,2,2,5,0,0,0,9,"Denver Broncos at Baltimore Ravens - November 3rd, 2024",5.6
+DEN,10,69,327,2,1,1,0,4,4,9,"Denver Broncos at Baltimore Ravens - November 3rd, 2024",6.9
+DET,8,56,263,4,1,2,0,0,0,9,"Detroit Lions at Green Bay Packers - November 3rd, 2024",7
+GNB,9,65,409,2,2,1,0,1,1,9,"Detroit Lions at Green Bay Packers - November 3rd, 2024",7.222222222
+HOU,10,79,345,3,2,1,1,0,1,9,"Houston Texans at New York Jets - October 31st, 2024",7.9
+NYJ,10,55,298,5,0,3,1,0,1,9,"Houston Texans at New York Jets - October 31st, 2024",5.5
+IND,10,52,223,3,2,0,1,1,2,9,"Indianapolis Colts at Minnesota Vikings - November 3rd, 2024",5.2
+MIN,11,73,420,2,0,3,1,0,1,9,"Indianapolis Colts at Minnesota Vikings - November 3rd, 2024",6.636363636
+JAX,11,51,233,5,0,2,0,1,1,9,"Jacksonville Jaguars at Philadelphia Eagles - November 3rd, 2024",4.636363636
+PHI,13,75,403,3,1,4,1,2,3,9,"Jacksonville Jaguars at Philadelphia Eagles - November 3rd, 2024",5.769230769
+CIN,13,73,394,3,2,5,0,0,0,9,"Las Vegas Raiders at Cincinnati Bengals - November 3rd, 2024",5.615384615
+LVR,11,60,240,5,1,2,2,1,3,9,"Las Vegas Raiders at Cincinnati Bengals - November 3rd, 2024",5.454545455
+CLE,13,78,282,6,1,1,0,1,2,9,"Los Angeles Chargers at Cleveland Browns - November 3rd, 2024",6
+LAC,13,53,276,7,0,3,0,0,0,9,"Los Angeles Chargers at Cleveland Browns - November 3rd, 2024",4.076923077
+LAR,13,70,374,7,2,2,0,0,1,9,"Los Angeles Rams at Seattle Seahawks - November 3rd, 2024",5.384615385
+SEA,13,66,350,6,0,3,0,1,1,9,"Los Angeles Rams at Seattle Seahawks - November 3rd, 2024",5.076923077
+BUF,8,62,347,1,3,3,0,0,0,9,"Miami Dolphins at Buffalo Bills - November 3rd, 2024",7.75
+MIA,9,62,378,1,2,3,1,0,1,9,"Miami Dolphins at Buffalo Bills - November 3rd, 2024",6.888888889
+NWE,11,67,261,4,1,2,1,0,1,9,"New England Patriots at Tennessee Titans - November 3rd, 2024",6.090909091
+TEN,11,75,374,5,2,2,0,1,1,9,"New England Patriots at Tennessee Titans - November 3rd, 2024",6.818181818
+CAR,11,51,278,5,1,3,0,0,0,9,"New Orleans Saints at Carolina Panthers - November 3rd, 2024",4.636363636
+NOR,11,77,415,4,3,2,0,1,1,9,"New Orleans Saints at Carolina Panthers - November 3rd, 2024",7
+KAN,13,49,249,6,0,3,1,1,2,9,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,9,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+KAN,11,84,389,4,1,4,1,0,1,9,"Tampa Bay Buccaneers at Kansas City Chiefs - November 4th, 2024",7.636363636
+TAM,9,53,259,5,1,3,0,0,0,9,"Tampa Bay Buccaneers at Kansas City Chiefs - November 4th, 2024",5.888888889
+NYG,7,60,358,2,1,3,1,0,1,9,"Washington Commanders at New York Giants - November 3rd, 2024",8.571428571
+WAS,8,62,382,2,2,3,0,0,0,9,"Washington Commanders at New York Giants - November 3rd, 2024",7.75
+ATL,11,77,463,3,1,2,0,1,1,10,"Atlanta Falcons at New Orleans Saints - November 10th, 2024",7
+NOR,11,54,334,5,2,2,0,1,1,10,"Atlanta Falcons at New Orleans Saints - November 10th, 2024",4.909090909
+BUF,11,73,391,2,3,2,0,1,1,10,"Buffalo Bills at Indianapolis Colts - November 10th, 2024",6.636363636
+IND,11,63,353,2,2,2,1,1,2,10,"Buffalo Bills at Indianapolis Colts - November 10th, 2024",5.727272727
+BAL,12,58,364,5,0,5,0,0,0,10,"Cincinnati Bengals at Baltimore Ravens - November 7th, 2024",4.833333333
+CIN,11,75,510,3,0,5,1,2,3,10,"Cincinnati Bengals at Baltimore Ravens - November 7th, 2024",6.818181818
+DEN,9,57,235,5,0,2,0,0,0,10,"Denver Broncos at Kansas City Chiefs - November 10th, 2024",6.333333333
+KAN,8,68,300,4,3,1,0,0,0,10,"Denver Broncos at Kansas City Chiefs - November 10th, 2024",8.5
+DET,14,64,340,4,2,3,0,0,0,10,"Detroit Lions at Houston Texans - November 10th, 2024",4.571428571
+HOU,13,69,264,5,3,2,0,0,0,10,"Detroit Lions at Houston Texans - November 10th, 2024",5.307692308
+LAR,11,74,295,3,5,0,1,0,1,10,"Miami Dolphins at Los Angeles Rams - November 11th, 2024",6.727272727
+MIA,11,56,253,3,3,2,1,0,1,10,"Miami Dolphins at Los Angeles Rams - November 11th, 2024",5.090909091
+JAX,10,43,157,5,0,1,1,0,1,10,"Minnesota Vikings at Jacksonville Jaguars - November 10th, 2024",4.3
+MIN,10,86,407,2,4,0,0,0,0,10,"Minnesota Vikings at Jacksonville Jaguars - November 10th, 2024",8.6
+CHI,11,60,137,8,1,0,0,2,2,10,"New England Patriots at Chicago Bears - November 10th, 2024",5.454545455
+NWE,12,65,308,5,4,1,0,0,0,10,"New England Patriots at Chicago Bears - November 10th, 2024",5.416666667
+CAR,12,60,281,7,2,2,1,0,1,10,"New York Giants at Carolina Panthers - November 10th, 2024",5
+NYG,13,75,380,5,1,2,1,0,1,10,"New York Giants at Carolina Panthers - November 10th, 2024",5.769230769
+ARI,7,58,411,1,1,4,0,0,0,10,"New York Jets at Arizona Cardinals - November 10th, 2024",8.285714286
+NYJ,6,57,230,2,2,0,1,1,2,10,"New York Jets at Arizona Cardinals - November 10th, 2024",9.5
+DAL,13,58,152,6,2,0,4,0,4,10,"Philadelphia Eagles at Dallas Cowboys - November 10th, 2024",4.461538462
+PHI,14,67,368,4,2,4,1,0,1,10,"Philadelphia Eagles at Dallas Cowboys - November 10th, 2024",4.785714286
+PIT,14,75,342,5,0,4,1,1,2,10,"Pittsburgh Steelers at Washington Commanders - November 10th, 2024",5.357142857
+WAS,12,61,280,6,2,3,0,1,1,10,"Pittsburgh Steelers at Washington Commanders - November 10th, 2024",5.083333333
+SFO,10,67,446,1,3,2,0,0,0,10,"San Francisco 49ers at Tampa Bay Buccaneers - November 10th, 2024",6.7
+TAM,10,60,252,6,2,2,0,0,0,10,"San Francisco 49ers at Tampa Bay Buccaneers - November 10th, 2024",6
+KAN,13,49,249,6,0,3,1,1,2,10,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,10,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+LAC,9,59,342,3,2,3,0,0,0,10,"Tennessee Titans at Los Angeles Chargers - November 10th, 2024",6.555555556
+TEN,9,53,273,4,1,2,0,0,0,10,"Tennessee Titans at Los Angeles Chargers - November 10th, 2024",5.888888889
+ATL,10,58,209,5,2,0,0,0,0,11,"Atlanta Falcons at Denver Broncos - November 17th, 2024",5.8
+DEN,9,61,382,3,1,5,0,0,0,11,"Atlanta Falcons at Denver Broncos - November 17th, 2024",6.777777778
+BAL,13,57,299,4,1,2,2,0,2,11,"Baltimore Ravens at Pittsburgh Steelers - November 17th, 2024",4.384615385
+PIT,13,80,288,4,6,0,0,1,1,11,"Baltimore Ravens at Pittsburgh Steelers - November 17th, 2024",6.153846154
+CIN,13,82,462,5,2,3,0,0,0,11,"Cincinnati Bengals at Los Angeles Chargers - November 17th, 2024",6.307692308
+LAC,13,65,451,6,2,4,1,0,1,11,"Cincinnati Bengals at Los Angeles Chargers - November 17th, 2024",5
+CLE,11,72,454,5,0,2,0,2,2,11,"Cleveland Browns at New Orleans Saints - November 17th, 2024",6.545454545
+NOR,11,58,458,3,0,5,1,0,1,11,"Cleveland Browns at New Orleans Saints - November 17th, 2024",5.272727273
+CHI,7,71,386,2,2,2,0,0,0,11,"Green Bay Packers at Chicago Bears - November 17th, 2024",10.14285714
+GNB,7,43,371,1,0,3,0,1,1,11,"Green Bay Packers at Chicago Bears - November 17th, 2024",6.142857143
+DAL,12,81,388,2,1,1,1,4,5,11,"Houston Texans at Dallas Cowboys - November 18th, 2024",6.75
+HOU,10,62,393,4,2,3,0,0,0,11,"Houston Texans at Dallas Cowboys - November 18th, 2024",6.2
+IND,12,70,308,4,3,3,1,1,2,11,"Indianapolis Colts at New York Jets - November 17th, 2024",5.833333333
+NYJ,12,54,241,5,2,3,0,1,1,11,"Indianapolis Colts at New York Jets - November 17th, 2024",4.5
+DET,9,77,645,0,1,7,0,0,0,11,"Jacksonville Jaguars at Detroit Lions - November 17th, 2024",8.555555556
+JAX,9,49,161,5,2,0,0,1,1,11,"Jacksonville Jaguars at Detroit Lions - November 17th, 2024",5.444444444
+BUF,10,72,388,3,1,4,0,0,0,11,"Kansas City Chiefs at Buffalo Bills - November 17th, 2024",7.2
+KAN,9,52,238,4,0,3,0,0,0,11,"Kansas City Chiefs at Buffalo Bills - November 17th, 2024",5.777777778
+LVR,7,64,323,1,2,2,0,0,0,11,"Las Vegas Raiders at Miami Dolphins - November 17th, 2024",9.142857143
+MIA,7,66,377,0,2,4,0,0,0,11,"Las Vegas Raiders at Miami Dolphins - November 17th, 2024",9.428571429
+LAR,10,52,402,4,0,4,0,0,0,11,"Los Angeles Rams at New England Patriots - November 17th, 2024",5.2
+NWE,9,75,398,2,3,2,1,0,1,11,"Los Angeles Rams at New England Patriots - November 17th, 2024",8.333333333
+MIN,12,68,337,5,1,3,1,0,1,11,"Minnesota Vikings at Tennessee Titans - November 17th, 2024",5.666666667
+TEN,11,57,264,5,2,1,0,2,2,11,"Minnesota Vikings at Tennessee Titans - November 17th, 2024",5.181818182
+SEA,8,61,272,2,2,2,0,1,1,11,"Seattle Seahawks at San Francisco 49ers - November 17th, 2024",7.625
+SFO,9,58,243,3,1,2,0,0,0,11,"Seattle Seahawks at San Francisco 49ers - November 17th, 2024",6.444444444
+KAN,13,49,249,6,0,3,1,1,2,11,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,11,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+PHI,11,74,438,3,2,3,0,0,0,11,"Washington Commanders at Philadelphia Eagles - November 14th, 2024",6.727272727
+WAS,11,64,278,5,1,2,0,1,1,11,"Washington Commanders at Philadelphia Eagles - November 14th, 2024",5.818181818
+ARI,10,59,258,6,2,0,0,0,0,12,"Arizona Cardinals at Seattle Seahawks - November 24th, 2024",5.9
+SEA,10,62,284,5,1,1,0,0,0,12,"Arizona Cardinals at Seattle Seahawks - November 24th, 2024",6.2
+BAL,9,61,361,3,1,4,0,0,0,12,"Baltimore Ravens at Los Angeles Chargers - November 25th, 2024",6.777777778
+LAC,9,63,287,4,3,2,0,0,0,12,"Baltimore Ravens at Los Angeles Chargers - November 25th, 2024",7
+DAL,13,65,357,6,2,2,1,0,1,12,"Dallas Cowboys at Washington Commanders - November 24th, 2024",5
+WAS,15,70,391,6,2,3,1,0,1,12,"Dallas Cowboys at Washington Commanders - November 24th, 2024",4.666666667
+DEN,11,70,317,4,5,2,0,0,0,12,"Denver Broncos at Las Vegas Raiders - November 24th, 2024",6.363636364
+LVR,12,78,372,4,4,1,1,0,1,12,"Denver Broncos at Las Vegas Raiders - November 24th, 2024",6.5
+DET,10,73,380,4,1,3,0,1,1,12,"Detroit Lions at Indianapolis Colts - November 24th, 2024",7.3
+IND,10,51,215,6,2,0,0,1,1,12,"Detroit Lions at Indianapolis Colts - November 24th, 2024",5.1
+CAR,8,62,357,2,4,2,0,0,0,12,"Kansas City Chiefs at Carolina Panthers - November 24th, 2024",7.75
+KAN,8,71,385,2,3,3,0,0,0,12,"Kansas City Chiefs at Carolina Panthers - November 24th, 2024",8.875
+CHI,13,76,378,6,2,3,0,1,1,12,"Minnesota Vikings at Chicago Bears - November 24th, 2024",5.846153846
+MIN,12,68,467,4,3,3,1,1,2,12,"Minnesota Vikings at Chicago Bears - November 24th, 2024",5.666666667
+MIA,13,68,384,5,2,4,1,0,1,12,"New England Patriots at Miami Dolphins - November 24th, 2024",5.230769231
+NWE,12,64,222,5,0,1,1,2,3,12,"New England Patriots at Miami Dolphins - November 24th, 2024",5.333333333
+LAR,10,60,309,4,0,3,1,0,1,12,"Philadelphia Eagles at Los Angeles Rams - November 24th, 2024",6
+PHI,10,71,494,1,3,4,0,1,1,12,"Philadelphia Eagles at Los Angeles Rams - November 24th, 2024",7.1
+CLE,10,56,294,3,1,3,2,0,2,12,"Pittsburgh Steelers at Cleveland Browns - November 21st, 2024",5.6
+PIT,11,70,370,1,2,2,1,2,3,12,"Pittsburgh Steelers at Cleveland Browns - November 21st, 2024",6.363636364
+GNB,11,68,317,4,1,5,0,1,1,12,"San Francisco 49ers at Green Bay Packers - November 24th, 2024",6.181818182
+SFO,12,48,226,3,1,1,2,2,4,12,"San Francisco 49ers at Green Bay Packers - November 24th, 2024",4
+KAN,13,49,249,6,0,3,1,1,2,12,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,12,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+NYG,10,56,249,4,0,1,1,2,3,12,"Tampa Bay Buccaneers at New York Giants - November 24th, 2024",5.6
+TAM,9,63,461,2,1,4,1,1,2,12,"Tampa Bay Buccaneers at New York Giants - November 24th, 2024",7
+HOU,13,57,236,5,2,2,0,0,0,12,"Tennessee Titans at Houston Texans - November 24th, 2024",4.384615385
+TEN,14,69,363,5,3,3,1,0,1,12,"Tennessee Titans at Houston Texans - November 24th, 2024",4.928571429
+ARI,10,83,402,1,5,1,0,0,0,13,"Arizona Cardinals at Minnesota Vikings - December 1st, 2024",8.3
+MIN,10,55,313,2,3,2,1,0,1,13,"Arizona Cardinals at Minnesota Vikings - December 1st, 2024",5.5
+CHI,10,59,297,4,0,3,0,2,2,13,"Chicago Bears at Detroit Lions - November 28th, 2024",5.9
+DET,9,73,400,2,3,2,1,0,1,13,"Chicago Bears at Detroit Lions - November 28th, 2024",8.111111111
+CLE,15,86,578,6,1,4,0,0,0,13,"Cleveland Browns at Denver Broncos - December 2nd, 2024",5.733333333
+DEN,14,63,415,5,2,3,0,0,0,13,"Cleveland Browns at Denver Broncos - December 2nd, 2024",4.5
+HOU,11,64,322,4,3,2,0,0,0,13,"Houston Texans at Jacksonville Jaguars - December 1st, 2024",5.818181818
+JAX,10,70,359,4,2,2,0,0,0,13,"Houston Texans at Jacksonville Jaguars - December 1st, 2024",7
+IND,9,59,286,2,1,3,0,0,0,13,"Indianapolis Colts at New England Patriots - December 1st, 2024",6.555555556
+NWE,9,70,382,1,3,2,0,0,0,13,"Indianapolis Colts at New England Patriots - December 1st, 2024",7.777777778
+KAN,12,72,345,5,4,1,0,0,0,13,"Las Vegas Raiders at Kansas City Chiefs - November 29th, 2024",6
+LVR,11,67,398,3,1,2,1,1,2,13,"Las Vegas Raiders at Kansas City Chiefs - November 29th, 2024",6.090909091
+ATL,10,80,374,2,2,1,0,0,0,13,"Los Angeles Chargers at Atlanta Falcons - December 1st, 2024",8
+LAC,10,49,185,3,3,0,1,1,2,13,"Los Angeles Chargers at Atlanta Falcons - December 1st, 2024",4.9
+LAR,8,55,340,3,0,3,0,1,1,13,"Los Angeles Rams at New Orleans Saints - December 1st, 2024",6.875
+NOR,8,71,312,3,2,1,0,1,1,13,"Los Angeles Rams at New Orleans Saints - December 1st, 2024",8.875
+GNB,10,56,369,4,3,3,0,0,0,13,"Miami Dolphins at Green Bay Packers - November 28th, 2024",5.6
+MIA,9,66,330,3,1,2,0,2,2,13,"Miami Dolphins at Green Bay Packers - November 28th, 2024",7.333333333
+DAL,11,70,340,5,2,2,0,1,1,13,"New York Giants at Dallas Cowboys - November 28th, 2024",6.363636364
+NYG,12,61,220,5,2,2,1,0,1,13,"New York Giants at Dallas Cowboys - November 28th, 2024",5.083333333
+BAL,11,75,369,4,2,2,0,1,1,13,"Philadelphia Eagles at Baltimore Ravens - December 1st, 2024",6.818181818
+PHI,12,55,237,6,1,3,0,0,0,13,"Philadelphia Eagles at Baltimore Ravens - December 1st, 2024",4.583333333
+CIN,10,58,403,2,1,4,2,0,2,13,"Pittsburgh Steelers at Cincinnati Bengals - December 1st, 2024",5.8
+PIT,11,70,546,1,3,4,0,0,0,13,"Pittsburgh Steelers at Cincinnati Bengals - December 1st, 2024",6.363636364
+BUF,10,57,362,3,0,5,0,0,0,13,"San Francisco 49ers at Buffalo Bills - December 1st, 2024",5.7
+SFO,9,50,244,3,1,1,2,0,2,13,"San Francisco 49ers at Buffalo Bills - December 1st, 2024",5.555555556
+NYJ,11,62,264,4,0,2,1,2,3,13,"Seattle Seahawks at New York Jets - December 1st, 2024",5.636363636
+SEA,9,59,298,3,2,2,0,1,1,13,"Seattle Seahawks at New York Jets - December 1st, 2024",6.555555556
+KAN,13,49,249,6,0,3,1,1,2,13,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,13,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+CAR,13,73,381,5,3,2,1,0,1,13,"Tampa Bay Buccaneers at Carolina Panthers - December 1st, 2024",5.615384615
+TAM,14,82,430,5,4,2,0,0,0,13,"Tampa Bay Buccaneers at Carolina Panthers - December 1st, 2024",5.857142857
+TEN,10,52,219,4,2,2,1,1,2,13,"Tennessee Titans at Washington Commanders - December 1st, 2024",5.2
+WAS,12,79,480,1,0,6,0,0,0,13,"Tennessee Titans at Washington Commanders - December 1st, 2024",6.583333333
+ATL,9,72,456,1,2,2,0,2,2,14,"Atlanta Falcons at Minnesota Vikings - December 8th, 2024",8
+MIN,11,57,485,2,0,6,0,0,0,14,"Atlanta Falcons at Minnesota Vikings - December 8th, 2024",5.181818182
+BUF,9,54,495,2,0,6,0,0,0,14,"Buffalo Bills at Los Angeles Rams - December 8th, 2024",6
+LAR,9,73,452,2,1,5,0,0,0,14,"Buffalo Bills at Los Angeles Rams - December 8th, 2024",8.111111111
+CAR,9,70,275,2,1,2,0,2,2,14,"Carolina Panthers at Philadelphia Eagles - December 8th, 2024",7.777777778
+PHI,9,57,267,4,0,3,0,0,0,14,"Carolina Panthers at Philadelphia Eagles - December 8th, 2024",6.333333333
+CHI,10,52,162,6,0,2,1,0,1,14,"Chicago Bears at San Francisco 49ers - December 8th, 2024",5.2
+SFO,10,62,442,2,1,5,0,0,0,14,"Chicago Bears at San Francisco 49ers - December 8th, 2024",6.2
+CIN,12,67,399,3,2,3,0,1,1,14,"Cincinnati Bengals at Dallas Cowboys - December 9th, 2024",5.583333333
+DAL,10,61,307,4,2,2,0,1,1,14,"Cincinnati Bengals at Dallas Cowboys - December 9th, 2024",6.1
+CLE,12,71,285,5,0,2,0,1,1,14,"Cleveland Browns at Pittsburgh Steelers - December 8th, 2024",5.916666667
+PIT,14,64,257,6,2,3,1,0,1,14,"Cleveland Browns at Pittsburgh Steelers - December 8th, 2024",4.571428571
+DET,10,78,380,2,2,4,0,1,1,14,"Green Bay Packers at Detroit Lions - December 5th, 2024",7.8
+GNB,10,46,294,3,1,4,1,0,1,14,"Green Bay Packers at Detroit Lions - December 5th, 2024",4.6
+JAX,9,59,276,4,1,1,0,0,0,14,"Jacksonville Jaguars at Tennessee Titans - December 8th, 2024",6.555555556
+TEN,9,64,262,3,2,0,0,3,3,14,"Jacksonville Jaguars at Tennessee Titans - December 8th, 2024",7.111111111
+LVR,11,66,264,4,2,1,1,0,1,14,"Las Vegas Raiders at Tampa Bay Buccaneers - December 8th, 2024",6
+TAM,10,59,411,3,0,4,1,0,1,14,"Las Vegas Raiders at Tampa Bay Buccaneers - December 8th, 2024",5.9
+KAN,9,69,304,4,4,1,0,0,0,14,"Los Angeles Chargers at Kansas City Chiefs - December 8th, 2024",7.666666667
+LAC,9,58,332,5,1,2,0,0,0,14,"Los Angeles Chargers at Kansas City Chiefs - December 8th, 2024",6.444444444
+NOR,14,68,311,7,0,2,0,1,1,14,"New Orleans Saints at New York Giants - December 8th, 2024",4.857142857
+NYG,13,76,260,8,1,1,0,1,1,14,"New Orleans Saints at New York Giants - December 8th, 2024",5.846153846
+MIA,10,70,408,3,4,3,0,0,0,14,"New York Jets at Miami Dolphins - December 8th, 2024",7
+NYJ,9,67,396,2,4,2,0,0,0,14,"New York Jets at Miami Dolphins - December 8th, 2024",7.444444444
+ARI,12,65,333,4,1,2,0,0,0,14,"Seattle Seahawks at Arizona Cardinals - December 8th, 2024",5.416666667
+SEA,11,64,363,5,3,3,0,0,0,14,"Seattle Seahawks at Arizona Cardinals - December 8th, 2024",5.818181818
+KAN,13,49,249,6,0,3,1,1,2,14,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,14,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+ATL,9,49,199,5,1,1,0,0,0,15,"Atlanta Falcons at Las Vegas Raiders - December 16th, 2024",5.444444444
+LVR,12,66,209,4,1,1,1,0,2,15,"Atlanta Falcons at Las Vegas Raiders - December 16th, 2024",5.5
+BAL,9,59,434,2,0,5,1,0,1,15,"Baltimore Ravens at New York Giants - December 15th, 2024",6.555555556
+NYG,9,60,312,3,0,2,0,2,2,15,"Baltimore Ravens at New York Giants - December 15th, 2024",6.666666667
+BUF,12,71,524,1,2,6,0,0,0,15,"Buffalo Bills at Detroit Lions - December 15th, 2024",5.916666667
+DET,11,78,501,3,0,6,1,0,1,15,"Buffalo Bills at Detroit Lions - December 15th, 2024",7.090909091
+CHI,11,65,254,3,2,1,1,2,3,15,"Chicago Bears at Minnesota Vikings - December 16th, 2024",5.909090909
+MIN,10,74,327,2,3,3,0,0,0,15,"Chicago Bears at Minnesota Vikings - December 16th, 2024",7.4
+CIN,9,65,381,1,1,4,1,0,1,15,"Cincinnati Bengals at Tennessee Titans - December 15th, 2024",7.222222222
+TEN,11,65,378,1,0,4,2,0,2,15,"Cincinnati Bengals at Tennessee Titans - December 15th, 2024",5.909090909
+CAR,10,50,259,4,0,2,2,0,2,15,"Dallas Cowboys at Carolina Panthers - December 15th, 2024",5
+DAL,11,74,384,2,3,3,1,0,1,15,"Dallas Cowboys at Carolina Panthers - December 15th, 2024",6.727272727
+GNB,12,64,440,4,3,3,1,1,2,15,"Green Bay Packers at Seattle Seahawks - December 15th, 2024",5.333333333
+SEA,12,58,198,6,2,1,0,0,0,15,"Green Bay Packers at Seattle Seahawks - December 15th, 2024",4.833333333
+DEN,15,62,203,6,1,3,0,0,0,15,"Indianapolis Colts at Denver Broncos - December 15th, 2024",4.133333333
+IND,15,74,313,5,2,1,3,2,5,15,"Indianapolis Colts at Denver Broncos - December 15th, 2024",4.933333333
+CLE,14,60,266,6,0,1,1,1,2,15,"Kansas City Chiefs at Cleveland Browns - December 15th, 2024",4.285714286
+KAN,15,76,301,9,0,3,0,1,1,15,"Kansas City Chiefs at Cleveland Browns - December 15th, 2024",5.066666667
+LAR,11,69,277,6,4,0,0,0,0,15,"Los Angeles Rams at San Francisco 49ers - December 12th, 2024",6.272727273
+SFO,11,55,176,7,2,0,0,0,0,15,"Los Angeles Rams at San Francisco 49ers - December 12th, 2024",5
+HOU,11,52,178,5,2,2,1,0,1,15,"Miami Dolphins at Houston Texans - December 15th, 2024",4.727272727
+MIA,10,64,240,3,2,1,1,0,1,15,"Miami Dolphins at Houston Texans - December 15th, 2024",6.4
+ARI,9,67,397,2,3,3,0,0,0,15,"New England Patriots at Arizona Cardinals - December 15th, 2024",7.444444444
+NWE,9,51,312,2,1,2,0,1,1,15,"New England Patriots at Arizona Cardinals - December 15th, 2024",5.666666667
+JAX,10,81,435,2,4,2,0,0,0,15,"New York Jets at Jacksonville Jaguars - December 15th, 2024",8.1
+NYJ,10,56,446,3,1,4,0,0,0,15,"New York Jets at Jacksonville Jaguars - December 15th, 2024",5.6
+PHI,9,79,380,1,2,3,1,0,1,15,"Pittsburgh Steelers at Philadelphia Eagles - December 15th, 2024",8.777777778
+PIT,9,43,127,5,2,1,1,0,1,15,"Pittsburgh Steelers at Philadelphia Eagles - December 15th, 2024",4.777777778
+KAN,13,49,249,6,0,3,1,1,2,15,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,15,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+LAC,11,49,239,3,1,2,1,2,3,15,"Tampa Bay Buccaneers at Los Angeles Chargers - December 15th, 2024",4.454545455
+TAM,11,71,486,0,4,4,1,0,1,15,"Tampa Bay Buccaneers at Los Angeles Chargers - December 15th, 2024",6.454545455
+NOR,9,53,265,4,2,2,0,0,0,15,"Washington Commanders at New Orleans Saints - December 15th, 2024",5.888888889
+WAS,9,77,286,3,2,2,0,0,0,15,"Washington Commanders at New Orleans Saints - December 15th, 2024",8.555555556
+ARI,11,67,382,3,3,3,1,0,1,16,"Arizona Cardinals at Carolina Panthers - December 22nd, 2024",6.090909091
+CAR,12,66,391,5,1,5,0,0,0,16,"Arizona Cardinals at Carolina Panthers - December 22nd, 2024",5.5
+CIN,11,58,325,4,1,3,1,0,1,16,"Cleveland Browns at Cincinnati Bengals - December 22nd, 2024",5.272727273
+CLE,10,63,266,4,0,1,1,2,3,16,"Cleveland Browns at Cincinnati Bengals - December 22nd, 2024",6.3
+DEN,10,65,336,5,2,3,0,0,0,16,"Denver Broncos at Los Angeles Chargers - December 19th, 2024",6.5
+LAC,11,63,401,3,2,4,0,1,1,16,"Denver Broncos at Los Angeles Chargers - December 19th, 2024",5.727272727
+CHI,9,60,355,3,1,2,2,1,3,16,"Detroit Lions at Chicago Bears - December 22nd, 2024",6.666666667
+DET,10,68,470,1,2,4,0,1,1,16,"Detroit Lions at Chicago Bears - December 22nd, 2024",6.8
+HOU,9,60,291,2,2,2,0,0,0,16,"Houston Texans at Kansas City Chiefs - December 21st, 2024",6.666666667
+KAN,9,72,390,2,2,3,0,1,1,16,"Houston Texans at Kansas City Chiefs - December 21st, 2024",8
+JAX,12,61,271,7,0,2,2,1,3,16,"Jacksonville Jaguars at Las Vegas Raiders - December 22nd, 2024",5.083333333
+LVR,13,70,290,6,2,2,0,0,0,16,"Jacksonville Jaguars at Las Vegas Raiders - December 22nd, 2024",5.384615385
+LAR,8,52,219,2,2,2,0,0,0,16,"Los Angeles Rams at New York Jets - December 22nd, 2024",6.5
+NYJ,7,65,271,0,1,1,1,3,4,16,"Los Angeles Rams at New York Jets - December 22nd, 2024",9.285714286
+MIN,13,64,313,6,2,3,0,0,0,16,"Minnesota Vikings at Seattle Seahawks - December 22nd, 2024",4.923076923
+SEA,12,62,356,5,1,3,0,0,0,16,"Minnesota Vikings at Seattle Seahawks - December 22nd, 2024",5.166666667
+BUF,9,59,299,4,1,2,0,0,0,16,"New England Patriots at Buffalo Bills - December 22nd, 2024",6.555555556
+NWE,10,68,391,3,0,3,2,0,2,16,"New England Patriots at Buffalo Bills - December 22nd, 2024",6.8
+GNB,9,71,394,2,2,4,0,0,0,16,"New Orleans Saints at Green Bay Packers - December 23rd, 2024",7.888888889
+NOR,9,53,202,4,0,0,1,2,3,16,"New Orleans Saints at Green Bay Packers - December 23rd, 2024",5.888888889
+ATL,9,68,354,2,2,2,0,0,0,16,"New York Giants at Atlanta Falcons - December 22nd, 2024",7.555555556
+NYG,11,55,189,5,0,1,1,1,2,16,"New York Giants at Atlanta Falcons - December 22nd, 2024",5
+PHI,13,76,411,4,4,3,0,0,0,16,"Philadelphia Eagles at Washington Commanders - December 22nd, 2024",5.846153846
+WAS,13,64,404,2,0,5,3,1,4,16,"Philadelphia Eagles at Washington Commanders - December 22nd, 2024",4.923076923
+BAL,10,64,433,3,2,3,0,0,0,16,"Pittsburgh Steelers at Baltimore Ravens - December 21st, 2024",6.4
+PIT,11,61,311,5,1,2,1,1,2,16,"Pittsburgh Steelers at Baltimore Ravens - December 21st, 2024",5.545454545
+MIA,11,69,400,2,5,2,0,0,0,16,"San Francisco 49ers at Miami Dolphins - December 22nd, 2024",6.272727273
+SFO,10,63,344,4,1,2,0,1,1,16,"San Francisco 49ers at Miami Dolphins - December 22nd, 2024",6.3
+KAN,13,49,249,6,0,3,1,1,2,16,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,16,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+DAL,12,60,301,5,4,2,0,0,0,16,"Tampa Bay Buccaneers at Dallas Cowboys - December 22nd, 2024",5
+TAM,11,71,381,4,1,3,1,1,2,16,"Tampa Bay Buccaneers at Dallas Cowboys - December 22nd, 2024",6.454545455
+IND,12,64,463,4,1,5,0,0,0,16,"Tennessee Titans at Indianapolis Colts - December 22nd, 2024",5.333333333
+TEN,13,58,338,4,0,4,0,0,0,16,"Tennessee Titans at Indianapolis Colts - December 22nd, 2024",4.461538462
+ARI,10,75,355,4,1,1,0,1,1,17,"Arizona Cardinals at Los Angeles Rams - December 28th, 2024",7.5
+LAR,10,56,222,6,2,1,0,0,0,17,"Arizona Cardinals at Los Angeles Rams - December 28th, 2024",5.6
+BAL,10,62,442,4,1,4,0,0,0,17,"Baltimore Ravens at Houston Texans - December 25th, 2024",6.2
+HOU,11,54,217,6,0,0,0,2,2,17,"Baltimore Ravens at Houston Texans - December 25th, 2024",4.909090909
+CAR,10,47,218,5,0,2,0,1,1,17,"Carolina Panthers at Tampa Bay Buccaneers - December 29th, 2024",4.7
+TAM,9,76,556,1,2,5,0,0,0,17,"Carolina Panthers at Tampa Bay Buccaneers - December 29th, 2024",8.444444444
+DAL,10,61,263,4,0,1,2,0,2,17,"Dallas Cowboys at Philadelphia Eagles - December 29th, 2024",6.1
+PHI,10,63,385,3,2,4,0,0,0,17,"Dallas Cowboys at Philadelphia Eagles - December 29th, 2024",6.3
+CIN,11,86,514,1,1,4,1,2,3,17,"Denver Broncos at Cincinnati Bengals - December 28th, 2024",7.818181818
+DEN,10,61,324,4,1,3,0,0,0,17,"Denver Broncos at Cincinnati Bengals - December 28th, 2024",6.1
+GNB,10,58,274,4,1,3,1,1,2,17,"Green Bay Packers at Minnesota Vikings - December 29th, 2024",5.8
+MIN,11,74,448,2,2,3,0,0,0,17,"Green Bay Packers at Minnesota Vikings - December 29th, 2024",6.727272727
+IND,12,76,499,1,2,4,1,1,2,17,"Indianapolis Colts at New York Giants - December 29th, 2024",6.333333333
+NYG,12,54,369,3,1,5,0,1,1,17,"Indianapolis Colts at New York Giants - December 29th, 2024",4.5
+KAN,10,59,354,5,1,4,0,0,0,17,"Kansas City Chiefs at Pittsburgh Steelers - December 25th, 2024",5.9
+PIT,11,74,364,4,1,1,1,1,2,17,"Kansas City Chiefs at Pittsburgh Steelers - December 25th, 2024",6.727272727
+LVR,11,78,388,4,4,2,0,0,0,17,"Las Vegas Raiders at New Orleans Saints - December 29th, 2024",7.090909091
+NOR,11,54,227,7,1,1,0,0,0,17,"Las Vegas Raiders at New Orleans Saints - December 29th, 2024",4.909090909
+LAC,10,81,458,2,4,4,0,0,0,17,"Los Angeles Chargers at New England Patriots - December 28th, 2024",8.1
+NWE,10,48,180,4,0,1,1,3,4,17,"Los Angeles Chargers at New England Patriots - December 28th, 2024",4.8
+CLE,12,77,244,5,1,0,1,4,5,17,"Miami Dolphins at Cleveland Browns - December 29th, 2024",6.416666667
+MIA,13,59,254,7,2,2,0,1,1,17,"Miami Dolphins at Cleveland Browns - December 29th, 2024",4.538461538
+BUF,11,63,344,3,1,5,0,1,1,17,"New York Jets at Buffalo Bills - December 29th, 2024",5.727272727
+NYJ,10,57,252,3,0,2,1,1,2,17,"New York Jets at Buffalo Bills - December 29th, 2024",5.7
+CHI,10,59,166,7,1,0,0,0,0,17,"Seattle Seahawks at Chicago Bears - December 26th, 2024",5.9
+SEA,10,53,250,6,2,0,1,0,1,17,"Seattle Seahawks at Chicago Bears - December 26th, 2024",5.3
+KAN,13,49,249,6,0,3,1,1,2,17,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",3.769230769
+PHI,13,74,345,2,4,3,0,1,1,17,"Super Bowl LIX - Kansas City Chiefs at Philadelphia Eagles - February 9th, 2025",5.692307692
+JAX,8,59,261,3,2,2,0,0,0,17,"Tennessee Titans at Jacksonville Jaguars - December 29th, 2024",7.375
+TEN,8,66,329,3,2,1,0,1,1,17,"Tennessee Titans at Jacksonville Jaguars - December 29th, 2024",8.25

@@ -1,0 +1,18 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,NYJ 30,7,4:54,27,Punt,NYJ
+2,1,8:34,NYJ 27,8,4:13,73,Touchdown,NYJ
+3,1,1:19,NYJ 9,13,7:47,91,Touchdown,NYJ
+4,2,3:56,NYJ 24,12,3:49,49,Missed FG,NYJ
+5,3,13:28,NYJ 34,11,7:10,66,Touchdown,NYJ
+6,3,3:43,NYJ 12,8,4:32,39,Punt,NYJ
+7,4,14:02,NWE 37,7,3:46,28,Field Goal,NYJ
+8,4,8:17,NYJ 9,6,3:53,15,Punt,NYJ
+1,1,10:06,NWE 20,3,1:32,1,Punt,NWE
+2,1,4:21,NWE 30,6,3:02,11,Punt,NWE
+3,2,8:32,NWE 24,8,4:36,50,Field Goal,NWE
+4,2,0:07,NWE 35,2,0:07,12,End of Half,NWE
+5,3,15:00,NWE 30,3,1:32,6,Punt,NWE
+6,3,6:18,NWE 30,5,2:35,25,Punt,NWE
+7,4,14:11,NWE 31,1,0:09,4,Fumble,NWE
+8,4,10:16,NWE 30,5,1:59,8,Punt,NWE
+9,4,4:24,NWE 42,16,4:24,46,End of Game,NWE

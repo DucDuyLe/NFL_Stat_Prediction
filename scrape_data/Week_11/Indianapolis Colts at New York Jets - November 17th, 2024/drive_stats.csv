@@ -1,0 +1,25 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,NYJ 30,3,1:19,7,Punt,NYJ
+2,1,9:07,NYJ 30,3,1:01,1,Punt,NYJ
+3,1,5:48,NYJ 22,3,2:10,1,Punt,NYJ
+4,2,14:11,NYJ 30,4,2:05,9,Downs,NYJ
+5,2,6:08,NYJ 22,3,2:22,9,Punt,NYJ
+6,2,2:17,NYJ 24,7,1:37,76,Touchdown,NYJ
+7,3,14:09,IND 25,2,0:47,25,Touchdown,NYJ
+8,3,7:41,NYJ 30,3,1:35,5,Punt,NYJ
+9,3,4:32,IND 38,4,1:37,-2,Field Goal,NYJ
+10,3,0:57,NYJ 41,6,2:54,59,Touchdown,NYJ
+11,4,10:11,NYJ 30,13,7:30,53,Field Goal,NYJ
+12,4,0:46,NYJ 30,3,0:46,-2,End of Game,NYJ
+1,1,13:41,IND 20,9,4:34,57,Field Goal,IND
+2,1,8:06,IND 23,3,2:18,9,Punt,IND
+3,1,3:38,IND 34,8,4:27,66,Touchdown,IND
+4,2,12:06,NYJ 39,10,5:58,10,Field Goal,IND
+5,2,3:46,IND 30,3,1:29,2,Punt,IND
+6,2,0:40,IND 32,4,0:40,7,Downs,IND
+7,3,15:00,IND 40,2,0:51,-11,Fumble,IND
+8,3,13:22,IND 21,11,5:41,41,Field Goal,IND
+9,3,6:06,IND 16,3,1:34,-6,Punt,IND
+10,3,2:55,IND 18,3,1:58,-7,Punt,IND
+11,4,13:03,IND 30,8,2:52,70,Touchdown,IND
+12,4,2:41,IND 30,6,1:55,70,Touchdown,IND

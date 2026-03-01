@@ -1,0 +1,22 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,13:25,MIN 15,9,3:54,33,Punt,MIN
+2,1,6:55,SFO 24,5,2:10,20,Field Goal,MIN
+3,2,10:27,MIN 2,2,0:52,98,Touchdown,MIN
+4,2,6:36,MIN 42,4,1:58,37,Interception,MIN
+5,2,1:53,MIN 30,8,1:53,49,Field Goal,MIN
+6,3,15:00,MIN 30,3,1:25,-7,Punt,MIN
+7,3,10:19,MIN 15,4,2:38,19,Punt,MIN
+8,3,6:53,SFO 10,1,0:04,10,Touchdown,MIN
+9,3,2:28,,5,2:20,48,Fumble,MIN
+10,4,10:16,MIN 30,14,6:46,62,Field Goal,MIN
+11,4,1:12,SFO 42,2,1:12,-2,End of Game,MIN
+1,1,15:00,SFO 30,3,1:35,7,Punt,SFO
+2,1,9:31,SFO 20,4,2:36,30,Blocked Punt,SFO
+3,1,4:45,SFO 10,15,9:18,88,Downs,SFO
+4,2,9:35,SFO 30,6,2:59,28,Downs,SFO
+5,2,4:38,SFO 35,5,2:45,65,Touchdown,SFO
+6,3,13:35,SFO 34,5,3:16,10,Punt,SFO
+7,3,7:41,SFO 13,2,0:48,0,Interception,SFO
+8,3,6:49,SFO 35,7,4:21,17,Fumble,SFO
+9,3,0:08,SFO 1,12,4:52,99,Touchdown,SFO
+10,4,3:30,SFO 30,9,2:18,57,Field Goal,SFO

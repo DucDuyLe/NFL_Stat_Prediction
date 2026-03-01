@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:12,LAR 30,3,1:32,8,Punt,LAR
+2,1,1:47,LAR 30,7,4:56,13,Punt,LAR
+3,2,8:55,LAR 13,16,7:44,87,Touchdown,LAR
+4,2,0:27,LAR 44,3,0:27,-3,End of Half,LAR
+5,3,15:00,LAR 30,4,1:32,20,Punt,LAR
+6,3,7:01,LAR 30,6,3:08,70,Touchdown,LAR
+7,4,11:57,LAR 30,13,5:42,55,Field Goal,LAR
+8,4,2:43,LAR 45,3,0:52,55,Touchdown,LAR
+9,4,0:42,,2,0:40,31,Field Goal,LAR
+1,1,15:00,SFO 30,8,3:48,70,Touchdown,SFO
+2,1,9:40,SFO 23,13,7:53,77,Touchdown,SFO
+3,2,11:51,SFO 19,5,2:56,21,Punt,SFO
+4,2,1:11,SFO 30,4,0:44,26,Fumble,SFO
+5,3,13:28,SFO 9,11,6:27,91,Touchdown,SFO
+6,3,3:53,SFO 30,13,6:56,62,Field Goal,SFO
+7,4,6:15,SFO 30,7,3:32,33,Missed FG,SFO
+8,4,1:51,SFO 30,5,1:09,15,Punt,SFO
+9,4,0:02,SFO 30,1,0:02,34,End of Game,SFO

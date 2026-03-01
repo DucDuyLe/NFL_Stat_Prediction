@@ -1,0 +1,18 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,GNB 25,14,7:54,63,Field Goal,GNB
+2,2,14:56,GNB 24,4,2:47,34,Punt,GNB
+3,2,9:19,GNB 18,9,3:56,54,Missed FG,GNB
+4,2,0:58,GNB 30,2,0:26,8,Interception,GNB
+5,2,0:32,GNB 30,3,0:32,59,End of Half,GNB
+6,3,9:32,GNB 30,3,1:28,7,Punt,GNB
+7,3,5:57,GNB 25,10,5:09,55,Field Goal,GNB
+8,4,14:07,GNB 17,11,4:04,74,Downs,GNB
+9,4,6:22,GNB 45,9,2:33,55,Touchdown,GNB
+1,1,7:06,DET 30,13,7:10,70,Touchdown,DET
+2,2,12:09,DET 9,4,2:50,9,Punt,DET
+3,2,5:23,DET 36,10,4:25,55,Field Goal,DET
+4,3,15:00,DET 29,9,5:28,71,Touchdown,DET
+5,3,8:04,DET 6,3,2:07,9,Punt,DET
+6,3,0:48,DET 39,3,1:41,0,Punt,DET
+7,4,10:03,DET 9,6,3:41,12,Punt,DET
+8,4,3:49,DET 47,8,3:49,37,End of Game,DET

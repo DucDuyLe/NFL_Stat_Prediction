@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,GNB 30,8,4:30,42,Field Goal,GNB
+2,1,9:39,GNB 18,11,6:21,82,Touchdown,GNB
+3,1,2:26,GNB 31,10,5:20,68,Fumble,GNB
+4,2,9:18,GNB 16,8,5:12,34,Punt,GNB
+5,2,1:42,GNB 20,3,1:42,11,End of Half,GNB
+6,3,12:20,IND 46,7,3:55,23,Field Goal,GNB
+7,3,4:32,GNB 30,3,2:36,-5,Punt,GNB
+8,4,14:12,GNB 40,7,3:22,44,Field Goal,GNB
+9,4,10:19,GNB 25,11,6:09,49,Missed FG,GNB
+10,4,1:47,IND 43,3,1:04,0,Punt,GNB
+1,1,10:30,IND 30,3,0:51,3,Punt,IND
+2,1,3:18,IND 30,3,0:52,30,Interception,IND
+3,2,12:06,IND 20,3,2:48,12,Punt,IND
+4,2,4:06,IND 8,6,2:24,33,Punt,IND
+5,3,15:00,IND 30,6,2:40,16,Downs,IND
+6,3,8:25,IND 30,7,3:53,54,Field Goal,IND
+7,3,1:56,IND 16,6,2:44,52,Missed FG,IND
+8,4,10:50,IND 30,3,0:31,30,Interception,IND
+9,4,4:10,IND 35,12,2:23,65,Touchdown,IND
+10,4,0:43,IND 5,6,0:43,36,Interception,IND

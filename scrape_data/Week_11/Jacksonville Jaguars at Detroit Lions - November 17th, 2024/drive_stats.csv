@@ -1,0 +1,19 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,9:36,DET 30,9,4:37,70,Touchdown,DET
+2,1,2:53,DET 7,13,5:27,93,Touchdown,DET
+3,2,10:51,DET 36,8,4:12,64,Touchdown,DET
+4,2,4:58,DET 16,4,2:12,84,Touchdown,DET
+5,3,15:00,DET 20,4,2:05,80,Touchdown,DET
+6,3,12:05,DET 17,14,7:49,83,Touchdown,DET
+7,3,2:18,DET 4,9,3:55,96,Touchdown,DET
+8,4,9:53,DET 41,5,2:04,23,Field Goal,DET
+9,4,6:45,DET 26,11,6:45,52,End of Game,DET
+1,1,15:00,JAX 31,9,5:24,29,Field Goal,JAX
+2,1,4:59,JAX 30,3,2:06,8,Punt,JAX
+3,2,12:26,JAX 30,3,1:35,-7,Punt,JAX
+4,2,6:39,JAX 30,5,1:41,11,Punt,JAX
+5,2,2:46,JAX 30,11,2:46,53,Field Goal,JAX
+6,3,12:55,JAX 30,3,0:50,1,Punt,JAX
+7,3,4:16,JAX 30,4,1:58,38,Interception,JAX
+8,4,13:23,JAX 30,8,3:30,30,Downs,JAX
+9,4,7:49,JAX 30,3,1:04,-2,Punt,JAX

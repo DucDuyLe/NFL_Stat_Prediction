@@ -1,0 +1,23 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:14,LAC 30,10,4:56,70,Touchdown,LAC
+2,2,13:41,LAC 26,8,4:54,51,Field Goal,LAC
+3,2,8:39,TAM 27,3,1:27,27,Touchdown,LAC
+4,2,5:36,LAC 49,3,1:59,9,Punt,LAC
+5,2,0:33,LAC 26,2,0:33,0,End of Half,LAC
+6,3,15:00,LAC 30,3,1:43,6,Punt,LAC
+7,3,10:23,LAC 29,5,2:30,14,Punt,LAC
+8,3,5:06,LAC 10,2,0:32,0,Interception,LAC
+9,3,1:36,LAC 33,8,2:58,33,Downs,LAC
+10,4,7:37,LAC 30,4,1:26,25,Downs,LAC
+11,4,2:51,LAC 32,1,0:14,4,Fumble,LAC
+1,1,15:00,TAM 30,7,3:46,70,Touchdown,TAM
+2,1,6:18,TAM 30,12,7:37,67,Field Goal,TAM
+3,2,8:47,TAM 30,1,0:08,0,Interception,TAM
+4,2,7:12,TAM 35,3,1:36,10,Fumble,TAM
+5,2,3:37,TAM 20,12,3:04,61,Field Goal,TAM
+6,3,13:17,TAM 17,5,2:54,83,Touchdown,TAM
+7,3,7:53,TAM 30,5,2:47,46,Field Goal,TAM
+8,3,4:34,LAC 42,4,2:58,42,Touchdown,TAM
+9,4,13:38,TAM 34,9,6:01,66,Touchdown,TAM
+10,4,6:11,TAM 45,9,3:20,30,Field Goal,TAM
+11,4,2:37,LAC 37,4,2:37,11,End of Game,TAM

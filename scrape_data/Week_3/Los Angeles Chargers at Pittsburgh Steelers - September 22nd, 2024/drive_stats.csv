@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,12:30,PIT 21,3,1:51,3,Punt,PIT
+2,1,7:48,PIT 24,3,2:14,-8,Punt,PIT
+3,1,2:46,PIT 30,13,7:29,70,Touchdown,PIT
+4,2,3:13,PIT 30,3,1:23,6,Punt,PIT
+5,2,0:44,PIT 14,6,0:43,42,Missed FG,PIT
+6,3,15:00,PIT 30,12,5:55,50,Field Goal,PIT
+7,3,8:01,LAC 41,1,0:08,0,Interception,PIT
+8,3,5:40,PIT 15,12,6:26,73,Field Goal,PIT
+9,4,9:45,PIT 16,5,2:43,84,Touchdown,PIT
+10,4,4:59,PIT 32,10,4:59,65,End of Game,PIT
+1,1,15:00,LAC 30,3,2:30,2,Punt,LAC
+2,1,10:39,LAC 24,3,2:51,2,Punt,LAC
+3,1,5:34,LAC 41,5,2:48,59,Touchdown,LAC
+4,2,10:17,LAC 30,12,7:04,60,Field Goal,LAC
+5,2,1:50,LAC 8,7,1:06,32,Punt,LAC
+6,2,0:01,PIT 48,1,0:01,0,End of Half,LAC
+7,3,9:05,LAC 12,3,1:04,-5,Punt,LAC
+8,3,7:53,LAC 34,3,2:13,-4,Punt,LAC
+9,4,14:14,LAC 20,6,4:29,23,Punt,LAC
+10,4,7:02,LAC 30,3,2:03,-14,Punt,LAC

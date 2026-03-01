@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,BUF 22,3,2:39,6,Punt,BUF
+2,1,7:41,BUF 30,13,7:38,70,Touchdown,BUF
+3,2,8:48,BUF 35,1,0:10,65,Touchdown,BUF
+4,2,3:31,BUF 3,9,2:50,97,Touchdown,BUF
+5,3,11:45,BUF 48,3,1:35,8,Punt,BUF
+6,3,9:03,SFO 44,6,3:05,44,Touchdown,BUF
+7,3,2:54,BUF 27,3,2:25,8,Punt,BUF
+8,4,14:53,SFO 25,4,2:22,25,Touchdown,BUF
+9,4,12:22,SFO 31,4,2:48,1,Missed FG,BUF
+10,4,7:55,BUF 25,11,7:55,38,End of Game,BUF
+1,1,12:21,SFO 37,9,4:40,48,Field Goal,SFO
+2,1,0:03,SFO 25,9,6:15,48,Missed FG,SFO
+3,2,8:38,SFO 23,7,5:07,36,Punt,SFO
+4,2,0:41,SFO 29,5,0:41,34,Missed FG,SFO
+5,3,15:00,BUF 37,5,3:15,32,Fumble,SFO
+6,3,10:10,SFO 6,3,1:07,0,Punt,SFO
+7,3,5:58,BUF 48,6,3:04,48,Touchdown,SFO
+8,3,0:29,SFO 23,3,0:36,2,Fumble,SFO
+10,4,9:34,SFO 39,3,1:39,-4,Punt,SFO

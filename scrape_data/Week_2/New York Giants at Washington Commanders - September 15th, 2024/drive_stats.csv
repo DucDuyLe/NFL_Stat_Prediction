@@ -1,0 +1,16 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,WAS 27,16,9:36,64,Field Goal,WAS
+2,1,1:06,WAS 30,10,5:29,43,Field Goal,WAS
+3,2,8:16,WAS 18,14,6:26,74,Field Goal,WAS
+4,2,0:08,WAS 30,1,0:08,-1,End of Half,WAS
+5,3,12:49,WAS 35,9,4:51,56,Field Goal,WAS
+6,3,7:25,WAS 30,9,4:38,59,Field Goal,WAS
+7,4,11:32,WAS 40,9,4:20,45,Field Goal,WAS
+8,4,2:04,WAS 23,8,2:04,65,Field Goal,WAS
+1,1,5:24,NYG 47,7,4:18,53,Touchdown,NYG
+2,2,10:37,NYG 24,5,2:21,31,Punt,NYG
+3,2,1:50,NYG 31,10,1:42,69,Touchdown,NYG
+4,3,15:00,NYG 26,4,2:11,39,Fumble,NYG
+5,3,7:58,NYG 34,3,0:33,0,Punt,NYG
+6,3,2:47,NYG 30,13,6:15,70,Touchdown,NYG
+7,4,7:12,NYG 32,9,5:08,46,Downs,NYG

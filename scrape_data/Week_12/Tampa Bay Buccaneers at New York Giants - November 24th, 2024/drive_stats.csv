@@ -1,0 +1,20 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,6:37,NYG 30,4,2:56,11,Punt,NYG
+2,1,1:31,NYG 28,4,1:30,9,Downs,NYG
+3,2,12:03,NYG 30,3,1:59,-1,Punt,NYG
+4,2,6:23,NYG 30,6,3:26,27,Punt,NYG
+5,2,0:12,NYG 30,1,0:12,-1,End of Half,NYG
+6,3,15:00,NYG 30,9,4:05,65,Fumble,NYG
+7,3,3:45,NYG 32,13,7:17,68,Touchdown,NYG
+8,4,9:03,NYG 35,6,1:38,14,Downs,NYG
+9,4,5:12,NYG 10,3,1:47,1,Punt,NYG
+10,4,1:11,NYG 30,7,1:11,56,End of Game,NYG
+1,1,15:00,TAM 30,14,8:23,70,Touchdown,TAM
+2,1,3:41,TAM 16,4,2:10,17,Punt,TAM
+3,1,0:01,NYG 37,6,2:58,33,Field Goal,TAM
+4,2,10:04,TAM 18,7,3:41,82,Touchdown,TAM
+5,2,2:57,TAM 14,9,2:45,86,Touchdown,TAM
+6,3,10:55,TAM 5,12,7:10,95,Touchdown,TAM
+7,4,11:28,TAM 2,4,2:25,63,Fumble,TAM
+8,4,7:25,NYG 49,3,2:13,6,Punt,TAM
+9,4,3:25,NYG 39,4,2:14,9,Downs,TAM

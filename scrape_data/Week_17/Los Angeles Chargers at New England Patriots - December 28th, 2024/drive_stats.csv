@@ -1,0 +1,21 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,11:37,NWE 37,3,2:04,4,Punt,NWE
+2,1,3:21,NWE 30,3,1:23,2,Punt,NWE
+3,2,10:15,NWE 30,4,1:40,14,Fumble,NWE
+4,2,2:55,NWE 27,5,1:31,73,Touchdown,NWE
+6,3,15:00,NWE 30,3,2:03,1,Punt,NWE
+7,3,7:37,NWE 30,4,1:35,-7,Downs,NWE
+8,3,5:43,NWE 30,12,3:25,33,Downs,NWE
+9,4,11:58,NWE 28,3,1:04,0,Punt,NWE
+10,4,6:17,NWE 17,4,0:52,9,Downs,NWE
+11,4,3:47,NWE 30,7,3:47,51,End of Game,NWE
+1,1,15:00,LAC 8,6,3:23,17,Punt,LAC
+2,1,9:33,LAC 9,11,6:12,91,Touchdown,LAC
+3,1,1:58,LAC 24,12,6:43,67,Field Goal,LAC
+4,2,8:35,NWE 44,9,5:40,44,Touchdown,LAC
+5,2,1:24,LAC 30,8,1:22,50,Field Goal,LAC
+6,3,12:57,LAC 6,10,5:20,94,Touchdown,LAC
+7,3,6:02,NWE 23,4,0:19,0,Field Goal,LAC
+8,3,2:18,LAC 37,10,5:20,63,Touchdown,LAC
+9,4,10:54,LAC 21,7,4:37,23,Punt,LAC
+10,4,5:25,NWE 26,4,1:38,9,Field Goal,LAC

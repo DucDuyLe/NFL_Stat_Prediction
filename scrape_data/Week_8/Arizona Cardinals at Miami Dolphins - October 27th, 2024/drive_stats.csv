@@ -1,0 +1,18 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,MIA 36,10,4:45,64,Touchdown,MIA
+2,1,9:17,MIA 25,12,8:01,40,Field Goal,MIA
+3,2,11:28,MIA 30,6,2:20,14,Punt,MIA
+4,2,3:42,MIA 5,13,3:27,88,Field Goal,MIA
+5,3,11:43,MIA 30,6,3:12,70,Touchdown,MIA
+6,3,6:29,MIA 13,2,0:14,-13,"Fumble, Safety",MIA
+7,3,2:08,MIA 30,9,4:46,70,Touchdown,MIA
+8,4,8:47,MIA 30,8,3:46,23,Punt,MIA
+1,1,10:15,ARI 30,3,0:58,4,Punt,ARI
+2,1,1:16,ARI 30,9,4:48,70,Touchdown,ARI
+3,2,9:08,ARI 20,11,5:26,38,Punt,ARI
+4,2,0:15,ARI 30,3,0:15,-1,End of Half,ARI
+5,3,15:00,ARI 30,5,3:17,32,Field Goal,ARI
+6,3,8:31,ARI 30,3,2:02,4,Punt,ARI
+7,3,6:15,ARI 25,9,4:07,75,Touchdown,ARI
+8,4,12:22,ARI 30,8,3:35,70,Touchdown,ARI
+9,4,5:01,ARI 11,13,5:01,73,Field Goal,ARI

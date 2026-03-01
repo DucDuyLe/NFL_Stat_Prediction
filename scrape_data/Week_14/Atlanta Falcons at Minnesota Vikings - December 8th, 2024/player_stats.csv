@@ -1,0 +1,43 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Kaden Elliss,ATL,0,0,0,0,0,1.0,10,7,3,1,2,0,0,0,0,LB,0,0%,60,100%,0,0%
+Eddie Goldman,ATL,0,0,0,0,0,1.0,4,3,1,1,1,0,0,0,0,NT,0,0%,29,48%,8,30%
+Matt Judon,ATL,0,0,0,0,0,1.0,2,2,0,1,1,0,0,0,0,LB,0,0%,33,55%,0,0%
+Arnold Ebiketie,ATL,0,0,0,0,1,1.0,1,1,0,1,1,0,0,0,0,LB,0,0%,20,33%,0,0%
+Jessie Bates III,ATL,0,0,0,0,0,0.0,9,4,5,0,0,0,0,0,0,FS,0,0%,59,98%,0,0%
+Justin Simmons,ATL,0,0,0,0,0,0.0,5,3,2,0,0,0,0,0,0,FS,0,0%,59,98%,0,0%
+DeAundre Alford,ATL,0,0,0,0,0,0.0,3,2,1,0,0,0,0,0,0,CB,0,0%,40,67%,0,0%
+Zach Harrison,ATL,0,0,0,0,1,0.0,3,0,3,0,0,0,0,0,0,DE,0,0%,17,28%,10,37%
+Nathan Landman,ATL,0,0,0,0,0,0.0,3,0,3,0,0,0,0,0,0,LB,0,0%,20,33%,0,0%
+Clark Phillips,ATL,0,0,0,0,0,0.0,3,2,1,0,0,0,0,0,0,CB,0,0%,42,70%,10,37%
+Troy Andersen,ATL,0,0,0,0,0,0.0,2,2,0,0,1,0,0,0,0,LB,0,0%,29,48%,16,59%
+Lorenzo Carter,ATL,0,0,0,0,0,0.0,2,2,0,1,0,0,0,0,0,LB,0,0%,38,63%,0,0%
+Grady Jarrett,ATL,0,0,0,0,0,0.0,2,2,0,2,1,0,0,0,0,DT,0,0%,47,78%,0,0%
+David Onyemata,ATL,0,0,0,0,0,0.0,2,1,1,1,0,0,0,0,0,DT,0,0%,35,58%,9,33%
+Antonio Hamilton,ATL,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,0,0%,24,89%
+Kevin King,ATL,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,CB,0,0%,4,7%,15,56%
+Kentavius Street,ATL,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DT,0,0%,24,40%,8,30%
+Charlie Woerner,ATL,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,TE,35,47%,0,0%,17,63%
+Josh Metellus,MIN,1,4,0,4,1,0.0,7,5,2,0,0,0,0,0,0,SS,0,0%,67,91%,12,44%
+Byron Murphy,MIN,1,0,0,0,1,0.0,3,1,2,0,0,0,0,0,0,CB,0,0%,63,85%,0,0%
+Jamin Davis,MIN,0,0,0,0,0,1.0,1,1,0,1,1,0,0,0,0,LB,0,0%,9,12%,10,37%
+Camryn Bynum,MIN,0,0,0,0,0,0.0,7,2,5,0,0,0,0,0,0,FS,0,0%,71,96%,0,0%
+Blake Cashman,MIN,0,0,0,0,2,0.0,7,5,2,0,1,0,0,0,0,LB,0,0%,63,85%,1,4%
+Fabian Moreau,MIN,0,0,0,0,0,0.0,5,4,1,0,0,0,0,0,0,CB,0,0%,39,53%,8,30%
+Harrison Smith,MIN,0,0,0,0,0,0.0,5,3,2,1,0,0,0,0,0,SS,0,0%,63,85%,0,0%
+Shaquill Griffin,MIN,0,0,0,0,0,0.0,4,4,0,0,0,0,0,0,0,CB,0,0%,57,77%,0,0%
+Jalen Redmond,MIN,0,0,0,0,2,0.0,4,4,0,2,0,0,0,0,0,DE,0,0%,39,53%,4,15%
+Dallas Turner,MIN,0,0,0,0,0,0.0,3,2,1,0,1,0,0,0,0,LB,0,0%,26,35%,13,48%
+Andrew Van Ginkel,MIN,0,0,0,0,1,0.0,3,1,2,0,0,0,0,0,0,LB,0,0%,56,76%,0,0%
+Brian Asamoah,MIN,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,1,LB,0,0%,11,15%,18,67%
+Jonathan Bullard,MIN,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,DE,0,0%,29,39%,0,0%
+Jonathan Greenard,MIN,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,LB,0,0%,60,81%,0,0%
+Kamu Grugier-Hill,MIN,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,LB,0,0%,17,23%,18,67%
+Theo Jackson,MIN,0,0,0,0,1,0.0,2,1,1,0,0,0,0,0,0,FS,0,0%,11,15%,18,67%
+Harrison Phillips,MIN,0,0,0,0,1,0.0,2,1,1,0,0,0,0,0,0,NT,0,0%,39,53%,0,0%
+Jerry Tillery,MIN,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,DE,0,0%,19,26%,4,15%
+Jihad Ward,MIN,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,LB,0,0%,31,42%,4,15%
+Gabriel Murphy,MIN,0,0,0,0,0,0.0,1,1,0,0,1,0,0,0,0,LB,0,0%,28,38%,1,4%
+Bo Richter,MIN,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,LB,0,0%,6,8%,19,70%
+Trent Sherfield,MIN,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,WR,10,17%,0,0%,12,44%
+C.J. Ham,MIN,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,FB,20,33%,0,0%,15,56%

@@ -1,0 +1,30 @@
+#,Quarter,Time,LOS,Plays,Length,Net Yds,Result,Team
+1,1,15:00,DEN 30,3,1:19,7,Punt,DEN
+2,1,10:16,DEN 37,12,6:03,63,Touchdown,DEN
+3,1,1:09,DEN 30,3,0:21,0,Punt,DEN
+4,2,14:02,DEN 38,3,1:30,22,Interception,DEN
+5,2,8:49,DEN 30,3,0:40,0,Punt,DEN
+6,2,7:07,DEN 33,6,3:04,67,Touchdown,DEN
+7,2,0:13,DEN 30,1,0:13,-1,End of Half,DEN
+8,3,13:37,DEN 12,3,1:38,27,Punt,DEN
+9,3,10:34,DEN 8,3,0:33,92,Touchdown,DEN
+10,3,9:50,DEN 30,3,1:37,0,Punt,DEN
+11,3,5:58,DEN 4,10,4:06,78,Field Goal,DEN
+12,4,12:40,DEN 20,1,0:09,0,Interception,DEN
+13,4,8:57,DEN 30,11,6:03,61,Field Goal,DEN
+14,4,0:34,CLE 47,1,0:34,-1,End of Game,DEN
+1,1,13:41,CLE 10,7,3:25,61,Missed FG,CLE
+2,1,4:13,CLE 30,5,3:04,70,Touchdown,CLE
+3,1,0:48,CLE 12,5,1:46,11,Punt,CLE
+4,2,12:32,CLE 31,9,3:43,42,Field Goal,CLE
+5,2,8:09,CLE 11,3,1:02,3,Punt,CLE
+6,2,4:03,CLE 30,7,2:25,41,Interception,CLE
+7,2,1:38,CLE 30,11,1:25,70,Touchdown,CLE
+8,3,15:00,CLE 30,4,1:23,19,Punt,CLE
+9,3,11:59,CLE 24,3,1:25,5,Punt,CLE
+10,3,10:01,CLE 30,1,0:11,70,Touchdown,CLE
+11,3,8:13,CLE 29,4,2:15,19,Punt,CLE
+12,3,1:52,CLE 30,7,4:12,10,Punt,CLE
+13,4,12:31,CLE 28,9,3:34,72,Touchdown,CLE
+14,4,2:54,CLE 30,4,1:06,12,Interception,CLE
+15,4,1:48,CLE 25,7,1:14,73,Interception,CLE

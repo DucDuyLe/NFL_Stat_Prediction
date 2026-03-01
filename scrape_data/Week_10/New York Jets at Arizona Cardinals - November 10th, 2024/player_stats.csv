@@ -1,0 +1,34 @@
+Unnamed: 0_level_0,Unnamed: 1_level_0,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Def Interceptions,Unnamed: 7_level_0,Tackles,Tackles,Tackles,Tackles,Tackles,Fumbles,Fumbles,Fumbles,Fumbles,Unnamed: 1_level_0,Off.,Off.,Def.,Def.,ST,ST
+Player,Tm,Int,Yds,TD,Lng,PD,Sk,Comb,Solo,Ast,TFL,QBHits,FR,Yds,TD,FF,Pos,Num,Pct,Num,Pct,Num,Pct
+Quincy Williams,NYJ,0,0,0,0,0,1.0,10,3,7,1,1,0,0,0,1,LB,0,0%,59,100%,0,0%
+Jamien Sherwood,NYJ,0,0,0,0,0,0.0,17,7,10,1,0,0,0,0,0,LB,0,0%,58,98%,5,28%
+Tony Adams,NYJ,0,0,0,0,0,0.0,10,5,5,0,0,0,0,0,0,FS,0,0%,48,81%,0,0%
+Jalen Mills,NYJ,0,0,0,0,0,0.0,8,1,7,0,0,0,0,0,0,CB,0,0%,59,100%,0,0%
+Samuel Eguavoen,NYJ,0,0,0,0,0,0.0,4,2,2,0,0,0,0,0,0,LB,0,0%,38,64%,16,89%
+D.J. Reed,NYJ,0,0,0,0,0,0.0,4,4,0,0,0,0,0,0,0,CB,0,0%,57,97%,0,0%
+Javon Kinlaw,NYJ,0,0,0,0,0,0.0,3,1,2,0,0,0,0,0,0,DT,0,0%,44,75%,5,28%
+Isaiah Oliver,NYJ,0,0,0,0,0,0.0,3,2,1,0,0,0,0,0,0,CB,0,0%,18,31%,5,28%
+Quinnen Williams,NYJ,0,0,0,0,0,0.0,3,1,2,1,0,0,0,0,0,NT,0,0%,37,63%,5,28%
+Sauce Gardner,NYJ,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,CB,0,0%,57,97%,0,0%
+Haason Reddick,NYJ,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,LB,0,0%,22,37%,0,0%
+Leonard Taylor,NYJ,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,DT,0,0%,22,37%,0,0%
+Michael Carter II,NYJ,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,CB,0,0%,13,22%,0,0%
+Micheal Clemons,NYJ,0,0,0,0,0,0.0,1,1,0,0,0,0,0,0,0,DE,0,0%,39,66%,5,28%
+Will McDonald,NYJ,0,0,0,0,0,0.0,1,0,1,0,1,0,0,0,0,LB,0,0%,32,54%,0,0%
+Braiden McGregor,NYJ,0,0,0,0,0,0.0,1,0,1,0,0,0,0,0,0,DE,0,0%,11,19%,0,0%
+Budda Baker,ARI,0,0,0,0,1,1.0,9,6,3,3,1,0,0,0,0,SS,0,0%,58,100%,0,0%
+Jesse Luketa,ARI,0,0,0,0,0,1.0,2,1,1,1,2,0,0,0,0,LB,0,0%,24,41%,13,72%
+Xavier Thomas,ARI,0,0,0,0,0,1.0,1,1,0,1,1,0,0,0,1,LB,0,0%,17,29%,0,0%
+Garrett Williams,ARI,0,0,0,0,0,0.0,7,6,1,0,0,0,0,0,0,CB,0,0%,50,86%,0,0%
+Dadrion Taylor-Demerson,ARI,0,0,0,0,2,0.0,6,5,1,0,0,0,0,0,0,FS,0,0%,58,100%,2,11%
+Starling Thomas,ARI,0,0,0,0,1,0.0,5,4,1,0,0,0,0,0,0,CB,0,0%,41,71%,3,17%
+Kyzir White,ARI,0,0,0,0,0,0.0,5,1,4,0,0,1,0,0,0,LB,0,0%,58,100%,0,0%
+Zaven Collins,ARI,0,0,0,0,0,0.0,3,3,0,0,0,0,0,0,0,LB,0,0%,36,62%,0,0%
+Max Melton,ARI,0,0,0,0,1,0.0,3,1,2,0,0,0,0,0,0,CB,0,0%,36,62%,11,61%
+L.J. Collier,ARI,0,0,0,0,0,0.0,2,0,2,0,0,0,0,0,0,DT,0,0%,27,47%,0,0%
+Sean Murphy-Bunting,ARI,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,CB,0,0%,39,67%,0,0%
+Dante Stills,ARI,0,0,0,0,0,0.0,2,1,1,0,0,0,0,0,0,DT,0,0%,38,66%,2,11%
+Mack Wilson,ARI,0,0,0,0,0,0.0,2,2,0,0,0,0,0,0,0,LB,0,0%,46,79%,0,0%
+Roy Lopez,ARI,0,0,0,0,0,0.0,1,0,1,0,1,0,0,0,0,NT,0,0%,26,45%,2,11%
+Kyler Murray,ARI,0,0,0,0,0,0.0,0,0,0,0,0,1,0,0,0,QB,52,88%,0,0%,0,0%
+Owen Pappoe,ARI,0,0,0,0,1,0.0,0,0,0,0,0,0,0,0,0,LB,0,0%,7,12%,13,72%
